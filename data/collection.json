@@ -1,10 +1,10 @@
 {
- "exportedAt": 1797931873552,
+ "exportedAt": 1797932169815,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 62,
-  "stamps": 94,
-  "photos": 26
+  "sets": 67,
+  "stamps": 102,
+  "photos": 27
  },
  "sets": [
   {
@@ -92,6 +92,8 @@
     }
    },
    "key": "laos|1984|450th death anniversary of correggio",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"LAO-1984-01\",\"country\":\"Laos-1984\",\"name\":\"450th Death Anniversary of Correggio\",\"year\":\"1984\"}",
    "list": [
     {
      "c": "likely",
@@ -256,6 +258,8 @@
    },
    "id": "mxztd36tjj8m49",
    "key": "equatorial guinea|1972|olympic games munich 1972: past olympic champions",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"GNQ-1972-01\",\"country\":\"Equatorial Guinea-1972\",\"name\":\"Olympic Games Munich 1972: Past Olympic Champions\",\"year\":\"1972\"}",
    "list": [
     {
      "c": "likely",
@@ -420,6 +424,8 @@
    },
    "id": "mxzstz6x9kv2lu",
    "key": "brazil|1992|abrafex '92 argentine-brazilian stamp exhibition",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"BRA-1992-01\",\"country\":\"Brazil-1992\",\"name\":\"ABRAFEX '92 Argentine-Brazilian Stamp Exhibition\",\"year\":\"1992\"}",
    "list": [
     {
      "c": "likely",
@@ -531,6 +537,8 @@
    },
    "id": "mxz7ouf96u9zkx",
    "key": "ussr|1981|sport 1981",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1981-01\",\"country\":\"USSR-1981\",\"name\":\"Sport 1981\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -647,6 +655,8 @@
    },
    "id": "mxzfe8mfye31z6",
    "key": "republic of the congo|1996|olympic games atlanta 1996",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"COG-1996-01\",\"country\":\"Republic of the Congo-1996\",\"name\":\"Olympic Games Atlanta 1996\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -772,6 +782,8 @@
    },
    "id": "mxzhbqy50zcvp4",
    "key": "laos|1996|olympic games atlanta 1996",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"LAO-1996-01\",\"country\":\"Laos-1996\",\"name\":\"Olympic Games Atlanta 1996\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -887,6 +899,8 @@
    },
    "id": "mxzj63zmxnycey",
    "key": "cuba|1996|olympic games atlanta 1996",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CUB-1996-01\",\"country\":\"Cuba-1996\",\"name\":\"Olympic Games Atlanta 1996\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -994,6 +1008,8 @@
    },
    "id": "mxzmzllqrdhtge",
    "key": "tanzania|1993|sport 1993",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"TZA-1993-01\",\"country\":\"Tanzania-1993\",\"name\":\"Sport 1993\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -1074,6 +1090,8 @@
    },
    "id": "mxzn0dhjmqgfzn",
    "key": "cambodia|1990|olympic games barcelona 1992 (1990 issue)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"KHM-1990-01\",\"country\":\"Cambodia-1990\",\"name\":\"Olympic Games Barcelona 1992\",\"year\":\"1990\"}",
    "list": [
     {
      "c": "likely",
@@ -1206,6 +1224,8 @@
    },
    "id": "mxzskpn8kjjehq",
    "key": "nicaragua|1988|olympic games seoul 1988",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"NIC-1988-01\",\"country\":\"Nicaragua-1988\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -1337,6 +1357,8 @@
    },
    "id": "mxzw1etdcs06uq",
    "key": "bulgaria|1990|olymphilex '90 stamp exhibition, varna",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"BGR-1990-01\",\"country\":\"Bulgaria-1990\",\"name\":\"OLYMPHILEX '90 Stamp Exhibition, Varna\",\"year\":\"1990\"}",
    "list": [
     {
      "c": "likely",
@@ -1442,6 +1464,8 @@
    },
    "id": "mxz59z7djc8nec",
    "key": "ussr|1972|russian paintings 1972",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1972-01\",\"country\":\"USSR-1972\",\"name\":\"Russian Paintings 1972\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -1809,6 +1833,8 @@
    },
    "id": "mxzr2ltsbmm0zv",
    "key": "czechoslovakia|1980|olympic games moscow 1980",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CSK-1980-01\",\"country\":\"Czechoslovakia-1980\",\"name\":\"Olympic Games Moscow 1980\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2041,6 +2067,8 @@
    },
    "id": "mxzbpjgjljmxtc",
    "key": "romania|1988|olympic games seoul 1988",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"ROU-1988-01\",\"country\":\"Romania-1988\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2182,6 +2210,8 @@
    },
    "id": "mxzka1iwqijmif",
    "key": "poland|1988|olympic games seoul 1988",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"POL-1988-01\",\"country\":\"Poland-1988\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2299,6 +2329,8 @@
    },
    "id": "mxzlrwyfx8c8u4",
    "key": "ussr|1976|olympic games montreal 1976",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1976-01\",\"country\":\"USSR-1976\",\"name\":\"Olympic Games Montreal 1976\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2410,6 +2442,8 @@
    },
    "id": "mxzmwyb0idmggs",
    "key": "cambodia|1989|olympic games barcelona 1992 (1989 issue)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"KHM-1989-01\",\"country\":\"Cambodia-1989\",\"name\":\"Olympic Games Barcelona 1992\",\"year\":\"1989\"}",
    "list": [
     {
      "c": "likely",
@@ -2545,6 +2579,8 @@
    },
    "id": "mxyf258vdsxwma",
    "key": "romania|1991|world athletics championships tokyo 1991",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"ROU-1991-01\",\"country\":\"Romania-1991\",\"name\":\"World Athletics Championships Tokyo 1991\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2671,6 +2707,8 @@
    },
    "id": "mxyf258wj28r7z",
    "key": "guyana|1987|olympic games seoul 1988",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"GUY-1987-01\",\"country\":\"Guyana-1987\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"1987\"}",
    "list": [
     {
      "c": "likely",
@@ -2758,6 +2796,8 @@
    },
    "id": "mxyf258xr9w345",
    "key": "cuba|1984|pre-olympic women's basketball tournament 1984",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CUB-1984-01\",\"country\":\"Cuba-1984\",\"name\":\"Pre-Olympic Women's Basketball Tournament 1984\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2829,6 +2869,8 @@
    },
    "id": "mxyf258yxgr1o8",
    "key": "cuba|1984|olympic games los angeles 1984",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CUB-1984-02\",\"country\":\"Cuba-1984\",\"name\":\"Olympic Games Los Angeles 1984\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -2954,6 +2996,8 @@
    },
    "id": "mxyf258zm3csmy",
    "key": "cambodia|1984|olympic games los angeles 1984",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"KHM-1984-01\",\"country\":\"Cambodia-1984\",\"name\":\"Olympic Games Los Angeles 1984\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -3081,6 +3125,8 @@
    },
    "id": "mxyf2590usrdvf",
    "key": "laos|1994|centenary of the international olympic committee",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"LAO-1994-01\",\"country\":\"Laos-1994\",\"name\":\"Centenary of the International Olympic Committee\",\"year\":\"1994\"}",
    "list": [
     {
      "c": "likely",
@@ -3135,6 +3181,9 @@
    "year": "1994"
   },
   {
+   "apart": [
+    "mxyicll0ce8vub"
+   ],
    "at": 1797926788567,
    "background": "Hungary issued this set of seven on 29 February 1980, one stamp for each of the Seven Wonders of the Ancient World, designed by László Dudás. Your 1Ft shows Pheidias' statue of Zeus at Olympia beside a map of the Peloponnese.",
    "code": "HUN-1980-01",
@@ -3172,6 +3221,8 @@
    },
    "id": "mxyf6spudjsj5p",
    "key": "hungary|1980|the seven wonders of the ancient world",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"HUN-1980-01\",\"country\":\"Hungary-1980\",\"name\":\"The Seven Wonders of the Ancient World\",\"year\":\"1980\"}",
    "list": [
     {
      "c": "likely",
@@ -3302,6 +3353,8 @@
    },
    "id": "mxyf6spv2nhtk8",
    "key": "laos|1988|olympic games seoul 1988",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"LAO-1988-01\",\"country\":\"Laos-1988\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -3563,6 +3616,8 @@
    },
    "id": "mxyf6spx0fac5k",
    "key": "ussr|1984|international competitions friendship-84",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1984-01\",\"country\":\"USSR-1984\",\"name\":\"International Competitions Friendship-84\",\"year\":\"1984\"}",
    "list": [
     {
      "c": "likely",
@@ -3704,6 +3759,8 @@
     }
    },
    "key": "ussr|1980|olympic games moscow 1980 (sculpture)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1980-01\",\"country\":\"USSR-1980\",\"name\":\"Games of the XXII Olympiad, Moscow 1980 – Athletics\",\"year\":\"1980\"}",
    "list": [
     {
      "c": "confirmed",
@@ -3844,6 +3901,8 @@
    },
    "id": "mxyfgyp97qyvaw",
    "key": "grenada|1974|christmas 1974",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"GRD-1974-01\",\"country\":\"Grenada-1974\",\"name\":\"Christmas 1974\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -3985,6 +4044,8 @@
    },
    "id": "mxyfgypazmy0vj",
    "key": "czechoslovakia|1978|european athletics championships prague 1978",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CSK-1978-01\",\"country\":\"Czechoslovakia-1978\",\"name\":\"European Athletics Championships Prague 1978\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -4079,6 +4140,8 @@
    },
    "id": "mxyfgypbdj2b5o",
    "key": "czechoslovakia|1979|30th anniversary of the academy of fine arts, bratislava",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CSK-1979-01\",\"country\":\"Czechoslovakia-1979\",\"name\":\"30th Anniversary of the Academy of Fine Arts, Bratislava\",\"year\":\"1979\"}",
    "list": [
     {
      "c": "likely",
@@ -4148,6 +4211,8 @@
    },
    "id": "mxyfgypc04sqj4",
    "key": "guinea|1976|olympic games montreal 1976",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"GIN-1976-01\",\"country\":\"Guinea-1976\",\"name\":\"Olympic Games Montreal 1976\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -4329,6 +4394,8 @@
    },
    "id": "mxyfgypdb14195",
    "key": "hungary|1972|stained glass windows",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"HUN-1972-01\",\"country\":\"Hungary-1972\",\"name\":\"Stained Glass Windows\",\"year\":\"1972\"}",
    "list": [
     {
      "c": "likely",
@@ -4464,6 +4531,8 @@
     }
    },
    "key": "ussr|1971|5th summer spartakiad of the peoples of the ussr",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1971-02\",\"country\":\"USSR-1971\",\"name\":\"5th Summer Spartakiad of the Peoples of the USSR\",\"year\":\"1971\"}",
    "list": [
     {
      "c": "likely",
@@ -4575,6 +4644,8 @@
    },
    "id": "mxyfgypfdrgsay",
    "key": "cuba|1983|olympic games los angeles 1984 (1983 issue)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CUB-1983-01\",\"country\":\"Cuba-1983\",\"name\":\"Olympic Games Los Angeles 1984\",\"year\":\"1983\"}",
    "list": [
     {
      "c": "likely",
@@ -4706,6 +4777,8 @@
     }
    },
    "key": "ussr|1979|ukrainian paintings",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"USSR-1979-01\",\"country\":\"USSR-1979\",\"name\":\"Ukrainian Paintings\",\"year\":\"1979\"}",
    "list": [
     {
      "c": "likely",
@@ -4821,6 +4894,8 @@
    },
    "id": "mxyfklbffydrjr",
    "key": "poland|1981|international henryk wieniawski violin competition 1981",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"POL-1981-01\",\"country\":\"Poland-1981\",\"name\":\"International Henryk Wieniawski Violin Competition 1981\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -4894,6 +4969,8 @@
    },
    "id": "mxyfklbgi66bgv",
    "key": "bulgaria|1992|olympic games barcelona 1992",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"BGR-1992-01\",\"country\":\"Bulgaria-1992\",\"name\":\"Olympic Games Barcelona 1992\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -4995,6 +5072,8 @@
    },
    "id": "mxyfklbhtpobvo",
    "key": "bulgaria|1974|folk art: woodcarvings of the rozhen monastery",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"BGR-1974-01\",\"country\":\"Bulgaria-1974\",\"name\":\"Folk Art: Woodcarvings of the Rozhen Monastery\",\"year\":\"1974\"}",
    "list": [
     {
      "c": "likely",
@@ -5129,6 +5208,8 @@
     }
    },
    "key": "são tomé and príncipe|1989|christmas 1989 (rubens paintings)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"STP-1989-02\",\"country\":\"São Tomé and Príncipe-1989\",\"name\":\"Christmas 1989 (Rubens paintings)\",\"year\":\"1989\"}",
    "list": [
     {
      "c": "likely",
@@ -5353,6 +5434,8 @@
    },
    "id": "mxyfn1copt7cwt",
    "key": "hungary|1960|olympic games rome 1960",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"HUN-1960-01\",\"country\":\"Hungary-1960\",\"name\":\"Olympic Games Rome 1960\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -5523,6 +5606,8 @@
    },
    "id": "mxyfn1cpkx3tmq",
    "key": "cuba|1991|olympic games barcelona 1992 (1991 issue)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"CUB-1991-01\",\"country\":\"Cuba-1991\",\"name\":\"Olympic Games Barcelona 1992\",\"year\":\"1991\"}",
    "list": [
     {
      "c": "likely",
@@ -5644,6 +5729,8 @@
    },
    "id": "mxyfn1cqwxmjuy",
    "key": "laos|1987|olympic games seoul 1988 (1987 issue)",
+   "labelledAt": 1797932063103,
+   "labelledKey": "{\"code\":\"LAO-1987-01\",\"country\":\"Laos-1987\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"1987\"}",
    "list": [
     {
      "c": "likely",
@@ -7251,10 +7338,12 @@
      "catalogue": "StampWorld 2803",
      "colour": "Multicoloured",
      "denomination": "3.50 zł",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Oil lamps with blue and red glass",
+     "have": true,
+     "spot": "Two brass oil lamps, one blue and one red-patterned, on white",
+     "stampIds": [
+      "mxyicll78ztsdh"
+     ]
     },
     {
      "c": "likely",
@@ -7358,10 +7447,12 @@
      "catalogue": "StampWorld 1647",
      "colour": "Multicoloured",
      "denomination": "5ch",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Gilt-bronze ornament with flame openwork, Koguryo (5th–6th century)",
+     "have": true,
+     "spot": "Gold openwork ornament round a green disc on black",
+     "stampIds": [
+      "mxyicll4kr0yrb"
+     ]
     },
     {
      "c": "likely",
@@ -7412,10 +7503,12 @@
      "catalogue": "StampWorld 1652",
      "colour": "Multicoloured",
      "denomination": "50ch airmail",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Silla gold crown (5th century)",
+     "have": true,
+     "spot": "A gold crown hung with blue jade pieces on deep red",
+     "stampIds": [
+      "mxyicll5jtsa7l"
+     ]
     }
    ],
    "name": "Korean Cultural Relics",
@@ -7546,6 +7639,500 @@
     "Ceramics"
    ],
    "year": "1977"
+  },
+  {
+   "at": 1797932098110,
+   "background": "Czechoslovakia issued this set of three on 1 February 1988 for the 1988 Winter Olympics in Calgary and Summer Olympics in Seoul. Yours is the 1 Kčs, with basketball on the left and football on the right of the Olympic rings.",
+   "code": "CSK-1988-01",
+   "country": "Czechoslovakia",
+   "doubts": "The designs of the 50h and 6 Kčs aren't described in the sources I could read.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2938–2940; the 1 Kčs is Michel 2942A"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Czechoslovakia"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "J. Lidral and V. Fajt"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1 February 1988"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "3 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼ × 11¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Calgary and Seoul 1988"
+    }
+   },
+   "id": "mxyiclkwsv4uag",
+   "key": "czechoslovakia|1988|olympic games calgary and seoul 1988",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2938",
+     "colour": "Multicoloured",
+     "denomination": "50h",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2939",
+     "colour": "Multicoloured",
+     "denomination": "1 Kčs",
+     "design": "Basketball and football",
+     "have": true,
+     "spot": "Basketball players left, footballers right, Olympic rings in the middle",
+     "stampIds": [
+      "mxyicll2f548yy"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2940",
+     "colour": "Multicoloured",
+     "denomination": "6 Kčs",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Calgary and Seoul 1988",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797932098110,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Czechoslovakia stamps of 1988",
+     "url": "https://www.stampworld.com/en/stamps/Czechoslovakia/Postage stamps/?year=1988"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Basketball"
+   ],
+   "year": "1988"
+  },
+  {
+   "at": 1797932098110,
+   "background": "Hungary issued this for its 59th Stamp Day (59. Bélyegnap) on 5 September 1986: two 2Ft stamps showing paintings and a 10Ft miniature sheet. Yours is Endre Szász's \"Nyugalom\" (Calm), a woman's portrait with a laurel wreath.",
+   "code": "HUN-1986-01",
+   "country": "Hungary",
+   "doubts": "I couldn't tell which of the two 2Ft stamps is the Szász painting, so it's placed on the first.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3860–3862"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "5 September 1986"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "2 stamps and a 10Ft miniature sheet"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "59th Stamp Day: Paintings"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "10Ft miniature sheet"
+    }
+   },
+   "id": "mxyiclkx9njuhb",
+   "key": "hungary|1986|59th stamp day: paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3860",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Endre Szász, Nyugalom (Calm)",
+     "have": true,
+     "spot": "A woman with a laurel wreath and violet headscarf on black",
+     "stampIds": [
+      "mxyicll3it1bu5"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3861",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3862",
+     "colour": "Multicoloured",
+     "denomination": "10Ft miniature sheet",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "59th Stamp Day: Paintings",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797932098110,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary stamps of 1986",
+     "url": "https://www.stampworld.com/en/stamps/Hungary/Postage stamps/?year=1986"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "Stamp exhibitions"
+   ],
+   "year": "1986"
+  },
+  {
+   "at": 1797932098110,
+   "background": "The USSR issued this set of three on 4 September 1991 for the 1992 Barcelona Olympics, each with a Barcelona landmark. Yours is the 20K, a runner with the Sagrada Família.",
+   "code": "USSR-1991-01",
+   "country": "USSR",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 6025–6027; the 20K is Michel 6226"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "V. Beltyukov"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "4 September 1991"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "3 stamps"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992"
+    }
+   },
+   "id": "mxyiclky1o00g1",
+   "key": "ussr|1991|olympic games barcelona 1992",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 6025",
+     "colour": "Multicoloured",
+     "denomination": "10K",
+     "design": "Kayaking",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 6026",
+     "colour": "Multicoloured",
+     "denomination": "20K",
+     "design": "Running, Sagrada Família",
+     "have": true,
+     "spot": "A woman runner above the towers of the Sagrada Família",
+     "stampIds": [
+      "mxyicll15g45b6"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 6027",
+     "colour": "Multicoloured",
+     "denomination": "30K",
+     "design": "Football",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797932098110,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Soviet Union stamps of 1991",
+     "url": "https://www.stampworld.com/en/stamps/Soviet-Union/Postage stamps/?year=1991"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1991"
+  },
+  {
+   "at": 1797932098110,
+   "background": "Poland issued this set of six for Stamp Day (Dzień Znaczka) on 30 September 1976, showing animals from Corinthian vase paintings of the 7th century BC. Yours is the 4.20 zł bull. Designed by H. Matuszewska.",
+   "code": "POL-1976-01",
+   "country": "Poland",
+   "doubts": "The sources I read don't describe the animal on each value.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2458–2463"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "H. Matuszewska"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "30 September 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps (8+4 zł with a surcharge)"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Stamp Day: Corinthian Vase Paintings"
+    }
+   },
+   "id": "mxyiclkzpn8ghj",
+   "key": "poland|1976|stamp day: corinthian vase paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2458",
+     "colour": "Multicoloured",
+     "denomination": "1 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2459",
+     "colour": "Multicoloured",
+     "denomination": "1.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2460",
+     "colour": "Multicoloured",
+     "denomination": "2 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2461",
+     "colour": "Multicoloured",
+     "denomination": "4.20 zł",
+     "design": "Bull, Corinth, 7th century BC",
+     "have": true,
+     "spot": "A dark bull among flowers on a cream ground",
+     "stampIds": [
+      "mxyicll6g9qta3"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2462",
+     "colour": "Multicoloured",
+     "denomination": "4.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2463",
+     "colour": "Multicoloured",
+     "denomination": "8+4 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Stamp Day: Corinthian Vase Paintings",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797932098110,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland stamps of 1976",
+     "url": "https://www.stampworld.com/en/stamps/Poland/Postage stamps/?year=1976"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Stamp exhibitions"
+   ],
+   "year": "1976"
+  },
+  {
+   "apart": [
+    "mxyf6spudjsj5p"
+   ],
+   "at": 1797932098110,
+   "background": "Hungary issued this set of five on 19 March 1980 showing carved wooden figures from the Holy Sepulchre of Garamszentbenedek (about 1480). Yours is the 2Ft, \"Máriák az úrkoporsóról\" (the Marys from the Holy Sepulchre). Designed by Éva Zombory. It's a different issue from the 1980 Seven Wonders set.",
+   "code": "HUN-1980-02",
+   "country": "Hungary",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3443–3447; the 2Ft is Michel 3421A"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Éva Zombory"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "19 March 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Statues from Garamszentbenedek"
+    }
+   },
+   "id": "mxyicll0ce8vub",
+   "key": "hungary|1980|statues from garamszentbenedek",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3443",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3444",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "The Marys from the Holy Sepulchre",
+     "have": true,
+     "spot": "Three carved women in gold and red robes on brown",
+     "stampIds": [
+      "mxyicll8fshumb"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3445",
+     "colour": "Multicoloured",
+     "denomination": "3Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3446",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3447",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Statues from Garamszentbenedek",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797932098110,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary stamps of 1980",
+     "url": "https://www.stampworld.com/en/stamps/Hungary/Postage stamps/?year=1980"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Religion"
+   ],
+   "year": "1980"
   }
  ],
  "stamps": [
@@ -10023,6 +10610,206 @@
    "unclear": false,
    "used": "used",
    "year": "1977"
+  },
+  {
+   "at": 1797932098110,
+   "box": [
+    0.0102,
+    0.0145,
+    0.1625,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "20K",
+   "id": "mxyicll15g45b6",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "ПОЧТА СССР 1991 · 20К · Игры XXV Олимпиады · Барселона '92",
+   "setId": "mxyiclky1o00g1",
+   "spot": "A woman runner above the towers of the Sagrada Família",
+   "title": "Running, Sagrada Família",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
+  },
+  {
+   "at": 1797932098111,
+   "box": [
+    0.1727,
+    0.0145,
+    0.6818,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Czechoslovakia",
+   "denomination": "1 Kčs",
+   "id": "mxyicll2f548yy",
+   "notes": "Cancelled (Praha).",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "ČESKOSLOVENSKO · 1 Kčs",
+   "setId": "mxyiclkwsv4uag",
+   "spot": "Basketball players left, footballers right, Olympic rings in the middle",
+   "title": "Basketball and football",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1797932098112,
+   "box": [
+    0.692,
+    0.0145,
+    0.9325,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxyicll3it1bu5",
+   "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "MAGYAR POSTA · 2Ft · SZÁSZ E.: NYUGALOM · 59. BÉLYEGNAP 1986",
+   "setId": "mxyiclkx9njuhb",
+   "spot": "A woman with a laurel wreath and violet headscarf on black",
+   "title": "Endre Szász, Nyugalom (Calm)",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1986"
+  },
+  {
+   "at": 1797932098113,
+   "box": [
+    0.0102,
+    0.343,
+    0.1756,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "5ch",
+   "id": "mxyicll4kr0yrb",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "조선우표 · 5전 · DPRK 1977",
+   "setId": "mxyi6joil2n069",
+   "spot": "Gold openwork ornament round a green disc on black",
+   "title": "Gilt-bronze ornament with flame openwork, Koguryo (5th–6th century)",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797932098114,
+   "box": [
+    0.5095,
+    0.343,
+    0.6742,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "50ch",
+   "id": "mxyicll5jtsa7l",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "조선우표 · 50전 · AIR MAIL · DPRK 1977",
+   "setId": "mxyi6joil2n069",
+   "spot": "A gold crown hung with blue jade pieces on deep red",
+   "title": "Silla gold crown (5th century)",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797932098115,
+   "box": [
+    0.1858,
+    0.343,
+    0.4994,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "4.20 zł",
+   "id": "mxyicll6g9qta3",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "DZIEŃ ZNACZKA '76 · KORYNT VII WIEK P.N.E. · POLSKA ZŁ 4.20",
+   "setId": "mxyiclkzpn8ghj",
+   "spot": "A dark bull among flowers on a cream ground",
+   "title": "Bull, Corinth, 7th century BC",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1797932098116,
+   "box": [
+    0.6843,
+    0.343,
+    0.9898,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "3.50 zł",
+   "id": "mxyicll78ztsdh",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "POLSKA · 3.50 zł · W. ANDRZEJEWSKI · PWPW 82",
+   "setId": "mxyi6joht2nll9",
+   "spot": "Two brass oil lamps, one blue and one red-patterned, on white",
+   "title": "Oil lamps with blue and red glass",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1982"
+  },
+  {
+   "at": 1797932098117,
+   "box": [
+    0.0102,
+    0.6715,
+    0.1841,
+    0.9855
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxyicll8fshumb",
+   "notes": "Cancelled.",
+   "photoId": "mxyiclkv1zy589",
+   "printed": "MAGYAR POSTA · 2Ft · MÁRIÁK AZ ÚRKOPORSÓRÓL · 1980",
+   "setId": "mxyicll0ce8vub",
+   "spot": "Three carved women in gold and red robes on brown",
+   "title": "The Marys from the Holy Sepulchre",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
   }
  ],
  "photos": [
@@ -10387,6 +11174,20 @@
    "name": "20261222_092824.jpg",
    "phash": "",
    "size": 577456,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "1be11deaf9f13bfa631d1e8bf373458b",
+   "at": 1797932098110,
+   "err": "",
+   "h": 1124,
+   "hash": "d097c1bb173096852dd868f2",
+   "id": "mxyiclkv1zy589",
+   "label": "",
+   "name": "20261222_093135.jpg",
+   "phash": "",
+   "size": 600396,
    "status": "done",
    "w": 1600
   }
