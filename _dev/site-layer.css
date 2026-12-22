@@ -5,3 +5,5 @@ claude-share{display:none}
 /* View only: hide set-type and theme editing; checklist ticks show state but don't change it. */
 .kindq,#editThemes{display:none!important}
 .tick{pointer-events:none}
+/* A stamp with no research of its own: no "look it up" prompt. */
+.card:has(> .nores){display:none!important}

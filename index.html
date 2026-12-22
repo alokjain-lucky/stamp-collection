@@ -448,6 +448,8 @@ claude-share{display:none}
 /* View only: hide set-type and theme editing; checklist ticks show state but don't change it. */
 .kindq,#editThemes{display:none!important}
 .tick{pointer-events:none}
+/* A stamp with no research of its own: no "look it up" prompt. */
+.card:has(> .nores){display:none!important}
 
 </style>
 </head>
@@ -959,7 +961,7 @@ function renderStamp(){
   ${x.seenBefore&&!x.extraCopy?`<div class="note warn"><b>Photographed before?</b> This looks like a stamp already in the set, so it isn't counted as a copy. <div class="pacts" style="margin-top:8px"><button class="sec sm" data-same="${x.id}">Same stamp, remove it</button><button class="ghost sm" data-copy="${x.id}">I have another copy</button></div></div>`:''}
   ${x.unclear?`<div class="note warn"><b>This stamp needs a clearer photo.</b> ${esc(x.clarityIssue||'It was hard to read.')} <button class="pri sm" data-retk="${x.id}" style="margin-top:8px">Retake</button></div>`:''}
   ${set?`<button class="lrow" data-set="${set.id}" style="margin-top:6px"><div style="width:64px">${(stampsOf(set.id).find(s=>s.id!==x.id))?thumb(stampsOf(set.id).find(s=>s.id!==x.id)):thumb(x)}</div><div><small>${kindBadge(set)}</small><b>${esc(setTitle(set))}</b><small>${esc(setState(set)==='incomplete'?'Missing: '+missingText(set,2):setState(set)==='complete'?'You have the complete set':setState(set)==='unchecked'?'Set not looked up yet':'')}</small></div><span>${setChip(set)}</span></button>`:''}
-  <div class="card" style="margin-top:6px">${busy?`<b>Researching this stamp…</b><div class="prog run"><i></i></div><p class="small muted" style="margin:8px 0 0">Usually under two minutes. You can leave this screen.</p>`:i.at?`<b>Research saved</b><p class="small muted" style="margin:4px 0 10px">Looked up ${esc(fmtWhen(i.at))}${i.searched?' with a web search':' from Claude\'s own knowledge'}. It stays with this stamp.</p>`:`<b>Learn more about this stamp</b><p class="small muted" style="margin:4px 0 12px">Claude looks this stamp up${S.limits?.webSearch?' online':''}: catalogue numbers, designer, printing, varieties and the story behind the design. The research is saved, so it isn't repeated.</p>`}</div>
+  <div class="card" style="margin-top:6px">${busy?`<b>Researching this stamp…</b><div class="prog run"><i></i></div><p class="small muted" style="margin:8px 0 0">Usually under two minutes. You can leave this screen.</p>`:i.at?`<b>Research saved</b><p class="small muted" style="margin:4px 0 10px">Looked up ${esc(fmtWhen(i.at))}${i.searched?' with a web search':' from Claude\'s own knowledge'}. It stays with this stamp.</p>`:`<span class="nores"></span>`}</div>
   ${i.story?`<div class="gh">ABOUT THIS STAMP</div><div class="card"><p style="margin:0;white-space:pre-line">${esc(i.story)}</p></div>`:''}
   ${info.length?`<div class="gh">RESEARCHED DETAILS</div><div class="card" style="padding:4px 16px"><div class="rows">${info.map(([k,l])=>`<div class="row"><span class="k">${l}</span><span class="v">${esc(i.fields[k].v)}</span>${mark(i.fields[k].c)}</div>`).join('')}</div>${legend()}</div>`:''}
   ${i.doubts?`<p class="note warn">${esc(i.doubts)}</p>`:''}
