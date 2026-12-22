@@ -1,10 +1,10 @@
 {
- "exportedAt": 1797927729241,
+ "exportedAt": 1797928145036,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 44,
   "stamps": 69,
-  "photos": 19
+  "photos": 23
  },
  "sets": [
   {
@@ -3399,7 +3399,7 @@
    "background": "Between 1976 and 1980 the Soviet Union issued a long run of semi-postal stamps ahead of the Moscow Olympic Games. Each stamp has a second value (the surcharge), and that money went to the Olympic organising fund. This March 1980 set, designed by Nikolai Litvinov, shows five athletics field events: pole vault, discus, javelin, hammer and shot put, plus a relay-race miniature sheet. The hammer throw was a strong event for the USSR: at the Games, Yuriy Sedykh won with a world record of 81.80 m and Soviet athletes took all three medals.",
    "code": "USSR-1980-01",
    "country": "USSR",
-   "doubts": "The 16k hammer thrower stamp fits the 16k + 6k hammer throw stamp of this set (Mi 4935). The '+6' surcharge may have been missed when the photo was read, so please check for it. If your stamp really shows only '16' with no '+6', it may come from a different issue. The sources found call this design a hammer-throw athlete, not a sculpture, so the word 'sculpture' in the set name is not confirmed. Your other stamp ('Sculpture of an athlete', with no readable value) can't be matched to one stamp in the set. Its sport and value are needed to place it, so it is marked -1 for now. It could be any of the five stamps, or a stamp from another of the many Moscow-80 issues.",
+   "doubts": "Both of your stamps fit this set: the 16k hammer thrower (brown border) and the discus thrower in the violet border, whose faint value reads 6, so it fits the 6k + 3k discus stamp. On both stamps the + surcharge is too faint or under the postmark to read in the photo.",
    "fields": {
     "catalogue_refs": {
      "c": "confirmed",
@@ -3470,13 +3470,16 @@
      "spot": "Athlete going over the bar on a long pole; this is the lowest value, 4+2."
     },
     {
-     "c": "confirmed",
+     "c": "likely",
      "catalogue": "Mi 4933, SG 4974, Scott B98, Yv 4676, Zag 4991",
      "colour": "Multicoloured",
      "denomination": "6k + 3k",
      "design": "Discus throw",
-     "have": false,
-     "spot": "Thrower holding a flat disc, with the value 6+3."
+     "have": true,
+     "spot": "A green bronze-style discus thrower inside a violet border",
+     "stampIds": [
+      "mxyf6ssgjio831"
+     ]
     },
     {
      "c": "confirmed",
@@ -6649,10 +6652,10 @@
   {
    "at": 1797926788567,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.01,
+    0.0216,
+    0.2907,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6661,7 +6664,7 @@
    "denomination": "1Ft",
    "id": "mxyf6ssbntak91",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8w7kcl79",
    "printed": "MAGYAR POSTA · 1Ft · Pheidiasz Zeusz-szobra · 1980 · DUDÁS L.",
    "setId": "mxyf6spudjsj5p",
    "spot": "Map of Olympia and Arkadia beside the seated gold Zeus in a temple",
@@ -6674,10 +6677,10 @@
   {
    "at": 1797926788568,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.3008,
+    0.0216,
+    0.4624,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6686,7 +6689,7 @@
    "denomination": "1L",
    "id": "mxyf6ssc7nacfj",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8w7kcl79",
    "printed": "POSTA ROMANA · C.M.-atletism Tokyo'91 · 1991 · EUGEN PALADE",
    "setId": "mxyf258vdsxwma",
    "spot": "A woman runner in white and red striding across a pink background",
@@ -6699,10 +6702,10 @@
   {
    "at": 1797926788569,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.4724,
+    0.0216,
+    0.6658,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6711,7 +6714,7 @@
    "denomination": "5K",
    "id": "mxyf6ssda6ckzw",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8w7kcl79",
    "printed": "POSTES LAO 1988 · KIP 5 · COREE 88",
    "setId": "mxyf6spv2nhtk8",
    "spot": "A runner in a white vest leaping in front of a crowd, Olympic rings at top",
@@ -6724,10 +6727,10 @@
   {
    "at": 1797926788570,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.6759,
+    0.0216,
+    0.8225,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6736,7 +6739,7 @@
    "denomination": "200đ",
    "id": "mxyf6sseq9v9dy",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8w7kcl79",
    "printed": "VIETNAM BUU CHINH · 200đ · XI ASIAN GAMES BEIJING 1990 · 1990",
    "setId": "mxyf6spwe7sk6f",
    "spot": "Players in red and green reaching for the ball on a blue striped ground",
@@ -6749,10 +6752,10 @@
   {
    "at": 1797926788571,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.8325,
+    0.0216,
+    0.99,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6761,7 +6764,7 @@
    "denomination": "1K",
    "id": "mxyf6ssfqvj94w",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8w7kcl79",
    "printed": "ПОЧТА СССР · 1к · МЕЖДУНАРОДНЫЕ СОРЕВНОВАНИЯ · 1984",
    "setId": "mxyf6spx0fac5k",
    "spot": "Two purple figures leaping for a ball over a purple ribbon, on grey",
@@ -6774,25 +6777,25 @@
   {
    "at": 1797926788572,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.01,
+    0.5108,
+    0.3104,
+    0.9784
    ],
-   "clarityIssue": "The value and the country name are too faint to read; a close photo of the top left corner would help.",
+   "clarityIssue": "",
    "colour": "Multicoloured",
-   "conf": "low",
+   "conf": "medium",
    "country": "USSR",
-   "denomination": "",
+   "denomination": "6k + 3k",
    "flag": true,
-   "notes": "Cancelled. The wording is Russian, but I couldn't confirm the country or find the set.",
-   "photoId": "",
-   "printed": "1980 · Игры XXII Олимпиады Москва-80",
+   "notes": "Cancelled. The value prints very faintly; it reads as 6, and the +3 surcharge isn't visible in the photo. Same set as the 16k hammer thrower.",
+   "photoId": "mxyfxx8w7kcl79",
+   "printed": "1980 · Игры XXII Олимпиады Москва-80 · 6 (faint)",
    "setId": "mxyf6spy87dlme",
-   "spot": "A green bronze nude figure with one arm raised, inside a wide violet border",
-   "title": "Sculpture of an athlete",
+   "spot": "A green bronze discus thrower inside a wide violet border",
+   "title": "Discus throw",
    "type": "stamp",
-   "unclear": true,
+   "unclear": false,
    "used": "used",
    "year": "1980",
    "id": "mxyf6ssgjio831"
@@ -6800,10 +6803,10 @@
   {
    "at": 1797927262882,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0107,
+    0.0145,
+    0.1739,
+    0.3285
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6812,7 +6815,7 @@
    "denomination": "½c",
    "id": "mxyfgyrqk5v16u",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "GRENADA · CHRISTMAS 1974 · ½c",
    "setId": "mxyfgyp97qyvaw",
    "spot": "A Renaissance Madonna with the Child and an angel, green Christmas lettering at the side",
@@ -6825,10 +6828,10 @@
   {
    "at": 1797927262883,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.1846,
+    0.0145,
+    0.3296,
+    0.3285
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6837,7 +6840,7 @@
    "denomination": "40h",
    "id": "mxyfgyrrfohrga",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "ČESKOSLOVENSKO · MISTROVSTVÍ EVROPY V ATLETICE 1978 · PRAHA '78 · 40h",
    "setId": "mxyfgypazmy0vj",
    "spot": "A drawn shot putter in blue and yellow crouching to throw",
@@ -6850,10 +6853,10 @@
   {
    "at": 1797927262884,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.3403,
+    0.0145,
+    0.6615,
+    0.3285
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6862,7 +6865,7 @@
    "denomination": "16K",
    "id": "mxyfgyrsmkcpc6",
    "notes": "Cancelled. Same series as the violet-border sculpture stamp.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "ПОЧТА СССР · 16 · 1980 · Игры XXII Олимпиады Москва-80",
    "setId": "mxyf6spy87dlme",
    "spot": "A blue sculpted hammer thrower inside a brown border",
@@ -6875,10 +6878,10 @@
   {
    "at": 1797927262885,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0107,
+    0.343,
+    0.5601,
+    0.657
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6887,7 +6890,7 @@
    "denomination": "20h",
    "id": "mxyfgyrt34jdbw",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "ČESKOSLOVENSKO · VYSOKÁ ŠKOLA VÝTVARNÝCH UMENÍ V BRATISLAVE · 1949 1979 · 20h",
    "setId": "mxyfgypbdj2b5o",
    "spot": "Fine engraved figures and faces in black and brown",
@@ -6900,10 +6903,10 @@
   {
    "at": 1797927262886,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.5707,
+    0.343,
+    0.8123,
+    0.657
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6912,7 +6915,7 @@
    "denomination": "15s",
    "id": "mxyfgyruddk2g0",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "REPUBLIQUE DE GUINEE · MONTREAL 1976 · JEUX DE LA XXIe OLYMPIADE · 15s",
    "setId": "mxyfgypc04sqj4",
    "spot": "An athlete in yellow and green leaping across a red track",
@@ -6925,10 +6928,10 @@
   {
    "at": 1797927262887,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0107,
+    0.6715,
+    0.242,
+    0.9855
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6937,7 +6940,7 @@
    "denomination": "10K",
    "id": "mxyfgyrvwv3ls8",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "ПОЧТА СССР · 10к · 1971 · 5-я летняя Спартакиада народов СССР",
    "setId": "mxyfgypeukbh88",
    "spot": "Two basketball players drawn in dark blue on pale blue, a hoop at top left",
@@ -6950,10 +6953,10 @@
   {
    "at": 1797927262888,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.823,
+    0.343,
+    0.9893,
+    0.657
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6962,7 +6965,7 @@
    "denomination": "40f",
    "id": "mxyfgyrwkbvii2",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "MAGYAR POSTA · 40f · ZOMBORY ÉVA · 72",
    "setId": "mxyfgypdb14195",
    "spot": "A bright arched stained glass window in red, blue and yellow",
@@ -6975,10 +6978,10 @@
   {
    "at": 1797927262889,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.2527,
+    0.6715,
+    0.4244,
+    0.9855
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -6987,7 +6990,7 @@
    "denomination": "6c",
    "id": "mxyfgyrxz3jtej",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8xoacjyz",
    "printed": "Cuba · CORREOS 1983 · 6 · XXIII JUEGOS OLIMPICOS LOS ANGELES 84",
    "setId": "mxyfgypfdrgsay",
    "spot": "Basketball players jumping for the ball under a hoop, Olympic rings at bottom",
@@ -7000,10 +7003,10 @@
   {
    "at": 1797927432159,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0107,
+    0.0216,
+    0.1799,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7012,7 +7015,7 @@
    "denomination": "4K",
    "id": "mxyfkldvtcnuqm",
    "notes": "Cancelled. The value is under the postmark; 4K is what the catalogue lists for this painting.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "ПОЧТА СССР 1979 · А. М. Лопухов · В Петроград · 1953",
    "setId": "mxyfklbei4umc2",
    "spot": "A dark painting with Lenin in a cap at the right, captions in a white band below",
@@ -7025,10 +7028,10 @@
   {
    "at": 1797927432160,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.1906,
+    0.0216,
+    0.3406,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7037,7 +7040,7 @@
    "denomination": "2.50 zł",
    "id": "mxyfkldwkrcqnw",
    "notes": "Cancelled. The paper is thinned and torn along the top left.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "POLSKA · 2.50 zł · MIĘDZYNARODOWY KONKURS SKRZYPCOWY IM. H. WIENIAWSKIEGO · S. MAŁECKI PWPW 81",
    "setId": "mxyfklbffydrjr",
    "spot": "Wieniawski's profile above a brown violin scroll on a pale ground",
@@ -7050,10 +7053,10 @@
   {
    "at": 1797927432161,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.3513,
+    0.0216,
+    0.7013,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7062,7 +7065,7 @@
    "denomination": "50 st",
    "id": "mxyfkldxu82ni6",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "БЪЛГАРИЯ · BULGARIA · 0.50 · ЛЕТНИ ОЛИМПИЙСКИ ИГРИ БАРСЕЛОНА '92 · ХР. АЛЕКСИЕВ 1992",
    "setId": "mxyfklbgi66bgv",
    "spot": "A high jumper clearing a green bar, green streaks behind",
@@ -7075,10 +7078,10 @@
   {
    "at": 1797927432162,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.7121,
+    0.0216,
+    0.8507,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7087,7 +7090,7 @@
    "denomination": "1 st",
    "id": "mxyfkldy3ynant",
    "notes": "Cancelled. Still joined to the 2 st as a pair.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 1",
    "setId": "mxyfklbhtpobvo",
    "spot": "A dark brown woodcarving of scrolling leaves and figures",
@@ -7100,10 +7103,10 @@
   {
    "at": 1797927432163,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.8507,
+    0.0216,
+    0.9893,
+    0.4892
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7112,7 +7115,7 @@
    "denomination": "2 st",
    "id": "mxyfkldzr0b3z3",
    "notes": "Cancelled. Still joined to the 1 st as a pair.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 2",
    "setId": "mxyfklbhtpobvo",
    "spot": "A dark brown woodcarving with figures around a small plaque",
@@ -7125,10 +7128,10 @@
   {
    "at": 1797927432164,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0107,
+    0.5108,
+    0.1714,
+    0.9784
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7137,7 +7140,7 @@
    "denomination": "Db 25",
    "id": "mxyfkle0okhkd8",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8ygdga7c",
    "printed": "S. TOMÉ E PRÍNCIPE · NATAL 89 · Db 25 · RUBENS · 1989",
    "setId": "mxyfklbi5puv28",
    "spot": "A crowded warm-toned Rubens scene with NATAL 89 at the top",
@@ -7150,10 +7153,10 @@
   {
    "at": 1797927546252,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.0106,
+    0.0423,
+    0.3227,
+    0.9577
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7162,7 +7165,7 @@
    "denomination": "6+3K",
    "flag": false,
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8zbmsr6k",
    "printed": "ПОЧТА СССР · 6к+3к · 1979 · Игры XXII Олимпиады Москва 80",
    "setId": "mxyfklbei4umc2",
    "spot": "Two bronze-toned basketball players leaping for the ball on white",
@@ -7176,10 +7179,10 @@
   {
    "at": 1797927546253,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.3333,
+    0.0423,
+    0.5098,
+    0.9577
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7188,7 +7191,7 @@
    "denomination": "40f",
    "id": "mxyfn1f5zblvla",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8zbmsr6k",
    "printed": "MAGYAR POSTA · 40f · XVII. OLYMPIA · ROMA MCMLX",
    "setId": "mxyfn1copt7cwt",
    "spot": "A black vase-style figure holding a ball inside a Greek key ring, on pale yellow",
@@ -7201,10 +7204,10 @@
   {
    "at": 1797927546254,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.5204,
+    0.0423,
+    0.6986,
+    0.9577
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7213,7 +7216,7 @@
    "denomination": "1c",
    "id": "mxyfn1f60vl5wh",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8zbmsr6k",
    "printed": "CUBA correos · 1991 · 1 · JUEGOS OLIMPICOS BARCELONA 92",
    "setId": "mxyfn1cpkx3tmq",
    "spot": "A long jumper in red over a large pale blue letter B",
@@ -7226,10 +7229,10 @@
   {
    "at": 1797927546255,
    "box": [
-    0,
-    0,
-    1,
-    1
+    0.7092,
+    0.0423,
+    0.9894,
+    0.9577
    ],
    "clarityIssue": "",
    "colour": "Multicoloured",
@@ -7238,7 +7241,7 @@
    "denomination": "1K",
    "id": "mxyfn1f7bqwnfz",
    "notes": "Cancelled.",
-   "photoId": "",
+   "photoId": "mxyfxx8zbmsr6k",
    "printed": "POSTES LAO · 1987 · 1K · Jeux Olympiques COREE 88",
    "setId": "mxyfn1cqwxmjuy",
    "spot": "A black and red Greek vase above a woman athlete in red",
@@ -7515,6 +7518,62 @@
    "status": "done",
    "w": 1600,
    "id": "mxyf258k5007n8"
+  },
+  {
+   "assetId": "407da3d50da5c7e40776a90a6769c639",
+   "at": 1797928054160,
+   "err": "",
+   "h": 743,
+   "hash": "f9393520b81287746d354517",
+   "id": "mxyfxx8w7kcl79",
+   "label": "",
+   "name": "20261222_080402.jpg",
+   "phash": "",
+   "size": 673319,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "3cdbf81b6d7d72ac5e638f5443cf14a7",
+   "at": 1797928054161,
+   "err": "",
+   "h": 1179,
+   "hash": "7f17cf0578465b788e6d1f16",
+   "id": "mxyfxx8xoacjyz",
+   "label": "",
+   "name": "20261222_081141.jpg",
+   "phash": "",
+   "size": 729935,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "5390393d317e9e94287c2e8b18d564d1",
+   "at": 1797928054162,
+   "err": "",
+   "h": 794,
+   "hash": "90649abc317baba547e45d3e",
+   "id": "mxyfxx8ygdga7c",
+   "label": "",
+   "name": "20261222_081404.jpg",
+   "phash": "",
+   "size": 690855,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "bfccf854970d2f44f8fefe862ed8807c",
+   "at": 1797928054163,
+   "err": "",
+   "h": 403,
+   "hash": "6c4d65677f116847972a5dca",
+   "id": "mxyfxx8zbmsr6k",
+   "label": "",
+   "name": "20261222_081721.jpg",
+   "phash": "",
+   "size": 569499,
+   "status": "done",
+   "w": 1600
   }
  ]
 }
