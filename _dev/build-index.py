@@ -49,6 +49,8 @@ s = first(s, 'Write their set codes in your album, then mark them as noted.',
           'Stamps not yet marked as noted in the stamp tool.')
 s = first(s, "`<b>Learn more about this stamp</b><p class=\"small muted\" style=\"margin:4px 0 12px\">Claude looks this stamp up${S.limits?.webSearch?' online':''}: catalogue numbers, designer, printing, varieties and the story behind the design. The research is saved, so it isn't repeated.</p>`",
           '`<span class="nores"></span>`')
+s = first(s, '<div class="toast" id="toast" role="status"></div>\n<script>',
+          '<footer class="sitefoot">A view-only copy of the stamp sorting tool. Stamps are added and researched there, then copied here.</footer>\n<div class="toast" id="toast" role="status"></div>\n<script>')
 
 (root / 'index.html').write_text(s, encoding='utf-8')
 print('index.html written,', len(s), 'characters')

@@ -1,5 +1,7 @@
 # Stamp collection (backup)
 
+**Site:** https://alokjain-lucky.github.io/stamp-collection/
+
 A view-only copy of Alok's stamp collection, kept outside Claude so the
 information is safe. The sets, stamps, research, album codes and photos all
 come from the stamp sorting tool in Claude, where new stamps are added and
