@@ -24,3 +24,19 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 .src a{text-decoration-color:color-mix(in srgb,var(--pri) 35%,transparent);text-underline-offset:3px}
 .sitefoot{max-width:1100px;margin:0 auto;padding:8px 16px 40px;color:var(--soft);font-size:12.5px;text-align:center}
 @media(min-width:900px){main{padding-left:28px;padding-right:28px}}
+/* Stamps whose photo wasn't kept in the tool: a calm placeholder, not a grey block. */
+.perf .crop:not([style*="background-image"]){position:relative;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,transparent 8px 16px),var(--card);outline:1px dashed var(--line);outline-offset:-1px}
+.perf .crop:not([style*="background-image"])::after{content:"No photo";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:var(--soft);letter-spacing:.02em}
+#notedAll{display:none!important}
+/* Phones: one scrolling row of stamps per set and one scrolling row of filters. */
+@media(max-width:640px){
+  .strip{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:6px;margin-right:-16px;padding-right:16px}
+  .strip::-webkit-scrollbar{display:none}
+  .sl{width:84px!important}.sl .perf{width:84px!important}
+  .fchips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+  .fchips::-webkit-scrollbar{display:none}
+  .fchips button{flex:none}
+  .entry{padding:14px}
+  .country{margin-top:22px}
+  .sitefoot{padding-bottom:96px}
+}

@@ -467,6 +467,22 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 .src a{text-decoration-color:color-mix(in srgb,var(--pri) 35%,transparent);text-underline-offset:3px}
 .sitefoot{max-width:1100px;margin:0 auto;padding:8px 16px 40px;color:var(--soft);font-size:12.5px;text-align:center}
 @media(min-width:900px){main{padding-left:28px;padding-right:28px}}
+/* Stamps whose photo wasn't kept in the tool: a calm placeholder, not a grey block. */
+.perf .crop:not([style*="background-image"]){position:relative;background:repeating-linear-gradient(135deg,var(--tint) 0 8px,transparent 8px 16px),var(--card);outline:1px dashed var(--line);outline-offset:-1px}
+.perf .crop:not([style*="background-image"])::after{content:"No photo";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:var(--soft);letter-spacing:.02em}
+#notedAll{display:none!important}
+/* Phones: one scrolling row of stamps per set and one scrolling row of filters. */
+@media(max-width:640px){
+  .strip{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:6px;margin-right:-16px;padding-right:16px}
+  .strip::-webkit-scrollbar{display:none}
+  .sl{width:84px!important}.sl .perf{width:84px!important}
+  .fchips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+  .fchips::-webkit-scrollbar{display:none}
+  .fchips button{flex:none}
+  .entry{padding:14px}
+  .country{margin-top:22px}
+  .sitefoot{padding-bottom:96px}
+}
 
 </style>
 </head>
@@ -1055,11 +1071,11 @@ function renderNew(){
   const groups=[...G.entries()].map(([sid,arr])=>{const set=S.sets.get(sid);const old=!!set&&stampsOf(set.id).some(x=>!isNew(x));return {sid,set,arr,old}});
   const nOld=groups.filter(g=>g.old).length,nFresh=groups.length-nOld;
   if(S.nf==='old'&&!nOld||S.nf==='fresh'&&!nFresh)S.nf='all';
-  $('#newLead').textContent=N.length?`${N.length} new stamp${N.length>1?'s':''} in ${groups.length} set${groups.length>1?'s':''}. Write the code in your album, then tap Noted.`:'';
+  $('#newLead').textContent=N.length?`${N.length} new stamp${N.length>1?'s':''} in ${groups.length} set${groups.length>1?'s':''}, not yet marked as noted in the stamp tool.`:'';
   $('#nchips').hidden=!N.length;$('#nview').hidden=!N.length;$$('#nview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.nview===S.nview));
   $('#nchips').innerHTML=[['all','All',groups.length],['old','Add to a set you have',nOld],['fresh','New sets',nFresh]].map(([k,l,c])=>k!=='all'&&!c?'':`<button data-nf="${k}" aria-pressed="${S.nf===k}">${l}<em>${c}</em></button>`).join('');
   $('#notedAll').hidden=!N.length||ro||groups.length<2;
-  if(!N.length){$('#newList').innerHTML=`<div class="card empty"><h3>All noted</h3><p class="muted">New stamps show up here until you mark them as noted.</p>${ro?'':'<button class="pri" data-add="1">Add stamps</button>'}</div>`;return}
+  if(!N.length){$('#newList').innerHTML=`<div class="card empty"><h3>All noted</h3><p class="muted">New stamps show up here until they are marked as noted in the stamp tool.</p>${ro?'':'<button class="pri" data-add="1">Add stamps</button>'}</div>`;return}
   const list=groups.filter(g=>S.nf==='all'||(S.nf==='old')===g.old).sort((a,b)=>Math.max(...b.arr.map(x=>x.at||0))-Math.max(...a.arr.map(x=>x.at||0)));
   if(S.nview==='cards'){$('#newList').innerHTML=`<div class="ngrid">${list.map(({sid,set,arr,old})=>{
     const code=set?setCode(set):'';const {have,total}=set?haveCount(set):{have:0,total:0};

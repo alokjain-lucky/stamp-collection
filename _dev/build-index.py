@@ -51,6 +51,8 @@ s = first(s, "`<b>Learn more about this stamp</b><p class=\"small muted\" style=
           '`<span class="nores"></span>`')
 s = first(s, '<div class="toast" id="toast" role="status"></div>\n<script>',
           '<footer class="sitefoot">A view-only copy of the stamp sorting tool. Stamps are added and researched there, then copied here.</footer>\n<div class="toast" id="toast" role="status"></div>\n<script>')
+s = first(s, ". Write the code in your album, then tap Noted.`", ", not yet marked as noted in the stamp tool.`")
+s = first(s, '<p class="muted">New stamps show up here until you mark them as noted.</p>', '<p class="muted">New stamps show up here until they are marked as noted in the stamp tool.</p>')
 
 (root / 'index.html').write_text(s, encoding='utf-8')
 print('index.html written,', len(s), 'characters')
