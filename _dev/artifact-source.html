@@ -436,6 +436,34 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 #hoverPrev img.hpim{display:block;width:100%;height:auto;border-radius:6px}
 @media(prefers-reduced-motion:reduce){#hoverPrev{transition:none}}
 @media print{#hoverPrev{display:none!important}}
+
+/* album labels */
+.side .navi[data-nav=labels]{}
+@media(max-width:899px){.side .navi[data-nav=labels]{display:none}}
+@media(min-width:900px){body[data-view=labels] main{max-width:1280px}}
+.lbx-ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:4px 0 14px}
+.lbx-ctl label.f{margin:0 0 4px}
+.lbx-ctl .lbx-size{flex:1 1 280px;max-width:420px}
+.lbx-ctl .lbx-cut{display:flex;align-items:center;gap:8px;min-height:46px;font-size:14.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.lbx-ctl .lbx-cut input{width:18px;height:18px;min-height:0;accent-color:var(--pri)}
+.lbx-wrap{display:grid;gap:18px}
+@media(min-width:1100px){.lbx-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.lbx-prev{position:sticky;top:78px}}
+.lbx-list{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.lbx-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);cursor:pointer}
+.lbx-row:first-child{border-top:0}
+.lbx-row input{width:18px;height:18px;min-height:0;accent-color:var(--pri);margin:0}
+.lbx-row .lbx-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;font-weight:700;letter-spacing:.02em}
+.lbx-row b{display:block;font-size:14.5px;font-weight:600;line-height:1.3;margin-top:1px}
+.lbx-row small{display:block;font-size:12.5px;color:var(--soft);margin-top:1px}
+.lbx-row small.ok{color:var(--ok)}.lbx-row small.warn{color:var(--warn)}
+.lbx-row.off{opacity:.55;cursor:default}
+.lbx-row .ghost{min-height:36px;font-size:13.5px;padding:4px 8px}
+.lbx-sum{font-size:14px;color:var(--soft);margin:0 0 10px}
+.lbx-pages{display:grid;gap:14px}
+.lbx-page{background:#fff;border-radius:4px;box-shadow:0 2px 14px rgba(0,0,0,.14);overflow:hidden;line-height:0}
+.lbx-page svg{display:block;width:100%;height:auto}
+.lbx-pn{font-size:12.5px;color:var(--soft);text-align:center;margin-top:-6px}
+.lbx-empty{padding:40px 16px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:12px;font-size:14.5px}
 </style>
 </head>
 <body>
@@ -455,6 +483,7 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
   <button class="navi" data-nav="countries"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>Countries</span><em id="nn-countries"></em></button>
   <button class="navi" data-nav="themes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Themes</span><em id="nn-themes"></em></button>
   <button class="navi" data-nav="print"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span>To print</span><em id="nn-print"></em></button>
+  <button class="navi" data-nav="labels"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9.5h6M7 13h10M7 16h4"/></svg><span>Labels</span><em id="nn-labels"></em></button>
   <button class="navi" data-nav="todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg><span>Needs you</span><em id="nn-todo" class="red"></em></button>
 </nav>
 <input id="camIn" class="vh" type="file" accept="image/*" capture="environment">
@@ -493,7 +522,7 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
   <section class="view" id="v-stamp" aria-live="polite"></section>
 
   <section class="view" id="v-new" aria-labelledby="h-new">
-    <div class="cathead"><div><h2 id="h-new">New stamps</h2><p class="lead" id="newLead"></p></div></div>
+    <div class="cathead"><div><h2 id="h-new">New stamps</h2><p class="lead" id="newLead"></p></div><button class="sec" data-nav="labels">Print album labels</button></div>
     <div class="nbar"><div class="fchips" id="nchips" role="group" aria-label="Show"></div><div class="vsw" id="nview" role="group" aria-label="View"><button data-nview="cards">Cards</button><button data-nview="list">List</button></div></div>
     <div id="newList"></div>
     <div style="margin-top:18px;text-align:center"><button class="ghost" id="notedAll" hidden>Mark everything as noted</button></div>
@@ -515,6 +544,26 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
     <h2 id="h-todo">Needs you</h2>
     <p class="lead" style="margin-top:6px">Only the things that need your decision. Everything else runs on its own.</p>
     <div id="todoList"></div>
+  </section>
+
+  <section class="view" id="v-labels" aria-labelledby="h-labels">
+    <div class="cathead"><div><h2 id="h-labels">Album labels</h2><p class="lead" id="lbLead">A label for each set, laid out on A4 paper to print and cut out. The stamp count is left blank so you can write it by hand.</p></div></div>
+    <div class="lbx-ctl">
+      <div class="lbx-size"><label class="f" for="lbSize">Label size</label><select id="lbSize"></select></div>
+      <label class="lbx-cut"><input type="checkbox" id="lbCut"> Cut lines</label>
+    </div>
+    <div class="fchips" id="lbQuick" role="group" aria-label="Choose labels"></div>
+    <div class="lbx-wrap">
+      <div>
+        <div class="toolbar" style="margin-top:6px">
+          <button class="pri" id="lbPdf">Download PDF</button>
+          <button class="sec" id="lbMark">Mark as labelled</button>
+        </div>
+        <p class="note warn" id="lbNote" hidden></p>
+        <div class="lbx-list" id="lbList"></div>
+      </div>
+      <div class="lbx-prev"><p class="lbx-sum" id="lbSum"></p><div class="lbx-pages" id="lbPages"></div></div>
+    </div>
   </section>
 
   <section class="view" id="v-sheet">
@@ -687,7 +736,7 @@ function getPrint(id){return String(id||'').startsWith('st_')?stampSet(S.stamps.
 function savePrint(obj){if(obj.virt){const st=S.stamps.get(obj.stampId);if(st)put('stamps',{...st,display:obj.display})}else put('sets',obj)}
 
 /* ---------- navigation ---------- */
-const VIEWS=['cat','set','sheet','photos','photo','stamp','todo','countries','themes','new'];
+const VIEWS=['cat','set','sheet','photos','photo','stamp','todo','countries','themes','new','labels'];
 const ALIAS={home:'cat',sets:'cat',stamps:'cat',add:'cat'};
 function go(view,id,push=true){
   S.navigated=true;view=ALIAS[view]||view;
@@ -706,8 +755,8 @@ function fromHash(){
   else if(VIEWS.includes(h)){S.view=h;S.navigated=true}else if(ALIAS[h]){S.view=ALIAS[h]}
 }
 addEventListener('hashchange',()=>{fromHash();render()});
-function navKey(){if(S.view==='todo')return 'todo';if(S.view==='new')return 'new';if(S.view==='countries')return 'countries';if(S.view==='themes')return 'themes';if(S.view==='cat'&&S.fCountry)return 'countries';if(S.view==='cat'&&S.fTheme)return 'themes';if(S.view==='photo')return 'photos';if(S.view==='cat')return S.tab==='photos'?'photos':S.fc==='notprinted'?'print':'sets';if(S.view==='stamp'&&S.from?.[0]==='photo')return 'photos';return 'sets'}
-function goNav(k){if(k==='todo')return go('todo');if(k==='new')return go('new');if(k==='countries'||k==='themes'){S.fCountry='';S.fTheme='';return go(k)}if(k==='sets'){S.fCountry='';S.fTheme=''}S.tab=k==='photos'?'photos':'sets';if(k==='print')S.fc='notprinted';else if(k==='sets'&&S.fc==='notprinted')S.fc='all';go('cat')}
+function navKey(){if(S.view==='labels')return 'labels';if(S.view==='todo')return 'todo';if(S.view==='new')return 'new';if(S.view==='countries')return 'countries';if(S.view==='themes')return 'themes';if(S.view==='cat'&&S.fCountry)return 'countries';if(S.view==='cat'&&S.fTheme)return 'themes';if(S.view==='photo')return 'photos';if(S.view==='cat')return S.tab==='photos'?'photos':S.fc==='notprinted'?'print':'sets';if(S.view==='stamp'&&S.from?.[0]==='photo')return 'photos';return 'sets'}
+function goNav(k){if(k==='labels')return go('labels');if(k==='todo')return go('todo');if(k==='new')return go('new');if(k==='countries'||k==='themes'){S.fCountry='';S.fTheme='';return go(k)}if(k==='sets'){S.fCountry='';S.fTheme=''}S.tab=k==='photos'?'photos':'sets';if(k==='print')S.fc='notprinted';else if(k==='sets'&&S.fc==='notprinted')S.fc='all';go('cat')}
 function crumbsHTML(){
   const C=[],L=(label,v,id)=>C.push(`<button data-cv="${v}" data-ci="${id||''}">${esc(label)}</button>`),cur=t=>C.push(`<span class="cur">${esc(t)}</span>`);
   const setC=set=>{L('Sets','sets');if(countryOf(set))C.push(`<span>${esc(countryOf(set))}</span>`)};
@@ -757,11 +806,11 @@ function render(){
   if(S.view==='photo'&&S.ready&&!S.photos.has(S.photoId)){S.view='cat';S.tab='photos'}
   $$('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+S.view));document.body.dataset.view=S.view;
   const set=S.sets.get(S.setId);
-  $('#ttl').textContent={cat:'Stamp catalogue',set:isSingle(set)?'Single stamp':'Catalogue entry',sheet:'Print',photos:'Your photos',photo:'Photo',stamp:'Stamp',todo:'Needs you',countries:'Countries',themes:'Themes',new:'New stamps'}[S.view];
-  $('#back').hidden=S.view==='cat'||S.view==='todo'||S.view==='countries'||S.view==='themes'||S.view==='new';
+  $('#ttl').textContent={cat:'Stamp catalogue',set:isSingle(set)?'Single stamp':'Catalogue entry',sheet:'Print',photos:'Your photos',photo:'Photo',stamp:'Stamp',todo:'Needs you',countries:'Countries',themes:'Themes',new:'New stamps',labels:'Album labels'}[S.view];
+  $('#back').hidden=S.view==='cat'||S.view==='todo'||S.view==='countries'||S.view==='themes'||S.view==='new'||S.view==='labels';
   $('#crumbs').innerHTML=crumbsHTML();
   const nk=navKey();$$('.side .navi').forEach(b=>b.setAttribute('aria-current',b.dataset.nav===nk));
-  if(S.ready){const all=[...S.sets.values()];$('#nn-sets').textContent=all.length||'';const np=all.filter(x=>printState(x)!=='yes'&&setState(x)!=='busy').length;$('#nn-print').textContent=np||'';const td=todoItems().length;$('#nn-todo').textContent=td||'';$('#nn-countries').textContent=countryGroups().length||'';$('#nn-new').textContent=newStamps().length||'';$('#nn-themes').textContent=themeGroups().length||''}
+  if(S.ready){const all=[...S.sets.values()];$('#nn-sets').textContent=all.length||'';const np=all.filter(x=>printState(x)!=='yes'&&setState(x)!=='busy').length;$('#nn-print').textContent=np||'';const td=todoItems().length;$('#nn-todo').textContent=td||'';$('#nn-countries').textContent=countryGroups().length||'';$('#nn-new').textContent=newStamps().length||'';$('#nn-themes').textContent=themeGroups().length||'';$('#nn-labels').textContent=lbSets().filter(x=>setCode(x)&&lbState(x)!=='yes').length||''}
   $('#noClaude').hidden=!(S.ready&&!S.canSee)||S.canWrite===false;
   $('#viewOnlyNote').hidden=S.canWrite!==false;$('#addBtn').hidden=S.canWrite===false;
   if(S.view==='cat')renderCat();
@@ -774,6 +823,7 @@ function render(){
   if(S.view==='new')renderNew();
   if(S.view==='themes')renderGroups('themes');
   if(S.view==='sheet')renderSheet();
+  if(S.view==='labels')renderLabels();
   syncPill();
 }
 const renderBatch=()=>{if(S.view==='todo')renderTodo();if(S.view==='cat'){renderActivity();if(S.tab==='photos')renderPhotoPane()}if(S.view==='photos')renderPhotos();if(S.view==='photo')renderPhoto()};
@@ -1667,6 +1717,111 @@ function addByHand(qid){
   const st={id:rid(),photoId:q.photoId,box:[0,0,1,1],title:'',country:'',year:'',denomination:'',colour:'',used:'unclear',conf:'low',setId:set,at:Date.now()};
   put('stamps',st);q.state='done';q.msg='Added. Fill in the details.';render();editStamp(st.id);
 }
+
+/* ---------- album labels (A4 sheets to cut out) ---------- */
+const LBSIZES={compact:{w:63.5,h:33.9,cols:3,rows:8,name:'Compact'},std:{w:63.5,h:38.1,cols:3,rows:7,name:'Standard'},wide:{w:99.1,h:38.1,cols:2,rows:7,name:'Wide'},large:{w:99.1,h:46,cols:2,rows:6,name:'Large'}};
+const PTMM=0.3528;
+S.lb=(()=>{let o={};try{o=JSON.parse(localStorage.getItem('stampLabels')||'{}')||{}}catch{}return {size:LBSIZES[o.size]?o.size:'std',cut:o.cut!==false,sel:null}})();
+function lbSave(){try{localStorage.setItem('stampLabels',JSON.stringify({size:S.lb.size,cut:S.lb.cut}))}catch{}}
+function lbSets(){return [...S.sets.values()].filter(x=>!x.virt).sort((a,b)=>{const ca=setCode(a),cb=setCode(b);if(!ca!==!cb)return ca?-1:1;return ca.localeCompare(cb)||setTitle(a).localeCompare(setTitle(b))})}
+function lbAutoName(set){return setTitle(set).replace(/\s*\((?:[^()]|\([^()]*\))*\)/g,m=>/issue|series|colnect/i.test(m)?'':m).replace(/\s+/g,' ').trim()}
+function lbText(set){const y=yearOf(set),c=countryOf(set).replace(/\s*\([^()]*\)/g,'').trim(),name=(set.labelName||lbAutoName(set)).trim();
+  return {code:setCode(set),country:[c,y].filter(Boolean).join('-'),name,year:y&&!new RegExp('\\b'+y+'\\s*$').test(name)?y:''}}
+function lbKey(set){return JSON.stringify(lbText(set))}
+function lbState(set){return !set.labelledAt?'no':set.labelledKey&&set.labelledKey!==lbKey(set)?'changed':'yes'}
+function lbHasNew(set){return stampsOf(set.id).some(isNew)}
+function lbDefaultSel(){return new Set(lbSets().filter(x=>setCode(x)&&lbState(x)!=='yes').map(x=>x.id))}
+function lbSel(){if(!S.lb.sel){if(!S.ready)return [];S.lb.sel=lbDefaultSel()}return lbSets().filter(x=>setCode(x)&&S.lb.sel.has(x.id))}
+let lbCtx;function lbMeasCanvas(t,pt,bold){lbCtx=lbCtx||document.createElement('canvas').getContext('2d');lbCtx.font=`${bold?700:400} ${pt}px Helvetica, Arial, sans-serif`;return lbCtx.measureText(t).width*PTMM}
+function lbWrap(text,w,pt,meas){const words=text.split(/\s+/).filter(Boolean),L=[];let cur='';
+  for(const wd of words){const t=cur?cur+' '+wd:wd;if(!cur||meas(t,pt,false)<=w)cur=t;else{L.push(cur);cur=wd}}if(cur)L.push(cur);return L}
+/* one layout for both the preview and the PDF, in mm from the label's top left; sizes in pt */
+function lbLayout(t,sz,meas){
+  const k=Math.min(sz.h/38.1,1.2),px=3.6,py=3.4*k,W=sz.w-2*px,cnt=11;
+  const fit=(s,pt,bold,max,min)=>{while(pt>min&&meas(s,pt,bold)>max)pt-=.25;return pt};
+  const code=t.code.toUpperCase(),country=t.country.toUpperCase(),name=t.name.toUpperCase(),yr=t.year;
+  const cpt=fit(code,15*k,true,W,8),kpt=fit(country,10*k,false,W-cnt,6.5);
+  const codeY=py+cpt*PTMM*.76,ctyY=codeY+kpt*PTMM*1.5,divY=ctyY+2*k,top=divY+.9*k,bottom=sz.h-py*.85;
+  let npt=10*k;
+  for(;;){const lh=npt*PTMM*1.24,max=Math.max(1,Math.floor((bottom-top-npt*PTMM*.76)/lh)+1);
+    let lines=lbWrap(name,W,npt,meas),yrOwn=false,ok;
+    const yw=yr?meas(yr,npt,true)+2.5:0,last=lines[lines.length-1]||'';
+    if(!yr)ok=lines.length<=max;else if(lines.length<=max&&meas(last,npt,false)+yw<=W)ok=true;else if(lines.length+1<=max){ok=true;yrOwn=true}
+    if(ok||npt<=5.5){
+      if(!ok){const keep=Math.max(1,max-(yr?1:0));if(lines.length>keep){lines=lines.slice(0,keep);let l=lines[keep-1];while(l&&meas(l+'…',npt,false)>W)l=l.slice(0,-1);lines[keep-1]=l.trimEnd()+'…'}yrOwn=!!yr&&lines.length<max}
+      let ys=lines.map((_,i)=>top+npt*PTMM*.76+i*lh),yrY=yr?(yrOwn?ys[ys.length-1]+lh:ys[ys.length-1]):0;
+      const end=Math.max(ys[ys.length-1]||top,yrY)+npt*PTMM*.22,sh=Math.max(0,(bottom-end)/2);ys=ys.map(v=>v+sh);if(yr)yrY+=sh;
+      return {px,W,code,cpt,codeY:codeY+sh,country,kpt,ctyY:ctyY+sh,divY:divY+sh,name:lines,npt,ys,yr,yrY,right:sz.w-px}}
+    npt-=.25}
+}
+function lbGrid(sz){const gw=sz.cols*sz.w,gh=sz.rows*sz.h;return {x0:(210-gw)/2,y0:(297-gh)/2,gw,gh,per:sz.cols*sz.rows}}
+function lbPageSVG(sets,sz,cut){const G=lbGrid(sz);const o=[`<svg viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A4 sheet of ${sets.length} label${sets.length>1?'s':''}" font-family="Helvetica, Arial, sans-serif">`,'<rect width="210" height="297" fill="#fff"/>'];
+  if(cut){const d=' stroke="#b5b5b5" stroke-width=".25" stroke-dasharray="1.6 1.2"';for(let i=0;i<=sz.cols;i++){const x=G.x0+i*sz.w;o.push(`<line x1="${x}" y1="0" x2="${x}" y2="297"${d}/>`)}for(let j=0;j<=sz.rows;j++){const y=G.y0+j*sz.h;o.push(`<line x1="0" y1="${y}" x2="210" y2="${y}"${d}/>`)}}
+  sets.forEach((set,i)=>{const L=lbLayout(lbText(set),sz,lbMeasCanvas),x=G.x0+(i%sz.cols)*sz.w,y=G.y0+Math.floor(i/sz.cols)*sz.h,f=pt=>(pt*PTMM).toFixed(2);
+    o.push(`<g transform="translate(${x.toFixed(2)} ${y.toFixed(2)})" fill="#111">`);
+    o.push(`<text x="${L.px}" y="${L.codeY.toFixed(2)}" font-size="${f(L.cpt)}" font-weight="700">${esc(L.code)}</text>`);
+    o.push(`<text x="${L.px}" y="${L.ctyY.toFixed(2)}" font-size="${f(L.kpt)}">${esc(L.country)}</text>`);
+    o.push(`<line x1="${L.px}" y1="${L.divY.toFixed(2)}" x2="${L.right}" y2="${L.divY.toFixed(2)}" stroke="#c8c8c8" stroke-width=".2"/>`);
+    L.name.forEach((ln,j)=>o.push(`<text x="${L.px}" y="${L.ys[j].toFixed(2)}" font-size="${f(L.npt)}">${esc(ln)}</text>`));
+    if(L.yr)o.push(`<text x="${L.right}" y="${L.yrY.toFixed(2)}" font-size="${f(L.npt)}" font-weight="700" text-anchor="end">${esc(L.yr)}</text>`);
+    o.push('</g>')});
+  o.push('</svg>');return o.join('')}
+function lbChunks(sel,sz){const per=lbGrid(sz).per,P=[];for(let i=0;i<sel.length;i+=per)P.push(sel.slice(i,i+per));return P}
+function renderLabels(){
+  const sz=LBSIZES[S.lb.size],all=lbSets(),ro=S.canWrite===false;
+  $('#lbSize').innerHTML=Object.entries(LBSIZES).map(([k,v])=>`<option value="${k}"${k===S.lb.size?' selected':''}>${v.name} · ${v.cols*v.rows} per sheet (${Math.round(v.w)} × ${Math.round(v.h)} mm)</option>`).join('');
+  $('#lbCut').checked=!!S.lb.cut;
+  lbSel();
+  if(!all.length){$('#lbList').innerHTML='<div class="lbx-empty">No sets yet. Add stamps and their sets show up here.</div>';lbUpdate();return}
+  $('#lbList').innerHTML=all.map(set=>{const code=setCode(set),st=lbState(set),t=lbText(set);
+    const stl=!code?'<small>No album code yet, so it can\'t have a label</small>':st==='no'?'<small>Not labelled yet</small>':st==='changed'?'<small class="warn">Wording changed since you labelled it</small>':`<small class="ok">✓ Labelled ${esc(fmtDay(set.labelledAt))}</small>`;
+    return `<label class="lbx-row${code?'':' off'}"><input type="checkbox" data-lbsel="${set.id}"${code&&S.lb.sel?.has(set.id)?' checked':''}${code?'':' disabled'} aria-label="${esc(code||setTitle(set))}"><div><span class="lbx-code">${esc(code||'No code')}</span><b>${esc(t.name)}${t.year?' · '+esc(t.year):''}</b><small>${esc(countryOf(set)||'Country not known yet')}${lbHasNew(set)?' · has new stamps':''}</small>${stl}</div>${code&&!ro?`<button class="ghost" data-lbedit="${set.id}" aria-label="Edit label wording for ${esc(code)}">Edit</button>`:'<span></span>'}</label>`}).join('');
+  lbUpdate();
+}
+function lbUpdate(){
+  const sz=LBSIZES[S.lb.size],sel=lbSel(),coded=lbSets().filter(x=>setCode(x)),ro=S.canWrite===false;
+  const todo=coded.filter(x=>lbState(x)!=='yes'),withNew=coded.filter(lbHasNew);
+  const same=a=>a.length===sel.length&&a.every(x=>S.lb.sel.has(x.id));
+  $('#lbQuick').innerHTML=[['all','All sets',coded],['todo','Not labelled yet',todo],['new','With new stamps',withNew],['none','None',[]]].map(([k,l,a])=>`<button data-lbq="${k}" aria-pressed="${same(a)&&(k!=='none'||!sel.length)}">${l}${k==='none'?'':`<em>${a.length}</em>`}</button>`).join('');
+  const pages=lbChunks(sel,sz);
+  $('#lbSum').textContent=sel.length?`${sel.length} label${sel.length>1?'s':''} on ${pages.length} A4 sheet${pages.length>1?'s':''}, sorted by album code.`:'';
+  $('#lbPages').innerHTML=sel.length?pages.map((p,i)=>`<div class="lbx-page">${lbPageSVG(p,sz,S.lb.cut)}</div>${pages.length>1?`<div class="lbx-pn">Sheet ${i+1} of ${pages.length}</div>`:''}`).join(''):'<div class="lbx-empty">Tick the sets you want labels for.</div>';
+  const dl=!!S.downloads,pb=$('#lbPdf');pb.hidden=!dl;pb.disabled=!sel.length;if(!pb.dataset.busy)pb.textContent=sel.length?`Download PDF (${sel.length} label${sel.length>1?'s':''})`:'Download PDF';
+  const nm=sel.filter(x=>lbState(x)!=='yes').length,mb=$('#lbMark');mb.hidden=ro;mb.disabled=!nm;mb.textContent=nm?`Mark ${nm} as labelled`:'Mark as labelled';
+  const n=$('#lbNote');if(!dl&&!n.dataset.keep){n.hidden=false;n.textContent='Saving files isn\'t available in this view. Open the tool in your browser at claude.ai to download the labels.'}else if(dl&&!n.dataset.keep)n.hidden=true;
+}
+async function lbPdf(sel,sz,cut){
+  const JsPDF=await needPdf();const doc=new JsPDF({unit:'mm',format:'a4'});const G=lbGrid(sz);
+  const meas=(t,pt,bold)=>{doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(pt);return doc.getTextWidth(L1(t))};
+  lbChunks(sel,sz).forEach((page,pi)=>{if(pi)doc.addPage();
+    if(cut){doc.setDrawColor(181);doc.setLineWidth(.25);doc.setLineDashPattern([1.6,1.2],0);for(let i=0;i<=sz.cols;i++){const x=G.x0+i*sz.w;doc.line(x,0,x,297)}for(let j=0;j<=sz.rows;j++){const y=G.y0+j*sz.h;doc.line(0,y,210,y)}doc.setLineDashPattern([],0)}
+    page.forEach((set,i)=>{const L=lbLayout(lbText(set),sz,meas),x=G.x0+(i%sz.cols)*sz.w,y=G.y0+Math.floor(i/sz.cols)*sz.h;doc.setTextColor(17,17,17);
+      doc.setFont('helvetica','bold');doc.setFontSize(L.cpt);doc.text(L1(L.code),x+L.px,y+L.codeY);
+      doc.setFont('helvetica','normal');doc.setFontSize(L.kpt);doc.text(L1(L.country),x+L.px,y+L.ctyY);
+      doc.setDrawColor(200);doc.setLineWidth(.2);doc.line(x+L.px,y+L.divY,x+L.right,y+L.divY);
+      doc.setFontSize(L.npt);L.name.forEach((ln,j)=>doc.text(L1(ln),x+L.px,y+L.ys[j]));
+      if(L.yr){doc.setFont('helvetica','bold');doc.text(L.yr,x+L.right,y+L.yrY,{align:'right'})}})});
+  return doc;
+}
+function lbEdit(id){const set=S.sets.get(id);if(!set)return;const auto=lbAutoName(set);
+  openDlg(`<h3>Label wording</h3><p class="muted" style="margin:6px 0 0">${esc(setCode(set))} · the code and country line stay as they are.</p><label class="f" for="lb-in">Set name on the label</label><input id="lb-in" value="${esc(set.labelName||auto)}" maxlength="120"><p class="muted small" style="margin:6px 0 0">The issue year is added at the end unless the name already ends with it.</p><div class="btns"><button class="pri" id="lb-save">Save</button>${set.labelName?'<button class="sec" id="lb-reset">Use the set name</button>':''}<button class="sec" id="lb-cancel">Cancel</button></div>`,d=>{
+    d.querySelector('#lb-cancel').onclick=closeDlg;
+    const r=d.querySelector('#lb-reset');if(r)r.onclick=()=>{const x=S.sets.get(id);put('sets',{...x,labelName:''});closeDlg();render()};
+    d.querySelector('#lb-save').onclick=()=>{const v=d.querySelector('#lb-in').value.replace(/\s+/g,' ').trim().slice(0,120),x=S.sets.get(id);put('sets',{...x,labelName:v===auto?'':v});closeDlg();render()}})}
+document.addEventListener('change',e=>{const t=e.target;
+  if(t.dataset?.lbsel){lbSel();if(!S.lb.sel)return;if(t.checked)S.lb.sel.add(t.dataset.lbsel);else S.lb.sel.delete(t.dataset.lbsel);lbSave();return lbUpdate()}
+  if(t.id==='lbSize'){S.lb.size=LBSIZES[t.value]?t.value:'std';lbSave();return lbUpdate()}
+  if(t.id==='lbCut'){S.lb.cut=t.checked;lbSave();return lbUpdate()}
+});
+document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.lbq){const coded=lbSets().filter(x=>setCode(x)),k=t.dataset.lbq;S.lb.sel=new Set((k==='all'?coded:k==='todo'?coded.filter(x=>lbState(x)!=='yes'):k==='new'?coded.filter(lbHasNew):[]).map(x=>x.id));lbSave();return renderLabels()}
+  if(t.dataset.lbedit){e.preventDefault();return lbEdit(t.dataset.lbedit)}
+  if(t.id==='lbMark'){const at=Date.now(),sel=lbSel().filter(x=>lbState(x)!=='yes');sel.forEach(x=>put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)}));toast(sel.length>1?`${sel.length} sets marked as labelled`:'Marked as labelled');return render()}
+  if(t.id==='lbPdf'){const sel=lbSel();if(!sel.length||!S.downloads)return;t.dataset.busy=1;t.disabled=true;t.textContent='Making the PDF…';
+    try{const doc=await lbPdf(sel,LBSIZES[S.lb.size],S.lb.cut);await S.downloads.save({filename:`album-labels-${new Date().toISOString().slice(0,10)}.pdf`,data:doc.output('blob')});const n=$('#lbNote');n.hidden=true;delete n.dataset.keep;toast('PDF saved. Print it at 100% (actual size).')}
+    catch(err){logErr('labels-pdf',err);const n=$('#lbNote');n.hidden=false;n.dataset.keep=1;n.textContent=err?.code==='declined'?'The download was cancelled.':err?.code==='host_unavailable'?'Your Claude app can\'t save files here. Open the tool in your browser at claude.ai to save the PDF.':'The PDF couldn\'t be saved here. Try again, or open the tool in your browser at claude.ai.'}
+    finally{delete t.dataset.busy;lbUpdate()}}
+});
 
 /* ---------- clicks ---------- */
 document.addEventListener('click',e=>{

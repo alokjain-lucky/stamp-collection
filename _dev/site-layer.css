@@ -40,3 +40,5 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
   .country{margin-top:22px}
   .sitefoot{padding-bottom:96px}
 }
+/* Album labels are printing, which this site leaves out. */
+[data-nav="labels"],#v-labels{display:none!important}
