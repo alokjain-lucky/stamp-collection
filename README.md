@@ -17,13 +17,16 @@ researched. After each batch, the collection is copied here again.
 
 ## Updating after a new batch
 
-Every stamp photo added in the stamp tool is copied here too.
+The repo is kept matching the tool after every change: each run copies the
+whole collection again (sets, stamps, research, album codes and photos), so
+additions, edits and deletions all carry over.
 
 1. Export the tool's `sets`, `stamps` and `photos` collections (one JSON
    document per line) and save any new photos as `<assetId>.jpg` in a folder.
 2. Run `python3 -I _dev/sync.py sets.jsonl stamps.jsonl photos.jsonl photos-folder/`.
-   It writes `data/collection.json`, copies new photos into `data/images/`,
-   lists any photo still missing, and rebuilds `index.html`.
+   It rewrites `data/collection.json`, copies new photos into `data/images/`,
+   removes photos the tool no longer has, lists any photo still missing, and
+   rebuilds `index.html`.
 3. If the tool's page itself changed, save it as `_dev/artifact-source.html`
    first; the build stops with a message if a part it adjusts has moved.
 4. Commit and push. GitHub Pages publishes the new copy within a minute or two.
