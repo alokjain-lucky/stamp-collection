@@ -48,3 +48,7 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 .pvall{margin:4px 0 18px}
 .pv .pvr b{font-variant-numeric:tabular-nums}
 #nfind{margin:4px 0 14px}
+
+/* set card v2 + stats row: view only */
+.stats .st.v .pvbtns{display:none!important}
+.ent .acts:empty{display:none}

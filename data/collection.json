@@ -1,5 +1,5 @@
 {
- "exportedAt": 1797934613775,
+ "exportedAt": 1797937936345,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 67,
@@ -12820,6 +12820,8 @@
    "country": "Laos",
    "denomination": "200K",
    "flag": false,
+   "noted": true,
+   "notedAt": 1797936669012,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "POSTES LAO 1996 · ATLANTA 96",
@@ -12845,7 +12847,8 @@
    "conf": "high",
    "country": "Nicaragua",
    "denomination": "20 C$",
-   "id": "mxzrjpq8ekw7bb",
+   "noted": true,
+   "notedAt": 1797936483330,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "NICARAGUA CORREOS 1988 · COREA '88 · XXIV JUEGOS OLIMPICOS",
@@ -12855,7 +12858,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1988"
+   "year": "1988",
+   "id": "mxzrjpq8ekw7bb"
   },
   {
    "at": 1797921472315,
@@ -12870,7 +12874,8 @@
    "conf": "medium",
    "country": "Cambodia",
    "denomination": "3R",
-   "id": "mxzqtxe9ak17mx",
+   "noted": true,
+   "notedAt": 1797936406414,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "ETAT DU CAMBODGE · POSTES 1990 · BARCELONA 92",
@@ -12880,7 +12885,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1990"
+   "year": "1990",
+   "id": "mxzqtxe9ak17mx"
   },
   {
    "at": 1797921472316,
@@ -12895,7 +12901,8 @@
    "conf": "high",
    "country": "Republic of the Congo",
    "denomination": "205F",
-   "id": "mxzkja0g8a93t6",
+   "noted": true,
+   "notedAt": 1797937563005,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "REPUBLIQUE DU CONGO · POSTES 1996 · ATLANTA 96",
@@ -12905,7 +12912,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1996"
+   "year": "1996",
+   "id": "mxzkja0g8a93t6"
   },
   {
    "at": 1797921472317,
@@ -12921,6 +12929,8 @@
    "country": "Cuba",
    "denomination": "10c",
    "flag": false,
+   "noted": true,
+   "notedAt": 1797937217774,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "CUBA · CORREOS 1996 · ATLANTA 96",
@@ -12946,7 +12956,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "4K",
-   "id": "mxz08cqk61aic7",
+   "noted": true,
+   "notedAt": 1797936588796,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "ПОЧТА СССР 1981 · БЕГ",
@@ -12956,7 +12967,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1981"
+   "year": "1981",
+   "id": "mxz08cqk61aic7"
   },
   {
    "at": 1797921472319,
@@ -12998,7 +13010,8 @@
    "conf": "high",
    "country": "Tanzania",
    "denomination": "100/-",
-   "id": "mxzx4i1ehby319",
+   "noted": true,
+   "notedAt": 1797936534997,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "TANZANIA 1993 · Marathon",
@@ -13008,7 +13021,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1993"
+   "year": "1993",
+   "id": "mxzx4i1ehby319"
   },
   {
    "at": 1797921472321,
@@ -13050,7 +13064,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "10K",
-   "id": "mxz57n40q7wtic",
+   "noted": true,
+   "notedAt": 1797936588796,
    "notes": "Cancelled.",
    "photoId": "mxzrius8w8pec2",
    "printed": "ПОЧТА СССР 1981 · МЕТАНИЕ ДИСКА",
@@ -13060,7 +13075,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1981"
+   "year": "1981",
+   "id": "mxz57n40q7wtic"
   },
   {
    "at": 1797921671308,
@@ -13076,6 +13092,8 @@
    "country": "USSR",
    "denomination": "16K",
    "flag": false,
+   "noted": true,
+   "notedAt": 1797936370514,
    "notes": "Mint, no postmark.",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1971",
@@ -13101,7 +13119,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "10K",
-   "id": "mxzrhq3nww3kf2",
+   "noted": true,
+   "notedAt": 1797935162989,
    "notes": "Mint, no postmark.",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1972",
@@ -13111,7 +13130,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "mint",
-   "year": "1972"
+   "year": "1972",
+   "id": "mxzrhq3nww3kf2"
   },
   {
    "at": 1797921671310,
@@ -13126,7 +13146,8 @@
    "conf": "medium",
    "country": "USSR",
    "denomination": "16K",
-   "id": "mxzctez8dhft9i",
+   "noted": true,
+   "notedAt": 1797935162989,
    "notes": "Mint, no postmark.",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1972",
@@ -13136,7 +13157,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "mint",
-   "year": "1972"
+   "year": "1972",
+   "id": "mxzctez8dhft9i"
   },
   {
    "at": 1797921809486,
@@ -13152,6 +13174,8 @@
    "country": "São Tomé and Príncipe",
    "denomination": "Db 5",
    "flag": false,
+   "noted": true,
+   "notedAt": 1797935571337,
    "notes": "Cancelled.",
    "photoId": "mxz1dimvjmoodx",
    "printed": "S. TOMÉ E PRÍNCIPE · Barcelona '92 · ATLETISMO · 1989",
@@ -13177,7 +13201,8 @@
    "conf": "high",
    "country": "Czechoslovakia",
    "denomination": "40h",
-   "id": "mxzmkvsck8i3re",
+   "noted": true,
+   "notedAt": 1797937511222,
    "notes": "Cancelled.",
    "photoId": "mxz4nivm05nk88",
    "printed": "ČESKOSLOVENSKO · HRY XXII. OLYMPIÁDY MOSKVA 1980 · KOŠŤKOVÁ",
@@ -13187,7 +13212,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1980"
+   "year": "1980",
+   "id": "mxzmkvsck8i3re"
   },
   {
    "at": 1797922094480,
@@ -13364,7 +13390,8 @@
    "conf": "high",
    "country": "Romania",
    "denomination": "5L",
-   "id": "mxyf25bc9yrshx",
+   "noted": true,
+   "notedAt": 1797936762285,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "POSTA ROMANA · C.M.-atletism Tokyo'91 · 1991 · EUGEN PALADE",
@@ -13374,7 +13401,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1991"
+   "year": "1991",
+   "id": "mxyf25bc9yrshx"
   },
   {
    "at": 1797926571525,
@@ -13389,7 +13417,8 @@
    "conf": "high",
    "country": "Cuba",
    "denomination": "20c",
-   "id": "mxyf25bdnahh5m",
+   "noted": true,
+   "notedAt": 1797937412756,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "CUBA 1984 CORREOS · Pre-Olímpica de Baloncesto Femenino",
@@ -13399,7 +13428,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyf25bdnahh5m"
   },
   {
    "at": 1797926571526,
@@ -13414,7 +13444,8 @@
    "conf": "high",
    "country": "Romania",
    "denomination": "4L",
-   "id": "mxyf25beilx87v",
+   "noted": true,
+   "notedAt": 1797936762285,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "POSTA ROMANA · C.M.-atletism Tokyo'91 · 1991 · EUGEN PALADE",
@@ -13424,7 +13455,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1991"
+   "year": "1991",
+   "id": "mxyf25beilx87v"
   },
   {
    "at": 1797926571527,
@@ -13439,7 +13471,8 @@
    "conf": "high",
    "country": "Cuba",
    "denomination": "30c",
-   "id": "mxyf25bf68bype",
+   "noted": true,
+   "notedAt": 1797937212425,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "CUBA 1984 CORREOS · POR LA PUREZA Y PRESTIGIO DEL DEPORTE MUNDIAL",
@@ -13449,7 +13482,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyf25bf68bype"
   },
   {
    "at": 1797926571528,
@@ -13464,7 +13498,8 @@
    "conf": "high",
    "country": "Guyana",
    "denomination": "$3",
-   "id": "mxyf25bgoh2sw5",
+   "noted": true,
+   "notedAt": 1797937520555,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "GUYANA $3 · DISC THROWING · KOREA 88 · 1987",
@@ -13474,7 +13509,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1987"
+   "year": "1987",
+   "id": "mxyf25bgoh2sw5"
   },
   {
    "at": 1797926571529,
@@ -13489,7 +13525,8 @@
    "conf": "high",
    "country": "Romania",
    "denomination": "9L",
-   "id": "mxyf25bhtxsf5f",
+   "noted": true,
+   "notedAt": 1797936762285,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "POSTA ROMANA · C.M.-atletism Tokyo'91 · 1991 · EUGEN PALADE",
@@ -13499,7 +13536,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1991"
+   "year": "1991",
+   "id": "mxyf25bhtxsf5f"
   },
   {
    "at": 1797926571530,
@@ -13541,7 +13579,8 @@
    "conf": "high",
    "country": "Laos",
    "denomination": "1000K",
-   "id": "mxyf25bjnuxmi7",
+   "noted": true,
+   "notedAt": 1797936453763,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "POSTES LAO 1994 · 1000 Kip · centenaire du COI",
@@ -13551,7 +13590,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1994"
+   "year": "1994",
+   "id": "mxyf25bjnuxmi7"
   },
   {
    "at": 1797926788567,
@@ -13566,7 +13606,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "1Ft",
-   "id": "mxyf6ssbntak91",
+   "noted": true,
+   "notedAt": 1797937588337,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8w7kcl79",
    "printed": "MAGYAR POSTA · 1Ft · Pheidiasz Zeusz-szobra · 1980 · DUDÁS L.",
@@ -13576,7 +13617,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1980"
+   "year": "1980",
+   "id": "mxyf6ssbntak91"
   },
   {
    "at": 1797926788568,
@@ -13591,7 +13633,8 @@
    "conf": "high",
    "country": "Romania",
    "denomination": "1L",
-   "id": "mxyf6ssc7nacfj",
+   "noted": true,
+   "notedAt": 1797936762285,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8w7kcl79",
    "printed": "POSTA ROMANA · C.M.-atletism Tokyo'91 · 1991 · EUGEN PALADE",
@@ -13601,7 +13644,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1991"
+   "year": "1991",
+   "id": "mxyf6ssc7nacfj"
   },
   {
    "at": 1797926788569,
@@ -13616,7 +13660,8 @@
    "conf": "high",
    "country": "Laos",
    "denomination": "5K",
-   "id": "mxyf6ssda6ckzw",
+   "noted": true,
+   "notedAt": 1797936431629,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8w7kcl79",
    "printed": "POSTES LAO 1988 · KIP 5 · COREE 88",
@@ -13626,7 +13671,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1988"
+   "year": "1988",
+   "id": "mxyf6ssda6ckzw"
   },
   {
    "at": 1797926788570,
@@ -13666,7 +13712,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "1K",
-   "id": "mxyf6ssfqvj94w",
+   "noted": true,
+   "notedAt": 1797935293139,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8w7kcl79",
    "printed": "ПОЧТА СССР · 1к · МЕЖДУНАРОДНЫЕ СОРЕВНОВАНИЯ · 1984",
@@ -13676,7 +13723,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyf6ssfqvj94w"
   },
   {
    "at": 1797926788572,
@@ -13763,6 +13811,8 @@
     ],
     "story": "This stamp is part of the semi-postal series the USSR issued before the 1980 Moscow Olympics. The 3-kopek surcharge went to the Soviet Olympic fund. Nikolai Litvinov designed the athletics set issued on 12 March 1980. It contains pole vault, discus, javelin, hammer throw and shot put stamps, plus a relay-race miniature sheet. At the Games themselves, Viktor Rashchupkin won the men's discus, the Soviet Union's first medal and first win in that event, and Tatyana Lesovaya took bronze in the women's discus."
    },
+   "noted": true,
+   "notedAt": 1797935240339,
    "notes": "Cancelled. The value prints very faintly; it reads as 6, and the +3 surcharge isn't visible in the photo. Same set as the 16k hammer thrower.",
    "photoId": "mxyfxx8w7kcl79",
    "printed": "1980 · Игры XXII Олимпиады Москва-80 · 6 (faint)",
@@ -13788,7 +13838,8 @@
    "conf": "high",
    "country": "Grenada",
    "denomination": "½c",
-   "id": "mxyfgyrqk5v16u",
+   "noted": true,
+   "notedAt": 1797937537839,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "GRENADA · CHRISTMAS 1974 · ½c",
@@ -13798,7 +13849,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1974"
+   "year": "1974",
+   "id": "mxyfgyrqk5v16u"
   },
   {
    "at": 1797927262883,
@@ -13813,7 +13865,8 @@
    "conf": "high",
    "country": "Czechoslovakia",
    "denomination": "40h",
-   "id": "mxyfgyrrfohrga",
+   "noted": true,
+   "notedAt": 1797936920360,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "ČESKOSLOVENSKO · MISTROVSTVÍ EVROPY V ATLETICE 1978 · PRAHA '78 · 40h",
@@ -13823,7 +13876,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1978"
+   "year": "1978",
+   "id": "mxyfgyrrfohrga"
   },
   {
    "at": 1797927262884,
@@ -13838,7 +13892,8 @@
    "conf": "medium",
    "country": "USSR",
    "denomination": "16K",
-   "id": "mxyfgyrsmkcpc6",
+   "noted": true,
+   "notedAt": 1797935240339,
    "notes": "Cancelled. Same series as the violet-border sculpture stamp.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "ПОЧТА СССР · 16 · 1980 · Игры XXII Олимпиады Москва-80",
@@ -13848,7 +13903,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1980"
+   "year": "1980",
+   "id": "mxyfgyrsmkcpc6"
   },
   {
    "at": 1797927262885,
@@ -13863,7 +13919,8 @@
    "conf": "high",
    "country": "Czechoslovakia",
    "denomination": "20h",
-   "id": "mxyfgyrt34jdbw",
+   "noted": true,
+   "notedAt": 1797937382023,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "ČESKOSLOVENSKO · VYSOKÁ ŠKOLA VÝTVARNÝCH UMENÍ V BRATISLAVE · 1949 1979 · 20h",
@@ -13873,7 +13930,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1979"
+   "year": "1979",
+   "id": "mxyfgyrt34jdbw"
   },
   {
    "at": 1797927262886,
@@ -13888,7 +13946,8 @@
    "conf": "high",
    "country": "Guinea",
    "denomination": "15s",
-   "id": "mxyfgyruddk2g0",
+   "noted": true,
+   "notedAt": 1797937596272,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "REPUBLIQUE DE GUINEE · MONTREAL 1976 · JEUX DE LA XXIe OLYMPIADE · 15s",
@@ -13898,7 +13957,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1976"
+   "year": "1976",
+   "id": "mxyfgyruddk2g0"
   },
   {
    "at": 1797927262887,
@@ -13913,7 +13973,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "10K",
-   "id": "mxyfgyrvwv3ls8",
+   "noted": true,
+   "notedAt": 1797935103355,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "ПОЧТА СССР · 10к · 1971 · 5-я летняя Спартакиада народов СССР",
@@ -13923,7 +13984,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1971"
+   "year": "1971",
+   "id": "mxyfgyrvwv3ls8"
   },
   {
    "at": 1797927262888,
@@ -13938,7 +14000,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "40f",
-   "id": "mxyfgyrwkbvii2",
+   "noted": true,
+   "notedAt": 1797937355490,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "MAGYAR POSTA · 40f · ZOMBORY ÉVA · 72",
@@ -13948,7 +14011,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1972"
+   "year": "1972",
+   "id": "mxyfgyrwkbvii2"
   },
   {
    "at": 1797927262889,
@@ -13963,7 +14027,8 @@
    "conf": "high",
    "country": "Cuba",
    "denomination": "6c",
-   "id": "mxyfgyrxz3jtej",
+   "noted": true,
+   "notedAt": 1797937207657,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8xoacjyz",
    "printed": "Cuba · CORREOS 1983 · 6 · XXIII JUEGOS OLIMPICOS LOS ANGELES 84",
@@ -13973,7 +14038,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1983"
+   "year": "1983",
+   "id": "mxyfgyrxz3jtej"
   },
   {
    "at": 1797927432159,
@@ -13988,7 +14054,8 @@
    "conf": "medium",
    "country": "USSR",
    "denomination": "4K",
-   "id": "mxyfkldvtcnuqm",
+   "noted": true,
+   "notedAt": 1797934842492,
    "notes": "Cancelled. The value is under the postmark; 4K is what the catalogue lists for this painting.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "ПОЧТА СССР 1979 · А. М. Лопухов · В Петроград · 1953",
@@ -13998,7 +14065,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1979"
+   "year": "1979",
+   "id": "mxyfkldvtcnuqm"
   },
   {
    "at": 1797927432160,
@@ -14013,7 +14081,8 @@
    "conf": "high",
    "country": "Poland",
    "denomination": "2.50 zł",
-   "id": "mxyfkldwkrcqnw",
+   "noted": true,
+   "notedAt": 1797934802742,
    "notes": "Cancelled. The paper is thinned and torn along the top left.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "POLSKA · 2.50 zł · MIĘDZYNARODOWY KONKURS SKRZYPCOWY IM. H. WIENIAWSKIEGO · S. MAŁECKI PWPW 81",
@@ -14023,7 +14092,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1981"
+   "year": "1981",
+   "id": "mxyfkldwkrcqnw"
   },
   {
    "at": 1797927432161,
@@ -14038,7 +14108,8 @@
    "conf": "high",
    "country": "Bulgaria",
    "denomination": "50 st",
-   "id": "mxyfkldxu82ni6",
+   "noted": true,
+   "notedAt": 1797936868644,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "БЪЛГАРИЯ · BULGARIA · 0.50 · ЛЕТНИ ОЛИМПИЙСКИ ИГРИ БАРСЕЛОНА '92 · ХР. АЛЕКСИЕВ 1992",
@@ -14048,7 +14119,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1992"
+   "year": "1992",
+   "id": "mxyfkldxu82ni6"
   },
   {
    "at": 1797927432162,
@@ -14063,7 +14135,8 @@
    "conf": "high",
    "country": "Bulgaria",
    "denomination": "1 st",
-   "id": "mxyfkldy3ynant",
+   "noted": true,
+   "notedAt": 1797937226975,
    "notes": "Cancelled. Still joined to the 2 st as a pair.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 1",
@@ -14073,7 +14146,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1974"
+   "year": "1974",
+   "id": "mxyfkldy3ynant"
   },
   {
    "at": 1797927432163,
@@ -14088,7 +14162,8 @@
    "conf": "high",
    "country": "Bulgaria",
    "denomination": "2 st",
-   "id": "mxyfkldzr0b3z3",
+   "noted": true,
+   "notedAt": 1797937226975,
    "notes": "Cancelled. Still joined to the 1 st as a pair.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 2",
@@ -14098,7 +14173,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1974"
+   "year": "1974",
+   "id": "mxyfkldzr0b3z3"
   },
   {
    "at": 1797927432164,
@@ -14113,7 +14189,8 @@
    "conf": "medium",
    "country": "São Tomé and Príncipe",
    "denomination": "Db 25",
-   "id": "mxyfkle0okhkd8",
+   "noted": true,
+   "notedAt": 1797937392740,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8ygdga7c",
    "printed": "S. TOMÉ E PRÍNCIPE · NATAL 89 · Db 25 · RUBENS · 1989",
@@ -14123,7 +14200,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1989"
+   "year": "1989",
+   "id": "mxyfkle0okhkd8"
   },
   {
    "at": 1797927546252,
@@ -14139,6 +14217,8 @@
    "country": "USSR",
    "denomination": "6+3K",
    "flag": false,
+   "noted": true,
+   "notedAt": 1797935610819,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8zbmsr6k",
    "printed": "ПОЧТА СССР · 6к+3к · 1979 · Игры XXII Олимпиады Москва 80",
@@ -14164,7 +14244,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "40f",
-   "id": "mxyfn1f5zblvla",
+   "noted": true,
+   "notedAt": 1797934649394,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8zbmsr6k",
    "printed": "MAGYAR POSTA · 40f · XVII. OLYMPIA · ROMA MCMLX",
@@ -14174,7 +14255,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1960"
+   "year": "1960",
+   "id": "mxyfn1f5zblvla"
   },
   {
    "at": 1797927546254,
@@ -14189,7 +14271,8 @@
    "conf": "high",
    "country": "Cuba",
    "denomination": "1c",
-   "id": "mxyfn1f60vl5wh",
+   "noted": true,
+   "notedAt": 1797937203541,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8zbmsr6k",
    "printed": "CUBA correos · 1991 · 1 · JUEGOS OLIMPICOS BARCELONA 92",
@@ -14199,7 +14282,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1991"
+   "year": "1991",
+   "id": "mxyfn1f60vl5wh"
   },
   {
    "at": 1797927546255,
@@ -14214,7 +14298,8 @@
    "conf": "medium",
    "country": "Laos",
    "denomination": "1K",
-   "id": "mxyfn1f7bqwnfz",
+   "noted": true,
+   "notedAt": 1797936600346,
    "notes": "Cancelled.",
    "photoId": "mxyfxx8zbmsr6k",
    "printed": "POSTES LAO · 1987 · 1K · Jeux Olympiques COREE 88",
@@ -14224,7 +14309,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1987"
+   "year": "1987",
+   "id": "mxyfn1f7bqwnfz"
   },
   {
    "at": 1797931312059,
@@ -14239,7 +14325,8 @@
    "conf": "high",
    "country": "Cambodia",
    "denomination": "20R",
-   "id": "mxyhvr2i5hyfc4",
+   "noted": true,
+   "notedAt": 1797936406414,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "ETAT DU CAMBODGE · POSTES · 1990 · BARCELONA 92 · 20R",
@@ -14249,7 +14336,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1990"
+   "year": "1990",
+   "id": "mxyhvr2i5hyfc4"
   },
   {
    "at": 1797931312060,
@@ -14264,7 +14352,8 @@
    "conf": "medium",
    "country": "North Korea",
    "denomination": "20ch",
-   "id": "mxyhvr2j60yw4m",
+   "noted": true,
+   "notedAt": 1797936313031,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "DPRK · XXII OLYMPIAD MOSCOW 1980 · 20ch",
@@ -14274,7 +14363,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1979"
+   "year": "1979",
+   "id": "mxyhvr2j60yw4m"
   },
   {
    "at": 1797931312061,
@@ -14314,7 +14404,8 @@
    "conf": "high",
    "country": "Nicaragua",
    "denomination": "C$4.00",
-   "id": "mxyhvr2lfz4vkz",
+   "noted": true,
+   "notedAt": 1797935414738,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "NICARAGUA aéreo · 1983 · XXIII Juegos Olímpicos Los Angeles 84 · C$4.00",
@@ -14324,7 +14415,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1983"
+   "year": "1983",
+   "id": "mxyhvr2lfz4vkz"
   },
   {
    "at": 1797931312063,
@@ -14364,7 +14456,8 @@
    "conf": "high",
    "country": "Guinea",
    "denomination": "50F",
-   "id": "mxyhvr2nbvcjdx",
+   "noted": true,
+   "notedAt": 1797936143851,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "REPUBLIQUE DE GUINEE · MEXICO 68 · XIX JEUX OLYMPIQUES · MEXICO 1968 · 50F",
@@ -14374,7 +14467,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1969"
+   "year": "1969",
+   "id": "mxyhvr2nbvcjdx"
   },
   {
    "at": 1797931312065,
@@ -14389,7 +14483,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "10K",
-   "id": "mxyhvr2om6q51r",
+   "noted": true,
+   "notedAt": 1797936370514,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "ПОЧТА 10 СССР · 1971 · Г. Г. Мясоедов · Косцы · Государственный Русский музей",
@@ -14399,7 +14494,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1971"
+   "year": "1971",
+   "id": "mxyhvr2om6q51r"
   },
   {
    "at": 1797931312066,
@@ -14414,7 +14510,8 @@
    "conf": "high",
    "country": "Guinea-Bissau",
    "denomination": "300P",
-   "id": "mxyhvr2pjuqpva",
+   "noted": true,
+   "notedAt": 1797935362638,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "GUINÉ-BISSAU correios · 1988 · 300p00",
@@ -14424,7 +14521,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1988"
+   "year": "1988",
+   "id": "mxyhvr2pjuqpva"
   },
   {
    "at": 1797931312067,
@@ -14439,7 +14537,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "4K",
-   "id": "mxyhvr2qxsmbvn",
+   "noted": true,
+   "notedAt": 1797936370514,
    "notes": "Cancelled.",
    "photoId": "mxyhvr24v0oreu",
    "printed": "ПОЧТА 4 СССР · 1971 · Н. А. Ярошенко · Киевский музей русского искусства",
@@ -14449,7 +14548,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1971"
+   "year": "1971",
+   "id": "mxyhvr2qxsmbvn"
   },
   {
    "at": 1797931312068,
@@ -14464,7 +14564,8 @@
    "conf": "high",
    "country": "Tanzania",
    "denomination": "1/50",
-   "id": "mxyhvr2rpzlbxc",
+   "noted": true,
+   "notedAt": 1797935965124,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "TANZANIA · 1/50 · OLYMPIC GAMES LOS ANGELES 1984 · ATHLETICS",
@@ -14474,7 +14575,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyhvr2rpzlbxc"
   },
   {
    "at": 1797931312069,
@@ -14489,7 +14591,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "40f",
-   "id": "mxyhvr2sk6i77y",
+   "noted": true,
+   "notedAt": 1797935733957,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "MAGYAR POSTA · 40f · LOTZ KÁROLY: FÜRDŐ NŐ · 1974",
@@ -14499,7 +14602,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1974"
+   "year": "1974",
+   "id": "mxyhvr2sk6i77y"
   },
   {
    "at": 1797931312070,
@@ -14514,7 +14618,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "3 Ft",
-   "id": "mxyhvr2tzfwx0c",
+   "noted": true,
+   "notedAt": 1797936109544,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "MAGYAR POSTA · 3 Ft · 2. Fedett pályás atlétikai világbajnokság Budapest · 1989",
@@ -14524,7 +14629,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1989"
+   "year": "1989",
+   "id": "mxyhvr2tzfwx0c"
   },
   {
    "at": 1797931312071,
@@ -14539,7 +14645,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "4K",
-   "id": "mxyhvr2uq9wvoo",
+   "noted": true,
+   "notedAt": 1797935332238,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "ПОЧТА СССР · 4к · 1984 · Государственный Эрмитаж · Джордж Хейтер",
@@ -14549,7 +14656,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyhvr2uq9wvoo"
   },
   {
    "at": 1797931312072,
@@ -14564,7 +14672,8 @@
    "conf": "medium",
    "country": "USSR",
    "denomination": "45K",
-   "id": "mxyhvr2vjdanuw",
+   "noted": true,
+   "notedAt": 1797936235065,
    "notes": "Cancelled. The value is hidden; 45K is what the catalogue lists for this painting.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "ПОЧТА СССР · 1984 · Государственный Эрмитаж · Франсуа Буше · Пигмалион и Галатея",
@@ -14574,7 +14683,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyhvr2vjdanuw"
   },
   {
    "at": 1797931312073,
@@ -14589,7 +14699,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "1 Ft",
-   "id": "mxyhvr2wk3t1ui",
+   "noted": true,
+   "notedAt": 1797935391038,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "MAGYAR POSTA · 1 Ft · 54. BÉLYEGNAP · MENYASSZONYI LÁDA XVIII. SZ. · SZENTGÁL · 1981 · ZOMBORY ÉVA",
@@ -14599,7 +14710,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1981"
+   "year": "1981",
+   "id": "mxyhvr2wk3t1ui"
   },
   {
    "at": 1797931312074,
@@ -14614,7 +14726,8 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "10K",
-   "id": "mxyhvr2xv0hts5",
+   "noted": true,
+   "notedAt": 1797935332238,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "ПОЧТА СССР · 10к · 1984 · Государственный Эрмитаж · Джордж Ромни",
@@ -14624,7 +14737,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyhvr2xv0hts5"
   },
   {
    "at": 1797931312075,
@@ -14639,7 +14753,8 @@
    "conf": "medium",
    "country": "Cuba",
    "denomination": "5c",
-   "id": "mxyhvr2ywnnolf",
+   "noted": true,
+   "notedAt": 1797935672819,
    "notes": "Cancelled.",
    "photoId": "mxyhvr25z6sj9p",
    "printed": "CUBA correos · 5 · VICTORIAS OLÍMPICAS · BARCELONA 92 · 1992",
@@ -14649,7 +14764,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1992"
+   "year": "1992",
+   "id": "mxyhvr2ywnnolf"
   },
   {
    "at": 1797931815711,
@@ -14664,7 +14780,8 @@
    "conf": "high",
    "country": "Poland",
    "denomination": "2.50 zł",
-   "id": "mxyi6jokar37x9",
+   "noted": true,
+   "notedAt": 1797936288199,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "POLSKA · 2.50 zł · PWPW 82 · W. ANDRZEJEWSKI",
@@ -14674,7 +14791,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1982"
+   "year": "1982",
+   "id": "mxyi6jokar37x9"
   },
   {
    "at": 1797931815712,
@@ -14689,7 +14807,8 @@
    "conf": "medium",
    "country": "USSR",
    "denomination": "20K",
-   "id": "mxyi6jolpg1c6v",
+   "noted": true,
+   "notedAt": 1797936235065,
    "notes": "Cancelled. The value isn't visible; 20K is what the catalogue lists for the Degas.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "ПОЧТА СССР · 1984 · Государственный Эрмитаж · Эдгар Дега · Причёсывающаяся женщина",
@@ -14699,7 +14818,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyi6jolpg1c6v"
   },
   {
    "at": 1797931815713,
@@ -14714,7 +14834,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "10ch",
-   "id": "mxyi6jomopywvn",
+   "noted": true,
+   "notedAt": 1797935514154,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 10전 · DPRK 1977 · 고려의 청동부처 (12세기)",
@@ -14724,7 +14845,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6jomopywvn"
   },
   {
    "at": 1797931815714,
@@ -14739,7 +14861,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "40ch",
-   "id": "mxyi6jonqwvj5v",
+   "noted": true,
+   "notedAt": 1797935881631,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 40전 · AIR MAIL · 1977 DPRK",
@@ -14749,7 +14872,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6jonqwvj5v"
   },
   {
    "at": 1797931815715,
@@ -14764,7 +14888,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "25ch",
-   "id": "mxyi6jooo69vxs",
+   "noted": true,
+   "notedAt": 1797935514154,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 25전 · DPRK 1977",
@@ -14774,7 +14899,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6jooo69vxs"
   },
   {
    "at": 1797931815716,
@@ -14789,7 +14915,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "10ch",
-   "id": "mxyi6joplps78x",
+   "noted": true,
+   "notedAt": 1797935881631,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 10전",
@@ -14799,7 +14926,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6joplps78x"
   },
   {
    "at": 1797931815717,
@@ -14814,7 +14942,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "2ch",
-   "id": "mxyi6joqqqipe9",
+   "noted": true,
+   "notedAt": 1797935514154,
    "notes": "Cancelled.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 2전 · DPRK 1977",
@@ -14824,7 +14953,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6joqqqipe9"
   },
   {
    "at": 1797931815718,
@@ -14839,7 +14969,8 @@
    "conf": "medium",
    "country": "North Korea",
    "denomination": "15ch",
-   "id": "mxyi6jorvj6170",
+   "noted": true,
+   "notedAt": 1797935881631,
    "notes": "Cancelled. The value isn't visible; 15ch is what the catalogue lists for this vase.",
    "photoId": "mxyi6jogf1ntib",
    "printed": "조선우표 · 1977 DPRK",
@@ -14849,7 +14980,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyi6jorvj6170"
   },
   {
    "at": 1797932098110,
@@ -14889,7 +15021,8 @@
    "conf": "high",
    "country": "Czechoslovakia",
    "denomination": "1 Kčs",
-   "id": "mxyicll2f548yy",
+   "noted": true,
+   "notedAt": 1797936016367,
    "notes": "Cancelled (Praha).",
    "photoId": "mxyiclkv1zy589",
    "printed": "ČESKOSLOVENSKO · 1 Kčs",
@@ -14899,7 +15032,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1988"
+   "year": "1988",
+   "id": "mxyicll2f548yy"
   },
   {
    "at": 1797932098112,
@@ -14914,7 +15048,8 @@
    "conf": "medium",
    "country": "Hungary",
    "denomination": "2Ft",
-   "id": "mxyicll3it1bu5",
+   "noted": true,
+   "notedAt": 1797935771878,
    "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
    "photoId": "mxyiclkv1zy589",
    "printed": "MAGYAR POSTA · 2Ft · SZÁSZ E.: NYUGALOM · 59. BÉLYEGNAP 1986",
@@ -14924,7 +15059,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1986"
+   "year": "1986",
+   "id": "mxyicll3it1bu5"
   },
   {
    "at": 1797932098113,
@@ -14939,7 +15075,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "5ch",
-   "id": "mxyicll4kr0yrb",
+   "noted": true,
+   "notedAt": 1797935514154,
    "notes": "Cancelled.",
    "photoId": "mxyiclkv1zy589",
    "printed": "조선우표 · 5전 · DPRK 1977",
@@ -14949,7 +15086,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyicll4kr0yrb"
   },
   {
    "at": 1797932098114,
@@ -14964,7 +15102,8 @@
    "conf": "high",
    "country": "North Korea",
    "denomination": "50ch",
-   "id": "mxyicll5jtsa7l",
+   "noted": true,
+   "notedAt": 1797935514154,
    "notes": "Cancelled.",
    "photoId": "mxyiclkv1zy589",
    "printed": "조선우표 · 50전 · AIR MAIL · DPRK 1977",
@@ -14974,7 +15113,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1977"
+   "year": "1977",
+   "id": "mxyicll5jtsa7l"
   },
   {
    "at": 1797932098115,
@@ -14989,7 +15129,8 @@
    "conf": "high",
    "country": "Poland",
    "denomination": "4.20 zł",
-   "id": "mxyicll6g9qta3",
+   "noted": true,
+   "notedAt": 1797935815007,
    "notes": "Cancelled.",
    "photoId": "mxyiclkv1zy589",
    "printed": "DZIEŃ ZNACZKA '76 · KORYNT VII WIEK P.N.E. · POLSKA ZŁ 4.20",
@@ -14999,7 +15140,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1976"
+   "year": "1976",
+   "id": "mxyicll6g9qta3"
   },
   {
    "at": 1797932098116,
@@ -15014,7 +15156,8 @@
    "conf": "high",
    "country": "Poland",
    "denomination": "3.50 zł",
-   "id": "mxyicll78ztsdh",
+   "noted": true,
+   "notedAt": 1797936288199,
    "notes": "Cancelled.",
    "photoId": "mxyiclkv1zy589",
    "printed": "POLSKA · 3.50 zł · W. ANDRZEJEWSKI · PWPW 82",
@@ -15024,7 +15167,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1982"
+   "year": "1982",
+   "id": "mxyicll78ztsdh"
   },
   {
    "at": 1797932098117,
@@ -15039,7 +15183,8 @@
    "conf": "high",
    "country": "Hungary",
    "denomination": "2Ft",
-   "id": "mxyicll8fshumb",
+   "noted": true,
+   "notedAt": 1797936066016,
    "notes": "Cancelled.",
    "photoId": "mxyiclkv1zy589",
    "printed": "MAGYAR POSTA · 2Ft · MÁRIÁK AZ ÚRKOPORSÓRÓL · 1980",
@@ -15049,7 +15194,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1980"
+   "year": "1980",
+   "id": "mxyicll8fshumb"
   }
  ],
  "photos": [

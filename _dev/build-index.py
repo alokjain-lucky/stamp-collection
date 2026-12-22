@@ -54,5 +54,8 @@ s = first(s, '<div class="toast" id="toast" role="status"></div>\n<script>',
 s = first(s, ". Write the code in your album, then tap Noted.`", ", not yet marked as noted in the stamp tool.`")
 s = first(s, '<p class="muted">New stamps show up here until you mark them as noted.</p>', '<p class="muted">New stamps show up here until they are marked as noted in the stamp tool.</p>')
 
+# stats row: no album-labels tile on the site (labels are a tool-only feature)
+s = first(s, "  ${tile('Album labels',`${lbDone} of ${lb.length}`,lb.length-lbDone?`${lb.length-lbDone} still to print`:'all printed')}\n", '')
+
 (root / 'index.html').write_text(s, encoding='utf-8')
 print('index.html written,', len(s), 'characters')
