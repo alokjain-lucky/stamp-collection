@@ -52,3 +52,6 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 /* set card v2 + stats row: view only */
 .stats .st.v .pvbtns{display:none!important}
 .ent .acts:empty{display:none}
+/* the tool's photo-viewer .ph rule (black box) also hits the card slots: undo it there */
+.ent .ph{background:transparent!important;margin-bottom:0!important;overflow:visible;border-radius:0}
+.ent .ph.miss{border-radius:6px;overflow:hidden}
