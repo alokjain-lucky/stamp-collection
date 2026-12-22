@@ -2,3 +2,6 @@ claude-share{display:none}
 [data-add],#addBtn,.navadd,#editSet,#stEdit,#dEdit,#dWrite,[data-printed],[data-noted],[data-check],[data-checkall],[data-recheck],#research,#viewOnlyNote,#noClaude{display:none!important}
 /* No printing on the backup site (his choice, Dec 22). */
 [data-nav="print"],[data-print],[data-pstamp],.pst,.printrow,#printedBar,#addItem,#editBg{display:none!important}
+/* View only: hide set-type and theme editing; checklist ticks show state but don't change it. */
+.kindq,#editThemes{display:none!important}
+.tick{pointer-events:none}

@@ -445,6 +445,9 @@ claude-share{display:none}
 [data-add],#addBtn,.navadd,#editSet,#stEdit,#dEdit,#dWrite,[data-printed],[data-noted],[data-check],[data-checkall],[data-recheck],#research,#viewOnlyNote,#noClaude{display:none!important}
 /* No printing on the backup site (his choice, Dec 22). */
 [data-nav="print"],[data-print],[data-pstamp],.pst,.printrow,#printedBar,#addItem,#editBg{display:none!important}
+/* View only: hide set-type and theme editing; checklist ticks show state but don't change it. */
+.kindq,#editThemes{display:none!important}
+.tick{pointer-events:none}
 
 </style>
 </head>
@@ -878,7 +881,7 @@ function renderActivity(){
   if(nf)A.push(`<div class="att bad"><div><b>${nf} photo${nf>1?'s':''} not read yet</b><span>Their stamps aren't in the catalogue.</span></div><button class="pri" data-fixall="1">Read ${nf>1?'them':'it'} now</button></div>`);
   const reps=[...S.photos.values()].filter(p=>repeatOf(p));
   if(reps.length)A.push(`<div class="att"><div><b>${reps.length} photo${reps.length>1?'s were':' was'} added twice</b><span>Those stamps are counted twice.</span></div><button class="sec" data-photo="${reps[0].id}">Review</button></div>`);
-  {const nn=newStamps().length;if(nn&&!S.fCountry&&!S.fTheme)A.push(`<div class="att calm"><div><b>${nn} new stamp${nn>1?'s':''} to note</b><span>Write their set codes in your album, then mark them as noted.</span></div><button class="sec" data-nav="new">See new stamps</button></div>`)}
+  {const nn=newStamps().length;if(nn&&!S.fCountry&&!S.fTheme)A.push(`<div class="att calm"><div><b>${nn} new stamp${nn>1?'s':''} to note</b><span>Stamps not yet marked as noted in the stamp tool.</span></div><button class="sec" data-nav="new">See new stamps</button></div>`)}
   const mh=mergeHints()[0];
   if(mh)A.push(`<div class="att calm"><div><b>Same set twice?</b><span>${esc(setTitle(mh[0]))} and ${esc(setTitle(mh[1]))}</span></div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="sec sm" data-merge="${mh[0].id}" data-into="${mh[1].id}">Merge</button><button class="ghost sm" data-apart="${mh[0].id}" data-from="${mh[1].id}">Keep apart</button></div></div>`);
   $('#activity').innerHTML=A.join('');

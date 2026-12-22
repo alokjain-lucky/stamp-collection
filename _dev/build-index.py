@@ -45,6 +45,8 @@ s = first(s, '<p class="small muted" style="margin:0 0 6px">Tap a line to correc
 s = first(s, '<details class="more"><summary>Checklist: tick the stamps you have</summary>', '<details class="more" open><summary>Checklist</summary>')
 s = first(s, '<label class="f" for="setNotes">Printed on the page. Saved as you type.</label><textarea id="setNotes"',
           '<label class="f" for="setNotes">Notes</label><textarea id="setNotes" readonly')
+s = first(s, 'Write their set codes in your album, then mark them as noted.',
+          'Stamps not yet marked as noted in the stamp tool.')
 
 (root / 'index.html').write_text(s, encoding='utf-8')
 print('index.html written,', len(s), 'characters')
