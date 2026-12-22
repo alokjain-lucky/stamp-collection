@@ -1,9 +1,9 @@
 {
- "exportedAt": 1797927334825,
+ "exportedAt": 1797927729241,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 31,
-  "stamps": 51,
+  "sets": 44,
+  "stamps": 69,
   "photos": 19
  },
  "sets": [
@@ -1533,187 +1533,6 @@
     "Paintings"
    ],
    "year": "1972"
-  },
-  {
-   "at": 1797921671307,
-   "background": "A 1971 Soviet stamp showing Alexei Savrasov's landscape Country Road (1873), from the State Tretyakov Gallery in Moscow, as the top line of the stamp says.",
-   "code": "USSR-1971-01",
-   "country": "USSR",
-   "doubts": "I found this stamp's details but not the full list of the set it belongs to. Use Look up again to fill in the other values.",
-   "fields": {
-    "catalogue_refs": {
-     "c": "confirmed",
-     "v": "16K: Michel 3934 · Scott 3900 · Yvert 3770 · Soviet catalogue 3983"
-    },
-    "country": {
-     "c": "confirmed",
-     "v": "USSR"
-    },
-    "issue_date": {
-     "c": "confirmed",
-     "v": "14 October 1971"
-    },
-    "perforation": {
-     "c": "confirmed",
-     "v": "12 × 12½ (comb)"
-    },
-    "printing_process": {
-     "c": "confirmed",
-     "v": "Offset lithography"
-    },
-    "quantity_printed": {
-     "c": "confirmed",
-     "v": "6,300,000 of the 16K"
-    },
-    "set_name": {
-     "c": "likely",
-     "v": "Russian paintings from the State Tretyakov Gallery, Moscow"
-    }
-   },
-   "id": "mxzplcr3r90387",
-   "key": "ussr|1971|russian paintings 1971 (tretyakov gallery)",
-   "list": [
-    {
-     "c": "confirmed",
-     "catalogue": "Michel 3934 · Scott 3900",
-     "colour": "Multicoloured",
-     "denomination": "16K",
-     "design": "A. K. Savrasov, Country Road (1873)",
-     "have": true,
-     "spot": "Storm clouds over a wet country road",
-     "stampIds": [
-      "mxzyuwmghuhgz0"
-     ]
-    },
-    {
-     "c": "unsure",
-     "catalogue": "",
-     "colour": "",
-     "denomination": "Other values",
-     "design": "The rest of this 1971 paintings set, not looked up yet",
-     "have": false,
-     "spot": "",
-     "stampIds": []
-    }
-   ],
-   "name": "Russian Paintings 1971 (Tretyakov Gallery)",
-   "notSingle": true,
-   "notes": "",
-   "researchedAt": 1797921671307,
-   "searched": true,
-   "single": false,
-   "sources": [
-    {
-     "title": "Russian Philately: 1971 Country Road, A. K. Savrasov",
-     "url": "https://russianphilately.com/?p=8972"
-    }
-   ],
-   "themes": [
-    "Art",
-    "Paintings"
-   ],
-   "year": "1971"
-  },
-  {
-   "at": 1797921809485,
-   "background": "São Tomé and Príncipe issued this set on 24 October 1989, three years ahead of the Barcelona Olympics. Three stamps are 5 dobras and one is 35 dobras.",
-   "code": "STP-1989-01",
-   "country": "São Tomé and Príncipe",
-   "doubts": "There are three 5 Db stamps in the set and the catalogue doesn't say which shows athletics, so I've put yours as the first. Check it against a catalogue if the number matters.",
-   "fields": {
-    "catalogue_refs": {
-     "c": "likely",
-     "v": "StampWorld 1143–1146"
-    },
-    "country": {
-     "c": "confirmed",
-     "v": "São Tomé and Príncipe"
-    },
-    "issue_date": {
-     "c": "confirmed",
-     "v": "24 October 1989"
-    },
-    "number_of_stamps": {
-     "c": "likely",
-     "v": "4 stamps"
-    },
-    "perforation": {
-     "c": "confirmed",
-     "v": "14"
-    },
-    "set_name": {
-     "c": "likely",
-     "v": "Olympic Games Barcelona 1992 (1989 issue)"
-    },
-    "souvenir_items": {
-     "c": "likely",
-     "v": "Two 50 Db miniature sheets (StampWorld 1147 and 1148)"
-    }
-   },
-   "id": "mxzonrmvj7zssd",
-   "key": "são tomé and príncipe|1989|olympic games barcelona 1992 (1989 issue)",
-   "list": [
-    {
-     "c": "likely",
-     "catalogue": "StampWorld 1143",
-     "colour": "Multicoloured",
-     "denomination": "Db 5",
-     "design": "Athletics (ATLETISMO), sprinters at the start",
-     "have": true,
-     "spot": "Sprinters racing, with the Barcelona '92 logo at bottom right",
-     "stampIds": [
-      "mxzjk6swtaxs0y"
-     ]
-    },
-    {
-     "c": "likely",
-     "catalogue": "StampWorld 1144",
-     "colour": "Multicoloured",
-     "denomination": "Db 5",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
-    },
-    {
-     "c": "likely",
-     "catalogue": "StampWorld 1145",
-     "colour": "Multicoloured",
-     "denomination": "Db 5",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
-    },
-    {
-     "c": "likely",
-     "catalogue": "StampWorld 1146",
-     "colour": "Multicoloured",
-     "denomination": "Db 35",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
-    }
-   ],
-   "name": "Olympic Games Barcelona 1992 (1989 issue)",
-   "notSingle": true,
-   "notes": "",
-   "researchedAt": 1797921809485,
-   "searched": true,
-   "single": false,
-   "sources": [
-    {
-     "title": "StampWorld: São Tomé and Príncipe stamps of 1989",
-     "url": "https://www.stampworld.com/cz/stamps/Sao-Tome-And-Principe/Postage%20stamps/1980-1989?year=1989"
-    }
-   ],
-   "themes": [
-    "Olympics",
-    "Sport",
-    "Athletics"
-   ],
-   "year": "1989"
   },
   {
    "at": 1797921809485,
@@ -3577,19 +3396,2076 @@
   },
   {
    "at": 1797926788567,
-   "background": "",
+   "background": "Between 1976 and 1980 the Soviet Union issued a long run of semi-postal stamps ahead of the Moscow Olympic Games. Each stamp has a second value (the surcharge), and that money went to the Olympic organising fund. This March 1980 set, designed by Nikolai Litvinov, shows five athletics field events: pole vault, discus, javelin, hammer and shot put, plus a relay-race miniature sheet. The hammer throw was a strong event for the USSR: at the Games, Yuriy Sedykh won with a world record of 81.80 m and Soviet athletes took all three medals.",
    "code": "USSR-1980-01",
    "country": "USSR",
-   "doubts": "",
-   "fields": {},
+   "doubts": "The 16k hammer thrower stamp fits the 16k + 6k hammer throw stamp of this set (Mi 4935). The '+6' surcharge may have been missed when the photo was read, so please check for it. If your stamp really shows only '16' with no '+6', it may come from a different issue. The sources found call this design a hammer-throw athlete, not a sculpture, so the word 'sculpture' in the set name is not confirmed. Your other stamp ('Sculpture of an athlete', with no readable value) can't be matched to one stamp in the set. Its sport and value are needed to place it, so it is marked -1 for now. It could be any of the five stamps, or a stamp from another of the many Moscow-80 issues.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "confirmed",
+     "v": "Michel 4932-4936 + Block 144; Stanley Gibbons 4973-4977 + MS4978; Scott B97, B98, B100, B102, B104, B106 (miniature sheet); Yvert 4677-4679 range (4675-4679) + BF143; Zagorski 4990-4994 + Block 147; CPA/Soloviev 5044-5048"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR (Soviet Union)"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "Nikolai K. Litvinov"
+    },
+    "issue_date": {
+     "c": "confirmed",
+     "v": "12 March 1980"
+    },
+    "number_of_stamps": {
+     "c": "confirmed",
+     "v": "5 stamps plus 1 miniature sheet"
+    },
+    "occasion": {
+     "c": "confirmed",
+     "v": "1980 Summer Olympic Games, Moscow (19 July – 3 August 1980). Semi-postal stamps: the surcharge went to the Olympic fund."
+    },
+    "paper": {
+     "c": "likely",
+     "v": "Coated"
+    },
+    "perforation": {
+     "c": "confirmed",
+     "v": "Comb 12½ x 12"
+    },
+    "printing_process": {
+     "c": "confirmed",
+     "v": "Offset lithography"
+    },
+    "quantity_printed": {
+     "c": "likely",
+     "v": "Pole vault 6,000,000; javelin 5,000,000; hammer throw 4,500,000; shot put about 1,200,000; discus not found"
+    },
+    "set_name": {
+     "c": "confirmed",
+     "v": "Games of the XXII Olympiad, Moscow 1980 – Athletics (semi-postal series, Colnect 'Summer Olympics 1980 (XIV)')"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "Miniature sheet 'Relay race', 92 x 72 mm (Mi Bl.144, SG MS4978, Scott B106). A Soviet illustrated stamped envelope (KhMK no. 14208, 'Hammer throw') dated 27.03.1980 also exists. Details of first day covers and special postmarks were not found."
+    },
+    "value_estimate": {
+     "c": "likely",
+     "v": "Cheap. Mint (MNH) singles sell for about US$0.05 to $0.50 on Colnect, while dealer retail prices for the hammer stamp run from about £2.95 to US$6.50. Used copies sell for a few cents. No full-set price was found."
+    },
+    "watermark": {
+     "c": "likely",
+     "v": "None"
+    }
+   },
    "key": "ussr|1980|olympic games moscow 1980 (sculpture)",
-   "list": [],
-   "name": "Olympic Games Moscow 1980 (sculpture)",
+   "list": [
+    {
+     "c": "confirmed",
+     "catalogue": "Mi 4932, SG 4973, Scott B97, Yv 4675, Zag 4990",
+     "colour": "Multicoloured",
+     "denomination": "4k + 2k",
+     "design": "Pole vault",
+     "have": false,
+     "spot": "Athlete going over the bar on a long pole; this is the lowest value, 4+2."
+    },
+    {
+     "c": "confirmed",
+     "catalogue": "Mi 4933, SG 4974, Scott B98, Yv 4676, Zag 4991",
+     "colour": "Multicoloured",
+     "denomination": "6k + 3k",
+     "design": "Discus throw",
+     "have": false,
+     "spot": "Thrower holding a flat disc, with the value 6+3."
+    },
+    {
+     "c": "confirmed",
+     "catalogue": "Mi 4934, SG 4975, Scott B100, Yv 4677, Zag 4992",
+     "colour": "Multicoloured",
+     "denomination": "10k + 5k",
+     "design": "Javelin throw",
+     "have": false,
+     "spot": "Athlete with a long spear-like javelin, with the value 10+5."
+    },
+    {
+     "c": "confirmed",
+     "catalogue": "Mi 4935, SG 4976, Scott B102, Yv 4678, Zag 4993",
+     "colour": "Multicoloured",
+     "denomination": "16k + 6k",
+     "design": "Hammer throw",
+     "have": true,
+     "spot": "Thrower spinning a ball on a wire (the hammer), with the value 16+6.",
+     "stampIds": [
+      "mxyfgyrsmkcpc6"
+     ]
+    },
+    {
+     "c": "confirmed",
+     "catalogue": "Mi 4936, SG 4977, Scott B104, Yv 4679, Zag 4994",
+     "colour": "Multicoloured",
+     "denomination": "20k + 10k",
+     "design": "Shot put",
+     "have": false,
+     "spot": "Athlete pushing a heavy ball from the shoulder; this is the highest value, 20+10."
+    }
+   ],
+   "name": "Games of the XXII Olympiad, Moscow 1980 – Athletics (semi-postal series, Colnect 'Summer Olympics 1980 (XIV)')",
+   "notSingle": true,
    "notes": "",
+   "researchedAt": 1797927639059,
+   "searched": true,
    "single": false,
-   "sources": [],
+   "sources": [
+    {
+     "title": "Colnect – Soviet Union, Summer Olympics 1980 (XIV)",
+     "url": "https://colnect.com/en/stamps/list/country/252-Soviet_Union_USSR/series/278690-Summer_Olympics_1980_XIV/year/1980"
+    },
+    {
+     "title": "Russian Topical Stamps: Summer Olympic Games (stamprussia.com)",
+     "url": "http://www.stamprussia.com/olympicsum.htm"
+    },
+    {
+     "title": "Почтовые марки СССР 1980 года (rusphil.com)",
+     "url": "https://rusphil.com/stamprus/marks/1980/"
+    },
+    {
+     "title": "Олимпийские игры на почтовых марках СССР – Википедия",
+     "url": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%B8%D0%B3%D1%80%D1%8B_%D0%BD%D0%B0_%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D1%85_%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D1%85_%D0%A1%D0%A1%D0%A1%D0%A0"
+    },
+    {
+     "title": "Avion Thematics – Russia 1980 Hammer 16k + 6k",
+     "url": "https://www.avionstamps.com/shop/search/olympic/page/108/"
+    },
+    {
+     "title": "Russian Soviet Olympic Stamps (persianmemories.com)",
+     "url": "http://www.persianmemories.com/stamps/russia/Olympics.htm"
+    },
+    {
+     "title": "Athletics at the 1980 Summer Olympics – Men's hammer throw (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1980_Summer_Olympics_%E2%80%93_Men%27s_hammer_throw"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics",
+    "Hammer throw"
+   ],
    "year": "1980",
    "id": "mxyf6spy87dlme"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Grenada issued this Christmas set of eight on 18 November 1974, each showing a Madonna and Child painting by a named artist, with a $2 miniature sheet. Your ½c is Botticelli's Madonna and Child of the Eucharist.",
+   "code": "GRD-1974-01",
+   "country": "Grenada",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 603–610"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Grenada"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "M. Shamir"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "18 November 1974"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "15"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Christmas 1974, Madonna and Child paintings"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A $2 miniature sheet (StampWorld 611)"
+    }
+   },
+   "id": "mxyfgyp97qyvaw",
+   "key": "grenada|1974|christmas 1974",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 603",
+     "colour": "Multicoloured",
+     "denomination": "½c",
+     "design": "Madonna and Child of the Eucharist, Botticelli",
+     "have": true,
+     "spot": "A Renaissance Madonna with the Child and an angel, green Christmas lettering at the side",
+     "stampIds": [
+      "mxyfgyrqk5v16u"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 604",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "Niccolò di Pietro",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 605",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "Van der Weyden",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 606",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "Bastiani",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 607",
+     "colour": "Multicoloured",
+     "denomination": "10c",
+     "design": "Giovanni",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 608",
+     "colour": "Multicoloured",
+     "denomination": "25c",
+     "design": "Van der Weyden",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 609",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "Botticelli",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 610",
+     "colour": "Multicoloured",
+     "denomination": "$1",
+     "design": "Mantegna",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Christmas 1974",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Grenada, Christmas 1974",
+     "url": "https://www.stampworld.com/stamps/Grenada/Postage-stamps/g0603"
+    }
+   ],
+   "themes": [
+    "Christmas",
+    "Art",
+    "Paintings"
+   ],
+   "year": "1974"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Czechoslovakia issued this set of three on 26 April 1978 for the European Athletics Championships in Prague (MISTROVSTVÍ EVROPY V ATLETICE 1978), designed by Ivan Rumanský. Your 40h shows a shot putter; the 1 Kčs shows pole vault.",
+   "code": "CSK-1978-01",
+   "country": "Czechoslovakia",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2434–2436; the 1 Kčs is Michel 2438"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Czechoslovakia"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Ivan Rumanský"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "26 April 1978"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "3 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 11¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "European Athletics Championships Prague 1978"
+    }
+   },
+   "id": "mxyfgypazmy0vj",
+   "key": "czechoslovakia|1978|european athletics championships prague 1978",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2434",
+     "colour": "Multicoloured",
+     "denomination": "40h",
+     "design": "Shot put",
+     "have": true,
+     "spot": "A drawn shot putter in blue and yellow crouching to throw",
+     "stampIds": [
+      "mxyfgyrrfohrga"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2435",
+     "colour": "Multicoloured",
+     "denomination": "1 Kčs",
+     "design": "Pole vault",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2436",
+     "colour": "Multicoloured",
+     "denomination": "3.60 Kčs",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "European Athletics Championships Prague 1978",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Czechoslovakia, Sports 1978",
+     "url": "https://www.stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2434"
+    },
+    {
+     "title": "Allnumis: 1 Koruna 1978 Pole Vault",
+     "url": "https://allnumis.com/stamps-catalog/czechoslovakia/1978/1-koruna-1978-pole-vault-48837"
+    }
+   ],
+   "themes": [
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1978"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Czechoslovakia issued this 20h on 2 April 1979 for the 30th anniversary of the Academy of Fine Arts and Design in Bratislava (VŠVU, 1949–1979). It was designed by Albín Brunovský and engraved by Miloš Ondráček.",
+   "code": "CSK-1979-01",
+   "country": "Czechoslovakia",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2496 · Michel 2499 · Pofis 2374"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Czechoslovakia"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Albín Brunovský; engraved by Miloš Ondráček"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "2 April 1979"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp, issued on its own"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼ × 11¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "30th Anniversary of the Academy of Fine Arts, Bratislava"
+    }
+   },
+   "id": "mxyfgypbdj2b5o",
+   "key": "czechoslovakia|1979|30th anniversary of the academy of fine arts, bratislava",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2496",
+     "colour": "Multicoloured",
+     "denomination": "20h",
+     "design": "Academy of Fine Arts, Bratislava, 1949–1979",
+     "have": true,
+     "spot": "Fine engraved figures and faces in black and brown",
+     "stampIds": [
+      "mxyfgyrt34jdbw"
+     ]
+    }
+   ],
+   "name": "30th Anniversary of the Academy of Fine Arts, Bratislava",
+   "notSingle": false,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Czechoslovakia, Anniversaries 1979",
+     "url": "https://www.stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2496"
+    },
+    {
+     "title": "Allnumis: 20 Haler 1979, Academy of Fine Arts Bratislava",
+     "url": "https://allnumis.com/stamps-catalog/czechoslovakia/1979/20-haler-1979-30th-anniversary-of-academy-of-fine-arts-bratislava-51339"
+    }
+   ],
+   "themes": [
+    "Art"
+   ],
+   "year": "1979"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Guinea issued this set of twelve on 17 May 1976 for the Montreal Olympics (JEUX DE LA XXIe OLYMPIADE).",
+   "code": "GIN-1976-01",
+   "country": "Guinea",
+   "doubts": "StampWorld doesn't describe the designs, so only your 15s is described here.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 747–758"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Guinea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "17 May 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "12 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Montreal 1976"
+    }
+   },
+   "id": "mxyfgypc04sqj4",
+   "key": "guinea|1976|olympic games montreal 1976",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 747",
+     "colour": "Multicoloured",
+     "denomination": "3s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 748",
+     "colour": "Multicoloured",
+     "denomination": "4s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 749",
+     "colour": "Multicoloured",
+     "denomination": "5s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 750",
+     "colour": "Multicoloured",
+     "denomination": "6s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 751",
+     "colour": "Multicoloured",
+     "denomination": "6.50s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 752",
+     "colour": "Multicoloured",
+     "denomination": "7s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 753",
+     "colour": "Multicoloured",
+     "denomination": "8s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 754",
+     "colour": "Multicoloured",
+     "denomination": "8.50s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 755",
+     "colour": "Multicoloured",
+     "denomination": "10s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 756",
+     "colour": "Multicoloured",
+     "denomination": "15s",
+     "design": "Athlete on the track",
+     "have": true,
+     "spot": "An athlete in yellow and green leaping across a red track",
+     "stampIds": [
+      "mxyfgyruddk2g0"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 757",
+     "colour": "Multicoloured",
+     "denomination": "20s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 758",
+     "colour": "Multicoloured",
+     "denomination": "25s",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Montreal 1976",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Guinea, Olympic Games Montreal 1976",
+     "url": "https://www.stampworld.com/stamps/Guinea/Postage-stamps/g0747"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1976"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Hungary issued this set of seven on 15 November 1972 showing stained glass windows, designed by Éva Zombory. The text at the top of your 40f credits the Miksa Róth workshop.",
+   "code": "HUN-1972-01",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe each window, so only your 40f is described here.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2840–2846"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "Éva Zombory (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 November 1972"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Stained Glass Windows"
+    }
+   },
+   "id": "mxyfgypdb14195",
+   "key": "hungary|1972|stained glass windows",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2840",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "Stained glass window",
+     "have": true,
+     "spot": "A bright arched stained glass window in red, blue and yellow",
+     "stampIds": [
+      "mxyfgyrwkbvii2"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2841",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2842",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2843",
+     "colour": "Multicoloured",
+     "denomination": "1.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2844",
+     "colour": "Multicoloured",
+     "denomination": "2.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2845",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2846",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Stained Glass Windows",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Stained Glass Windows 1972",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2840"
+    }
+   ],
+   "themes": [
+    "Art"
+   ],
+   "year": "1972"
+  },
+  {
+   "apart": [],
+   "at": 1797927262882,
+   "background": "A Soviet set of five issued on 24 June 1971 for the 5th Summer Spartakiad of the Peoples of the USSR (5-я летняя Спартакиада народов СССР). Your 10K shows basketball.",
+   "code": "USSR-1971-02",
+   "country": "USSR",
+   "doubts": "StampWorld doesn't describe the other designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3684–3688"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "24 June 1971"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼"
+    },
+    "printing_process": {
+     "c": "confirmed",
+     "v": "Offset lithography"
+    },
+    "quantity_printed": {
+     "c": "confirmed",
+     "v": "6,300,000 of the 16K"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "5th Summer Spartakiad of the Peoples of the USSR"
+    }
+   },
+   "key": "ussr|1971|5th summer spartakiad of the peoples of the ussr",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3684",
+     "colour": "Multicoloured",
+     "denomination": "3K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3685",
+     "colour": "Multicoloured",
+     "denomination": "4K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3686",
+     "colour": "Multicoloured",
+     "denomination": "6K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3687",
+     "colour": "Multicoloured",
+     "denomination": "10K",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Two basketball players drawn in dark blue on pale blue, a hoop at top left",
+     "stampIds": [
+      "mxyfgyrvwv3ls8"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3688",
+     "colour": "Multicoloured",
+     "denomination": "12K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "confirmed",
+     "catalogue": "Michel 3934 · Scott 3900",
+     "colour": "Multicoloured",
+     "denomination": "16K",
+     "design": "A. K. Savrasov, Country Road (1873)",
+     "have": true,
+     "spot": "Storm clouds over a wet country road",
+     "stampIds": [
+      "mxzyuwmghuhgz0"
+     ]
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "",
+     "denomination": "Other values",
+     "design": "The rest of this 1971 paintings set, not looked up yet",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "5th Summer Spartakiad of the Peoples of the USSR",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR, The 5th Summer Spartakiada 1971",
+     "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g3684"
+    }
+   ],
+   "themes": [
+    "Sport",
+    "Basketball"
+   ],
+   "year": "1971",
+   "id": "mxyfgypeukbh88"
+  },
+  {
+   "at": 1797927262882,
+   "background": "Cuba issued this set of six on 31 January 1983 ahead of the Los Angeles Olympics, with a 1 peso miniature sheet. Your 6c shows basketball.",
+   "code": "CUB-1983-01",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the other designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2720–2725; the 6c is Michel 2718"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "31 January 1983"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Los Angeles 1984 (1983 issue)"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 1 peso miniature sheet (StampWorld 2726)"
+    }
+   },
+   "id": "mxyfgypfdrgsay",
+   "key": "cuba|1983|olympic games los angeles 1984 (1983 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2720",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2721",
+     "colour": "Multicoloured",
+     "denomination": "5c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2722",
+     "colour": "Multicoloured",
+     "denomination": "6c",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Basketball players jumping for the ball under a hoop, Olympic rings at bottom",
+     "stampIds": [
+      "mxyfgyrxz3jtej"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2723",
+     "colour": "Multicoloured",
+     "denomination": "20c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2724",
+     "colour": "Multicoloured",
+     "denomination": "30c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2725",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Los Angeles 1984 (1983 issue)",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927262882,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba stamps of 1983",
+     "url": "https://www.stampworld.com/en/stamps/Cuba/Postage stamps/1980-1989?year=1983"
+    },
+    {
+     "title": "Allnumis: 6 Centavos 1983 Basketball",
+     "url": "https://www.allnumis.com/stamps-catalog/cuba/sport-olympic/6-centavos-1983-basketball-los-angeles-84-45128"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Basketball"
+   ],
+   "year": "1983"
+  },
+  {
+   "apart": [],
+   "at": 1797927432159,
+   "background": "A Soviet set of five issued on 15 November 1979 with paintings from Ukrainian art museums. Your 4K shows A. M. Lopukhov's 1953 painting To Petrograd (В Петроград), with Lenin at the right.",
+   "code": "USSR-1979-01",
+   "country": "USSR",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4690–4694 · Michel 4893–4897; the 4K is Michel 4895, Scott 4788"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Nikolai Litvinov"
+    },
+    "issue_date": {
+     "c": "confirmed",
+     "v": "15 November 1979"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps"
+    },
+    "perforation": {
+     "c": "confirmed",
+     "v": "12 × 12¼ (comb)"
+    },
+    "printing_process": {
+     "c": "likely",
+     "v": "Offset lithography"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Ukrainian Paintings"
+    }
+   },
+   "key": "ussr|1979|ukrainian paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4690",
+     "colour": "Multicoloured",
+     "denomination": "2K",
+     "design": "T. G. Shevchenko, 1842",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4691",
+     "colour": "Multicoloured",
+     "denomination": "3K",
+     "design": "K. K. Kostandi, 1885",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4692",
+     "colour": "Multicoloured",
+     "denomination": "4K",
+     "design": "A. M. Lopukhov, To Petrograd, 1953",
+     "have": true,
+     "spot": "A dark painting with Lenin in a cap at the right, captions in a white band below",
+     "stampIds": [
+      "mxyfkldvtcnuqm"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4693",
+     "colour": "Multicoloured",
+     "denomination": "10K",
+     "design": "V. N. Kostetsky, Return, 1947",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4694",
+     "colour": "Multicoloured",
+     "denomination": "15K",
+     "design": "M. G. Belsky, 1960",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 4856",
+     "colour": "Multicoloured",
+     "denomination": "4+2K",
+     "design": "Football",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 4857",
+     "colour": "Multicoloured",
+     "denomination": "6+3K",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Two bronze-toned basketball players leaping for the ball on white",
+     "stampIds": [
+      "mxyfn1f4yjtr13"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 4858",
+     "colour": "Multicoloured",
+     "denomination": "10+5K",
+     "design": "Volleyball",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 4859",
+     "colour": "Multicoloured",
+     "denomination": "16+6K",
+     "design": "Handball",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 4860",
+     "colour": "Multicoloured",
+     "denomination": "20+10K",
+     "design": "Field hockey",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Ukrainian Paintings",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927432159,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR stamps (Ukrainian Paintings 1979)",
+     "url": "https://stampworld.com/en/stamps/USSR/Postage stamps/1923-1991?page=95"
+    },
+    {
+     "title": "Russian Philately: 1979 To Petrograd by Alexander Lopukhov",
+     "url": "https://russianphilately.com/?p=9275"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1979",
+   "id": "mxyfklbei4umc2"
+  },
+  {
+   "at": 1797927432159,
+   "background": "Poland issued this 2.50 zł on 10 October 1981 for the International Henryk Wieniawski Violin Competition in Poznań. It shows Wieniawski's profile above the scroll of a violin, designed by S. Małecki.",
+   "code": "POL-1981-01",
+   "country": "Poland",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2772"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "S. Małecki (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "10 October 1981"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp, issued on its own"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "International Henryk Wieniawski Violin Competition 1981"
+    }
+   },
+   "id": "mxyfklbffydrjr",
+   "key": "poland|1981|international henryk wieniawski violin competition 1981",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2772",
+     "colour": "Multicoloured",
+     "denomination": "2.50 zł",
+     "design": "Henryk Wieniawski and a violin scroll",
+     "have": true,
+     "spot": "Wieniawski's profile above a brown violin scroll on a pale ground",
+     "stampIds": [
+      "mxyfkldwkrcqnw"
+     ]
+    }
+   ],
+   "name": "International Henryk Wieniawski Violin Competition 1981",
+   "notSingle": false,
+   "notes": "",
+   "researchedAt": 1797927432159,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Poland stamps of 1981",
+     "url": "https://stampworld.com/en_US/stamps/Poland/Postage stamps/1980-1989?year=1981"
+    }
+   ],
+   "themes": [
+    "Music"
+   ],
+   "year": "1981"
+  },
+  {
+   "at": 1797927432159,
+   "background": "Bulgaria issued this set of four on 15 July 1992 for the Barcelona Olympics, designed by Hristo Alexiev, with a 4 leva miniature sheet. Your 0.50 shows a high jumper.",
+   "code": "BGR-1992-01",
+   "country": "Bulgaria",
+   "doubts": "The set has two 50 st stamps and the catalogue doesn't say which design is which, so I've put your high jumper as the first.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4000–4003"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Bulgaria"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "Hristo Alexiev (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 July 1992"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 4 leva miniature sheet (StampWorld 4004)"
+    }
+   },
+   "id": "mxyfklbgi66bgv",
+   "key": "bulgaria|1992|olympic games barcelona 1992",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4000",
+     "colour": "Multicoloured",
+     "denomination": "50 st",
+     "design": "High jump",
+     "have": true,
+     "spot": "A high jumper clearing a green bar, green streaks behind",
+     "stampIds": [
+      "mxyfkldxu82ni6"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4001",
+     "colour": "Multicoloured",
+     "denomination": "50 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4002",
+     "colour": "Multicoloured",
+     "denomination": "1 lev",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4003",
+     "colour": "Multicoloured",
+     "denomination": "3 leva",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927432159,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Bulgaria stamps of 1992",
+     "url": "https://www.stampworld.com/en/stamps/Bulgaria/Postage stamps/1990-1999?year=1992"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1992"
+  },
+  {
+   "at": 1797927432159,
+   "background": "Bulgaria issued this set of seven on 15 January 1974 showing woodcarvings with Old Testament scenes from the iconostasis of the Rozhen Monastery (Роженски манастир), by Kancho Kanev and Petar Rashkov. Your 1 st and 2 st are still joined as a pair.",
+   "code": "BGR-1974-01",
+   "country": "Bulgaria",
+   "doubts": "The catalogue doesn't say which scene is on each value.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "Michel 2309–2315 · Bulgarian catalogue 2376–2382"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Bulgaria"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Kancho Kanev and Petar Rashkov"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 January 1974"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13 (comb)"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Folk Art: Woodcarvings of the Rozhen Monastery"
+    }
+   },
+   "id": "mxyfklbhtpobvo",
+   "key": "bulgaria|1974|folk art: woodcarvings of the rozhen monastery",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "Michel 2309",
+     "colour": "Multicoloured",
+     "denomination": "1 st",
+     "design": "Woodcarving",
+     "have": true,
+     "spot": "A dark brown woodcarving of scrolling leaves and figures",
+     "stampIds": [
+      "mxyfkldy3ynant"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2310",
+     "colour": "Multicoloured",
+     "denomination": "2 st",
+     "design": "Woodcarving",
+     "have": true,
+     "spot": "A dark brown woodcarving with figures around a small plaque",
+     "stampIds": [
+      "mxyfkldzr0b3z3"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2311",
+     "colour": "Multicoloured",
+     "denomination": "3 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2312",
+     "colour": "Multicoloured",
+     "denomination": "5 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2313",
+     "colour": "Multicoloured",
+     "denomination": "8 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2314",
+     "colour": "Multicoloured",
+     "denomination": "13 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Michel 2315",
+     "colour": "Multicoloured",
+     "denomination": "28 st",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Folk Art: Woodcarvings of the Rozhen Monastery",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927432159,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "Philately BG: Catalogue of Bulgarian stamps 1974",
+     "url": "https://www.philatelybg.eu/newcat/catyears.php?god=1974&type=stamp&lang=en"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Religion"
+   ],
+   "year": "1974"
+  },
+  {
+   "apart": [],
+   "at": 1797927432159,
+   "background": "São Tomé and Príncipe issued this Christmas set (NATAL 89) on 23 December 1989: four 25 Db stamps with paintings by Rubens, and a 100 Db miniature sheet.",
+   "code": "STP-1989-02",
+   "country": "São Tomé and Príncipe",
+   "doubts": "All four stamps are 25 Db and the catalogue doesn't describe the paintings, so I've put yours as the first. Check it if the catalogue number matters.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1172–1175"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "São Tomé and Príncipe"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "23 December 1989"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Christmas 1989, paintings by Rubens"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 100 Db miniature sheet (StampWorld 1176)"
+    }
+   },
+   "key": "são tomé and príncipe|1989|christmas 1989 (rubens paintings)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1172",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "Christmas painting by Rubens",
+     "have": true,
+     "spot": "A crowded warm-toned Rubens scene with NATAL 89 at the top",
+     "stampIds": [
+      "mxyfkle0okhkd8"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1173",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1174",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1175",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1143",
+     "colour": "Multicoloured",
+     "denomination": "Db 5",
+     "design": "Athletics (ATLETISMO), sprinters at the start",
+     "have": true,
+     "spot": "Sprinters racing, with the Barcelona '92 logo at bottom right",
+     "stampIds": [
+      "mxzjk6swtaxs0y"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1144",
+     "colour": "Multicoloured",
+     "denomination": "Db 5",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1146",
+     "colour": "Multicoloured",
+     "denomination": "Db 35",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Christmas 1989 (Rubens paintings)",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927432159,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: São Tomé and Príncipe stamps of 1989",
+     "url": "https://www.stampworld.com/cz/stamps/Sao-Tome-And-Principe/Postage stamps/1980-1989?year=1989"
+    }
+   ],
+   "themes": [
+    "Christmas",
+    "Art",
+    "Paintings"
+   ],
+   "year": "1989",
+   "id": "mxyfklbi5puv28"
+  },
+  {
+   "at": 1797927546252,
+   "background": "Hungary issued this set of eleven on 21 August 1960 for the Rome Olympics (XVII. OLYMPIA, ROMA MCMLX). Each stamp shows a black figure in the style of an ancient Greek vase inside a Greek key ring. Designed by S. Légrády and J. Vertel, printed in photogravure.",
+   "code": "HUN-1960-01",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe the designs, so only your 40f is described here.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1709–1719"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "S. Légrády and J. Vertel"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "21 August 1960"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "11 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Rome 1960"
+    }
+   },
+   "id": "mxyfn1copt7cwt",
+   "key": "hungary|1960|olympic games rome 1960",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1709",
+     "colour": "Multicoloured",
+     "denomination": "10f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1710",
+     "colour": "Multicoloured",
+     "denomination": "20f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1711",
+     "colour": "Multicoloured",
+     "denomination": "30f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1712",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "Ancient athlete with a ball",
+     "have": true,
+     "spot": "A black vase-style figure holding a ball inside a Greek key ring, on pale yellow",
+     "stampIds": [
+      "mxyfn1f5zblvla"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1713",
+     "colour": "Multicoloured",
+     "denomination": "50f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1714",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1715",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1716",
+     "colour": "Multicoloured",
+     "denomination": "1.40Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1717",
+     "colour": "Multicoloured",
+     "denomination": "1.70Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1718",
+     "colour": "Multicoloured",
+     "denomination": "2+1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1719",
+     "colour": "Multicoloured",
+     "denomination": "3Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Rome 1960",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927546252,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Olympic Games Rome 1960",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g1709"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport"
+   ],
+   "year": "1960"
+  },
+  {
+   "at": 1797927546252,
+   "background": "Cuba issued this set of six on 20 February 1991 ahead of the Barcelona Olympics, with a large letter B behind each athlete. A 1 peso miniature sheet came out the same day.",
+   "code": "CUB-1991-01",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the designs, so only your 1c is described here.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3469–3474"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 February 1991"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992 (1991 issue)"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 1 peso miniature sheet (StampWorld 3475)"
+    }
+   },
+   "id": "mxyfn1cpkx3tmq",
+   "key": "cuba|1991|olympic games barcelona 1992 (1991 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3469",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "Long jump",
+     "have": true,
+     "spot": "A long jumper in red over a large pale blue letter B",
+     "stampIds": [
+      "mxyfn1f60vl5wh"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3470",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3471",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3472",
+     "colour": "Multicoloured",
+     "denomination": "5c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3473",
+     "colour": "Multicoloured",
+     "denomination": "40c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3474",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992 (1991 issue)",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927546252,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba stamps of 1991",
+     "url": "https://www.stampworld.com/en/stamps/Cuba/Postage stamps/1990-1999?year=1991"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1991"
+  },
+  {
+   "at": 1797927546252,
+   "background": "Laos issued this set of seven on 2 February 1987, a year ahead of the Seoul Olympics, with a 10K miniature sheet. Your 1K pairs an ancient Greek vase with a modern athlete. It's a separate issue from the 1988 Seoul set (LAO-1988-01).",
+   "code": "LAO-1987-01",
+   "country": "Laos",
+   "doubts": "StampWorld doesn't describe the designs, so matching your 1K to this set rests on the year and value.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 978–984"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Laos"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "2 February 1987"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½ × 12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Seoul 1988 (1987 issue)"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 10K miniature sheet (StampWorld 985)"
+    }
+   },
+   "id": "mxyfn1cqwxmjuy",
+   "key": "laos|1987|olympic games seoul 1988 (1987 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 978",
+     "colour": "Multicoloured",
+     "denomination": "0.50K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 979",
+     "colour": "Multicoloured",
+     "denomination": "1K",
+     "design": "Greek vase and a modern athlete",
+     "have": true,
+     "spot": "A black and red Greek vase above a woman athlete in red",
+     "stampIds": [
+      "mxyfn1f7bqwnfz"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 980",
+     "colour": "Multicoloured",
+     "denomination": "2K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 981",
+     "colour": "Multicoloured",
+     "denomination": "3K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 982",
+     "colour": "Multicoloured",
+     "denomination": "4K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 983",
+     "colour": "Multicoloured",
+     "denomination": "5K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 984",
+     "colour": "Multicoloured",
+     "denomination": "6K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Seoul 1988 (1987 issue)",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797927546252,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Laos stamps of 1987",
+     "url": "https://www.stampworld.com/en/stamps/Laos/Postage stamps/1980-1989?year=1987"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1987"
   }
  ],
  "stamps": [
@@ -4294,17 +6170,18 @@
    "conf": "high",
    "country": "USSR",
    "denomination": "16K",
-   "id": "mxzyuwmghuhgz0",
+   "flag": false,
    "notes": "Mint, no postmark.",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1971",
-   "setId": "mxzplcr3r90387",
+   "setId": "mxyfgypeukbh88",
    "spot": "Grey storm clouds over a wet country road with a line of trees",
    "title": "A. K. Savrasov, Country Road (1873)",
    "type": "stamp",
    "unclear": false,
    "used": "mint",
-   "year": "1971"
+   "year": "1971",
+   "id": "mxzyuwmghuhgz0"
   },
   {
    "at": 1797921671309,
@@ -4369,17 +6246,18 @@
    "conf": "high",
    "country": "São Tomé and Príncipe",
    "denomination": "Db 5",
-   "id": "mxzjk6swtaxs0y",
+   "flag": false,
    "notes": "Cancelled.",
    "photoId": "mxz1dimvjmoodx",
    "printed": "S. TOMÉ E PRÍNCIPE · Barcelona '92 · ATLETISMO · 1989",
-   "setId": "mxzonrmvj7zssd",
+   "setId": "mxyfklbi5puv28",
    "spot": "Sprinters racing, with the Barcelona '92 logo at bottom right",
    "title": "Athletics (ATLETISMO), sprinters at the start",
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1989"
+   "year": "1989",
+   "id": "mxzjk6swtaxs0y"
   },
   {
    "at": 1797921809486,
@@ -4906,7 +6784,7 @@
    "conf": "low",
    "country": "USSR",
    "denomination": "",
-   "id": "mxyf6ssgjio831",
+   "flag": true,
    "notes": "Cancelled. The wording is Russian, but I couldn't confirm the country or find the set.",
    "photoId": "",
    "printed": "1980 · Игры XXII Олимпиады Москва-80",
@@ -4916,7 +6794,459 @@
    "type": "stamp",
    "unclear": true,
    "used": "used",
+   "year": "1980",
+   "id": "mxyf6ssgjio831"
+  },
+  {
+   "at": 1797927262882,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Grenada",
+   "denomination": "½c",
+   "id": "mxyfgyrqk5v16u",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "GRENADA · CHRISTMAS 1974 · ½c",
+   "setId": "mxyfgyp97qyvaw",
+   "spot": "A Renaissance Madonna with the Child and an angel, green Christmas lettering at the side",
+   "title": "Madonna and Child of the Eucharist (Botticelli)",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1974"
+  },
+  {
+   "at": 1797927262883,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Czechoslovakia",
+   "denomination": "40h",
+   "id": "mxyfgyrrfohrga",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "ČESKOSLOVENSKO · MISTROVSTVÍ EVROPY V ATLETICE 1978 · PRAHA '78 · 40h",
+   "setId": "mxyfgypazmy0vj",
+   "spot": "A drawn shot putter in blue and yellow crouching to throw",
+   "title": "Shot put",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1978"
+  },
+  {
+   "at": 1797927262884,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "USSR",
+   "denomination": "16K",
+   "id": "mxyfgyrsmkcpc6",
+   "notes": "Cancelled. Same series as the violet-border sculpture stamp.",
+   "photoId": "",
+   "printed": "ПОЧТА СССР · 16 · 1980 · Игры XXII Олимпиады Москва-80",
+   "setId": "mxyf6spy87dlme",
+   "spot": "A blue sculpted hammer thrower inside a brown border",
+   "title": "Sculpture of a hammer thrower",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
    "year": "1980"
+  },
+  {
+   "at": 1797927262885,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Czechoslovakia",
+   "denomination": "20h",
+   "id": "mxyfgyrt34jdbw",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "ČESKOSLOVENSKO · VYSOKÁ ŠKOLA VÝTVARNÝCH UMENÍ V BRATISLAVE · 1949 1979 · 20h",
+   "setId": "mxyfgypbdj2b5o",
+   "spot": "Fine engraved figures and faces in black and brown",
+   "title": "Academy of Fine Arts, Bratislava, 1949–1979",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1979"
+  },
+  {
+   "at": 1797927262886,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Guinea",
+   "denomination": "15s",
+   "id": "mxyfgyruddk2g0",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "REPUBLIQUE DE GUINEE · MONTREAL 1976 · JEUX DE LA XXIe OLYMPIADE · 15s",
+   "setId": "mxyfgypc04sqj4",
+   "spot": "An athlete in yellow and green leaping across a red track",
+   "title": "Athlete on the track",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1797927262887,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "10K",
+   "id": "mxyfgyrvwv3ls8",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "ПОЧТА СССР · 10к · 1971 · 5-я летняя Спартакиада народов СССР",
+   "setId": "mxyfgypeukbh88",
+   "spot": "Two basketball players drawn in dark blue on pale blue, a hoop at top left",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1971"
+  },
+  {
+   "at": 1797927262888,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "40f",
+   "id": "mxyfgyrwkbvii2",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "MAGYAR POSTA · 40f · ZOMBORY ÉVA · 72",
+   "setId": "mxyfgypdb14195",
+   "spot": "A bright arched stained glass window in red, blue and yellow",
+   "title": "Stained glass window",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1972"
+  },
+  {
+   "at": 1797927262889,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "6c",
+   "id": "mxyfgyrxz3jtej",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "Cuba · CORREOS 1983 · 6 · XXIII JUEGOS OLIMPICOS LOS ANGELES 84",
+   "setId": "mxyfgypfdrgsay",
+   "spot": "Basketball players jumping for the ball under a hoop, Olympic rings at bottom",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1797927432159,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "USSR",
+   "denomination": "4K",
+   "id": "mxyfkldvtcnuqm",
+   "notes": "Cancelled. The value is under the postmark; 4K is what the catalogue lists for this painting.",
+   "photoId": "",
+   "printed": "ПОЧТА СССР 1979 · А. М. Лопухов · В Петроград · 1953",
+   "setId": "mxyfklbei4umc2",
+   "spot": "A dark painting with Lenin in a cap at the right, captions in a white band below",
+   "title": "A. M. Lopukhov, To Petrograd (1953)",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1979"
+  },
+  {
+   "at": 1797927432160,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "2.50 zł",
+   "id": "mxyfkldwkrcqnw",
+   "notes": "Cancelled. The paper is thinned and torn along the top left.",
+   "photoId": "",
+   "printed": "POLSKA · 2.50 zł · MIĘDZYNARODOWY KONKURS SKRZYPCOWY IM. H. WIENIAWSKIEGO · S. MAŁECKI PWPW 81",
+   "setId": "mxyfklbffydrjr",
+   "spot": "Wieniawski's profile above a brown violin scroll on a pale ground",
+   "title": "Henryk Wieniawski and a violin scroll",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1981"
+  },
+  {
+   "at": 1797927432161,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "50 st",
+   "id": "mxyfkldxu82ni6",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "БЪЛГАРИЯ · BULGARIA · 0.50 · ЛЕТНИ ОЛИМПИЙСКИ ИГРИ БАРСЕЛОНА '92 · ХР. АЛЕКСИЕВ 1992",
+   "setId": "mxyfklbgi66bgv",
+   "spot": "A high jumper clearing a green bar, green streaks behind",
+   "title": "High jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1992"
+  },
+  {
+   "at": 1797927432162,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "1 st",
+   "id": "mxyfkldy3ynant",
+   "notes": "Cancelled. Still joined to the 2 st as a pair.",
+   "photoId": "",
+   "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 1",
+   "setId": "mxyfklbhtpobvo",
+   "spot": "A dark brown woodcarving of scrolling leaves and figures",
+   "title": "Rozhen Monastery woodcarving",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1974"
+  },
+  {
+   "at": 1797927432163,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "2 st",
+   "id": "mxyfkldzr0b3z3",
+   "notes": "Cancelled. Still joined to the 1 st as a pair.",
+   "photoId": "",
+   "printed": "НР БЪЛГАРИЯ поща · Роженски манастир · ст 2",
+   "setId": "mxyfklbhtpobvo",
+   "spot": "A dark brown woodcarving with figures around a small plaque",
+   "title": "Rozhen Monastery woodcarving",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1974"
+  },
+  {
+   "at": 1797927432164,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "São Tomé and Príncipe",
+   "denomination": "Db 25",
+   "id": "mxyfkle0okhkd8",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "S. TOMÉ E PRÍNCIPE · NATAL 89 · Db 25 · RUBENS · 1989",
+   "setId": "mxyfklbi5puv28",
+   "spot": "A crowded warm-toned Rubens scene with NATAL 89 at the top",
+   "title": "Christmas painting by Rubens",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1797927546252,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "6+3K",
+   "flag": false,
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "ПОЧТА СССР · 6к+3к · 1979 · Игры XXII Олимпиады Москва 80",
+   "setId": "mxyfklbei4umc2",
+   "spot": "Two bronze-toned basketball players leaping for the ball on white",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1979",
+   "id": "mxyfn1f4yjtr13"
+  },
+  {
+   "at": 1797927546253,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "40f",
+   "id": "mxyfn1f5zblvla",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "MAGYAR POSTA · 40f · XVII. OLYMPIA · ROMA MCMLX",
+   "setId": "mxyfn1copt7cwt",
+   "spot": "A black vase-style figure holding a ball inside a Greek key ring, on pale yellow",
+   "title": "Ancient athlete with a ball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1960"
+  },
+  {
+   "at": 1797927546254,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "1c",
+   "id": "mxyfn1f60vl5wh",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "CUBA correos · 1991 · 1 · JUEGOS OLIMPICOS BARCELONA 92",
+   "setId": "mxyfn1cpkx3tmq",
+   "spot": "A long jumper in red over a large pale blue letter B",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
+  },
+  {
+   "at": 1797927546255,
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Laos",
+   "denomination": "1K",
+   "id": "mxyfn1f7bqwnfz",
+   "notes": "Cancelled.",
+   "photoId": "",
+   "printed": "POSTES LAO · 1987 · 1K · Jeux Olympiques COREE 88",
+   "setId": "mxyfn1cqwxmjuy",
+   "spot": "A black and red Greek vase above a woman athlete in red",
+   "title": "Greek vase and a modern athlete",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1987"
   }
  ],
  "photos": [
