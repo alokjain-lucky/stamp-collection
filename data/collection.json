@@ -1,10 +1,10 @@
 {
- "exportedAt": 1797931442696,
+ "exportedAt": 1797931873552,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 59,
-  "stamps": 86,
-  "photos": 25
+  "sets": 62,
+  "stamps": 94,
+  "photos": 26
  },
  "sets": [
   {
@@ -6907,9 +6907,11 @@
      "colour": "Multicoloured",
      "denomination": "20K",
      "design": "Edgar Degas, Woman at her Toilette",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "have": true,
+     "spot": "A nude woman seen from behind combing her long hair",
+     "stampIds": [
+      "mxyi6jolpg1c6v"
+     ]
     },
     {
      "c": "likely",
@@ -7172,6 +7174,378 @@
     "Athletics"
    ],
    "year": "1992"
+  },
+  {
+   "at": 1797931815711,
+   "background": "Poland issued this set of six on 22 March 1982 for the 100th anniversary of the death of Ignacy Łukasiewicz (1822–1882), the pharmacist who invented the kerosene lamp. Five values show historic oil lamps; the 1 zł shows Łukasiewicz. Designed by W. Andrzejewski.",
+   "code": "POL-1982-01",
+   "country": "Poland",
+   "doubts": "StampWorld doesn't describe the lamps on each value.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2800–2805"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "W. Andrzejewski (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "22 March 1982"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Centenary of the Death of Ignacy Łukasiewicz"
+    }
+   },
+   "id": "mxyi6joht2nll9",
+   "key": "poland|1982|centenary of the death of ignacy łukasiewicz",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2800",
+     "colour": "Multicoloured",
+     "denomination": "1 zł",
+     "design": "Ignacy Łukasiewicz",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2801",
+     "colour": "Multicoloured",
+     "denomination": "2 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2802",
+     "colour": "Multicoloured",
+     "denomination": "2.50 zł",
+     "design": "Brass oil lamp with a red glass shade",
+     "have": true,
+     "spot": "A brass oil lamp with a pink-red shade on white",
+     "stampIds": [
+      "mxyi6jokar37x9"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2803",
+     "colour": "Multicoloured",
+     "denomination": "3.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2804",
+     "colour": "Multicoloured",
+     "denomination": "9 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2805",
+     "colour": "Multicoloured",
+     "denomination": "10 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Centenary of the Death of Ignacy Łukasiewicz",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797931815711,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, Centenary of the Death of Ignacy Łukasiewicz 1982",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2800"
+    },
+    {
+     "title": "Stamp Digest: Oil lamps on stamps, Poland 1982",
+     "url": "https://stampdigest.in/2019/06/01/oil-lamps-on-stamps-poland-1982"
+    }
+   ],
+   "themes": [
+    "Science",
+    "Lamps"
+   ],
+   "year": "1982"
+  },
+  {
+   "apart": [
+    "mxyi6joj0ijsah"
+   ],
+   "at": 1797931815711,
+   "background": "North Korea issued this set of seven on 26 February 1977 showing treasures of old Korea, with a miniature sheet. Yours are the 2ch gilt-bronze openwork ornament from the Koguryo period, the 10ch 12th-century Koryo bronze Buddha and the 25ch Koguryo gold crown. The 50ch is airmail.",
+   "code": "PRK-1977-01",
+   "country": "North Korea",
+   "doubts": "StampWorld doesn't describe the designs; the objects are read from the Korean captions on your stamps.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1646–1652; the 25ch is Michel 1649"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "26 February 1977"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps (50ch airmail)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Korean Cultural Relics"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A miniature sheet of the set"
+    }
+   },
+   "id": "mxyi6joil2n069",
+   "key": "north korea|1977|korean cultural relics",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1646",
+     "colour": "Multicoloured",
+     "denomination": "2ch",
+     "design": "Gilt-bronze openwork ornament, Koguryo",
+     "have": true,
+     "spot": "Gold openwork figures among branches on maroon",
+     "stampIds": [
+      "mxyi6joqqqipe9"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1647",
+     "colour": "Multicoloured",
+     "denomination": "5ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1648",
+     "colour": "Multicoloured",
+     "denomination": "10ch",
+     "design": "Bronze Buddha, Koryo, 12th century",
+     "have": true,
+     "spot": "A dark bronze seated Buddha on a lotus base, pale green background",
+     "stampIds": [
+      "mxyi6jomopywvn"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1649",
+     "colour": "Multicoloured",
+     "denomination": "15ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1650",
+     "colour": "Multicoloured",
+     "denomination": "25ch",
+     "design": "Gold crown, Koguryo",
+     "have": true,
+     "spot": "A gold openwork crown on dark blue",
+     "stampIds": [
+      "mxyi6jooo69vxs"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1651",
+     "colour": "Multicoloured",
+     "denomination": "40ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1652",
+     "colour": "Multicoloured",
+     "denomination": "50ch airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Korean Cultural Relics",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797931815711,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea stamps of 1977",
+     "url": "https://www.stampworld.com/en/stamps/North-Korea/Postage stamps/?year=1977"
+    },
+    {
+     "title": "Allnumis: 25 Chon 1977 Korean Cultural Relics",
+     "url": "https://allnumis.com/stamps-catalog/korea-north/art/25-chon-1977-korean-cultural-relics-51231"
+    }
+   ],
+   "themes": [
+    "Art",
+    "History"
+   ],
+   "year": "1977"
+  },
+  {
+   "apart": [
+    "mxyi6joil2n069"
+   ],
+   "at": 1797931815711,
+   "background": "North Korea issued this set of four on 10 June 1977 showing Korean ceramics: a Koryo celadon ewer, white ceramics of the Ri (Joseon) dynasty and an inlaid Koryo celadon vase. The 40ch is airmail. It's a separate issue from the February 1977 Cultural Relics set.",
+   "code": "PRK-1977-02",
+   "country": "North Korea",
+   "doubts": "The value on your white vase is hidden; Allnumis lists the white ceramic vase of the Ri dynasty as the 15ch. Allnumis also places the 40ch as fifth in its series, so there may be a stamp StampWorld doesn't list.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1677–1680; the 40ch is Michel 1624"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "10 June 1977"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps (40ch airmail)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Porcelain Vases"
+    }
+   },
+   "id": "mxyi6joj0ijsah",
+   "key": "north korea|1977|porcelain vases",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1677",
+     "colour": "Multicoloured",
+     "denomination": "10ch",
+     "design": "White ceramic ewer, Koryo dynasty",
+     "have": true,
+     "spot": "A pale ceramic ewer with a curved spout on orange-red",
+     "stampIds": [
+      "mxyi6joplps78x"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1678",
+     "colour": "Multicoloured",
+     "denomination": "15ch",
+     "design": "White ceramic vase, Ri dynasty",
+     "have": true,
+     "spot": "A white relief-decorated bottle vase on bright blue",
+     "stampIds": [
+      "mxyi6jorvj6170"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1679",
+     "colour": "Multicoloured",
+     "denomination": "20ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1680",
+     "colour": "Multicoloured",
+     "denomination": "40ch airmail",
+     "design": "Inlaid celadon vase, Koryo dynasty",
+     "have": true,
+     "spot": "A tall grey-green vase with inlaid flowers on deep red",
+     "stampIds": [
+      "mxyi6jonqwvj5v"
+     ]
+    }
+   ],
+   "name": "Porcelain Vases",
+   "notSingle": true,
+   "notes": "",
+   "researchedAt": 1797931815711,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea, Porcelain Vases 1977",
+     "url": "https://www.stampworld.com/stamps/North-Korea/Postage-stamps/g1677"
+    },
+    {
+     "title": "Allnumis: 40 chon 1977 celadon vase",
+     "url": "https://www.allnumis.com/stamps-catalog/korea-north/art/40-chon-1977-celadon-vase-koryo-dynasty-51245"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Ceramics"
+   ],
+   "year": "1977"
   }
  ],
  "stamps": [
@@ -9449,6 +9823,206 @@
    "unclear": false,
    "used": "used",
    "year": "1992"
+  },
+  {
+   "at": 1797931815711,
+   "box": [
+    0.0099,
+    0.0216,
+    0.1753,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "2.50 zł",
+   "id": "mxyi6jokar37x9",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "POLSKA · 2.50 zł · PWPW 82 · W. ANDRZEJEWSKI",
+   "setId": "mxyi6joht2nll9",
+   "spot": "A brass oil lamp with a pink-red shade on white",
+   "title": "Brass oil lamp with a red glass shade",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1982"
+  },
+  {
+   "at": 1797931815712,
+   "box": [
+    0.1852,
+    0.0216,
+    0.3354,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "USSR",
+   "denomination": "20K",
+   "id": "mxyi6jolpg1c6v",
+   "notes": "Cancelled. The value isn't visible; 20K is what the catalogue lists for the Degas.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "ПОЧТА СССР · 1984 · Государственный Эрмитаж · Эдгар Дега · Причёсывающаяся женщина",
+   "setId": "mxyhvr2f952fns",
+   "spot": "A nude woman seen from behind combing her long hair",
+   "title": "Edgar Degas, Woman Combing Her Hair",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1797931815713,
+   "box": [
+    0.3453,
+    0.0216,
+    0.514,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "10ch",
+   "id": "mxyi6jomopywvn",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 10전 · DPRK 1977 · 고려의 청동부처 (12세기)",
+   "setId": "mxyi6joil2n069",
+   "spot": "A dark bronze seated Buddha on a lotus base, pale green background",
+   "title": "Bronze Buddha, Koryo, 12th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797931815714,
+   "box": [
+    0.5239,
+    0.0216,
+    0.7021,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "40ch",
+   "id": "mxyi6jonqwvj5v",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 40전 · AIR MAIL · 1977 DPRK",
+   "setId": "mxyi6joj0ijsah",
+   "spot": "A tall grey-green vase with inlaid flowers on deep red",
+   "title": "Inlaid celadon vase, Koryo",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797931815715,
+   "box": [
+    0.7119,
+    0.0216,
+    0.9901,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "25ch",
+   "id": "mxyi6jooo69vxs",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 25전 · DPRK 1977",
+   "setId": "mxyi6joil2n069",
+   "spot": "A gold openwork crown on dark blue",
+   "title": "Gold crown, Koguryo",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797931815716,
+   "box": [
+    0.0099,
+    0.5108,
+    0.1823,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "10ch",
+   "id": "mxyi6joplps78x",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 10전",
+   "setId": "mxyi6joj0ijsah",
+   "spot": "A pale ceramic ewer with a curved spout on orange-red",
+   "title": "White ceramic ewer, Koryo",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797931815717,
+   "box": [
+    0.1922,
+    0.5108,
+    0.3609,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "2ch",
+   "id": "mxyi6joqqqipe9",
+   "notes": "Cancelled.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 2전 · DPRK 1977",
+   "setId": "mxyi6joil2n069",
+   "spot": "Gold openwork figures among branches on maroon",
+   "title": "Gilt-bronze openwork ornament, Koguryo",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
+  },
+  {
+   "at": 1797931815718,
+   "box": [
+    0.3708,
+    0.5108,
+    0.5383,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "North Korea",
+   "denomination": "15ch",
+   "id": "mxyi6jorvj6170",
+   "notes": "Cancelled. The value isn't visible; 15ch is what the catalogue lists for this vase.",
+   "photoId": "mxyi6jogf1ntib",
+   "printed": "조선우표 · 1977 DPRK",
+   "setId": "mxyi6joj0ijsah",
+   "spot": "A white relief-decorated bottle vase on bright blue",
+   "title": "White ceramic vase, Ri dynasty",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1977"
   }
  ],
  "photos": [
@@ -9780,13 +10354,13 @@
    "err": "",
    "h": 720,
    "hash": "49b0a0c16917d1910d964e33",
-   "id": "mxyhvr24v0oreu",
    "label": "",
    "name": "20261222_091526.jpg",
-   "phash": "",
+   "phash": "f525330551254694c4a546b548a6d1667522b5a0a580e5a0e5a0aca02d80b500",
    "size": 649558,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxyhvr24v0oreu"
   },
   {
    "assetId": "fb31b1795c01f39c37285bdc0c93e831",
@@ -9794,11 +10368,25 @@
    "err": "",
    "h": 708,
    "hash": "ef6f55daf42f770362c7d40e",
-   "id": "mxyhvr25z6sj9p",
    "label": "",
    "name": "20261222_091748.jpg",
-   "phash": "",
+   "phash": "a45336923792279b335330da815ab5936960dce0ae80ac8084c0ccc0be706490",
    "size": 596663,
+   "status": "done",
+   "w": 1600,
+   "id": "mxyhvr25z6sj9p"
+  },
+  {
+   "assetId": "938ebaaae4841b7b207de750db807d64",
+   "at": 1797931815711,
+   "err": "",
+   "h": 732,
+   "hash": "bc0655cd97b676066044d759",
+   "id": "mxyi6jogf1ntib",
+   "label": "",
+   "name": "20261222_092824.jpg",
+   "phash": "",
+   "size": 577456,
    "status": "done",
    "w": 1600
   }

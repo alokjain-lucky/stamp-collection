@@ -466,6 +466,9 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 .lbx-page{background:#fff;border-radius:4px;box-shadow:0 2px 14px rgba(0,0,0,.14);overflow:hidden;line-height:0}
 .lbx-page svg{display:block;width:100%;height:auto}
 .lbx-pn{font-size:12.5px;color:var(--soft);text-align:center;margin-top:-6px}
+.lbx-run{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:12px 14px;margin:6px 0 12px;font-size:14.5px}
+.lbx-run p{margin:0;flex:1 1 240px}.lbx-run small{display:block;color:var(--soft);font-size:12.5px}
+.lbx-run label{display:flex;align-items:center;gap:8px;font-weight:500;white-space:nowrap}.lbx-run select{width:auto;min-height:40px;padding:6px 10px}.lbx-run button{min-height:40px}
 .lbx-empty{padding:40px 16px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:12px;font-size:14.5px}
 
 /* ---- backup site layer ---- */
@@ -605,6 +608,7 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
     <div class="fchips" id="lbQuick" role="group" aria-label="Choose labels"></div>
     <div class="lbx-wrap">
       <div>
+        <div id="lbRun"></div>
         <div class="toolbar" style="margin-top:6px">
           <button class="pri" id="lbPdf">Download PDF</button>
           <button class="sec" id="lbMark">Mark as labelled</button>
@@ -1889,8 +1893,17 @@ function lbUpdate(){
   $('#lbPages').innerHTML=sel.length?pages.map((p,i)=>`<div class="lbx-page">${lbPageSVG(p,sz,S.lb.cut)}</div>${pages.length>1?`<div class="lbx-pn">Sheet ${i+1} of ${pages.length}</div>`:''}`).join(''):'<div class="lbx-empty">Tick the sets you want labels for.</div>';
   const dl=!!S.downloads,pb=$('#lbPdf');pb.hidden=!dl;pb.disabled=!sel.length;if(!pb.dataset.busy)pb.textContent=sel.length?`Download PDF (${sel.length} label${sel.length>1?'s':''})`:'Download PDF';
   const nm=sel.filter(x=>lbState(x)!=='yes').length,mb=$('#lbMark');mb.hidden=ro;mb.disabled=!nm;mb.textContent=nm?`Mark ${nm} as labelled`:'Mark as labelled';
+  lbRunBox();
   const n=$('#lbNote');if(!dl&&!n.dataset.keep){n.hidden=false;n.textContent='Saving files isn\'t available in this view. Open the tool in your browser at claude.ai to download the labels.'}else if(dl&&!n.dataset.keep)n.hidden=true;
 }
+function lbRunPages(){const r=S.lbRun;if(!r||!Array.isArray(r.pages))return [];return r.pages.map(p=>(p?.ids||[]).map(id=>S.sets.get(id)).filter(Boolean))}
+function lbRunBox(){const box=$('#lbRun');if(!box)return;const r=S.lbRun,P=lbRunPages(),ro=S.canWrite===false;
+  if(!r||!P.length||ro){box.innerHTML='';return}
+  const left=P.map(p=>p.filter(x=>lbState(x)!=='yes').length),open=left.some(Boolean);
+  if(!open){box.innerHTML=`<div class="lbx-run"><p>Every label in your last PDF is marked as labelled.<small>Made ${esc(fmtWhen(r.at))}, ${P.length} sheet${P.length>1?'s':''}</small></p></div>`;return}
+  const cur=Math.min(+(box.querySelector('#lbRunN')?.value)||P.length,P.length);
+  box.innerHTML=`<div class="lbx-run"><p>Printed only part of your last PDF?<small>Made ${esc(fmtWhen(r.at))}, ${P.length} sheet${P.length>1?'s':''}. Sheets you mark won't come up under Not labelled yet again.</small></p><label for="lbRunN">Printed sheets 1 to <select id="lbRunN">${P.map((_,i)=>`<option value="${i+1}"${i+1===cur?' selected':''}>${i+1}</option>`).join('')}</select></label><button class="sec" id="lbRunMark">Mark as labelled</button></div>`}
+function lbRunMark(n){const P=lbRunPages().slice(0,n),at=Date.now();let c=0;P.flat().forEach(x=>{if(lbState(x)!=='yes'){put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)});c++}});S.lb.sel=null;toast(c?`${c} label${c>1?'s':''} on sheet${n>1?'s 1 to '+n:' 1'} marked as labelled`:'Those sheets were already marked');render()}
 async function lbPdf(sel,sz,cut){
   const JsPDF=await needPdf();const doc=new JsPDF({unit:'mm',format:'a4'});const G=lbGrid(sz);
   const meas=(t,pt,bold)=>{doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(pt);return doc.getTextWidth(L1(t))};
@@ -1917,9 +1930,11 @@ document.addEventListener('change',e=>{const t=e.target;
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.lbq){const coded=lbSets().filter(x=>setCode(x)),k=t.dataset.lbq;S.lb.sel=new Set((k==='all'?coded:k==='todo'?coded.filter(x=>lbState(x)!=='yes'):k==='new'?coded.filter(lbHasNew):[]).map(x=>x.id));lbSave();return renderLabels()}
   if(t.dataset.lbedit){e.preventDefault();return lbEdit(t.dataset.lbedit)}
+  if(t.id==='lbRunMark'){const n=+($('#lbRunN')?.value)||0;if(n)lbRunMark(n);return}
   if(t.id==='lbMark'){const at=Date.now(),sel=lbSel().filter(x=>lbState(x)!=='yes');sel.forEach(x=>put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)}));toast(sel.length>1?`${sel.length} sets marked as labelled`:'Marked as labelled');return render()}
   if(t.id==='lbPdf'){const sel=lbSel();if(!sel.length||!S.downloads)return;t.dataset.busy=1;t.disabled=true;t.textContent='Making the PDF…';
-    try{const doc=await lbPdf(sel,LBSIZES[S.lb.size],S.lb.cut);await S.downloads.save({filename:`album-labels-${new Date().toISOString().slice(0,10)}.pdf`,data:doc.output('blob')});const n=$('#lbNote');n.hidden=true;delete n.dataset.keep;toast('PDF saved. Print it at 100% (actual size).')}
+    try{const doc=await lbPdf(sel,LBSIZES[S.lb.size],S.lb.cut);await S.downloads.save({filename:`album-labels-${new Date().toISOString().slice(0,10)}.pdf`,data:doc.output('blob')});
+    if(S.db&&S.canWrite!==false){const run={at:Date.now(),size:S.lb.size,pages:lbChunks(sel,LBSIZES[S.lb.size]).map(p=>({ids:p.map(x=>x.id)}))};S.lbRun=run;col('meta').doc('labelRun').set(run).catch(err=>logErr('labels-run',err))}const n=$('#lbNote');n.hidden=true;delete n.dataset.keep;toast('PDF saved. Print it at 100% (actual size).')}
     catch(err){logErr('labels-pdf',err);const n=$('#lbNote');n.hidden=false;n.dataset.keep=1;n.textContent=err?.code==='declined'?'The download was cancelled.':err?.code==='host_unavailable'?'Your Claude app can\'t save files here. Open the tool in your browser at claude.ai to save the PDF.':'The PDF couldn\'t be saved here. Try again, or open the tool in your browser at claude.ai.'}
     finally{delete t.dataset.busy;lbUpdate()}}
 });
@@ -2107,6 +2122,7 @@ fromHash();render();
       render();
     },err=>{logErr('db-read',err,{name});toast('Couldn\'t load the collection. Reload the page to try again.');S.ready=true;render()});
   }
+  try{col('meta').onSnapshot(snap=>{const d=snap.docs.find(x=>x.id==='labelRun');S.lbRun=d?d.data():null;if(S.view==='labels')lbUpdate()},err=>logErr('labels-run-read',err))}catch(err){logErr('labels-run-read',err)}
 })();
 }
 
