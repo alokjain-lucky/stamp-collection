@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="claude:search" content="A phone-first tool for stamp collectors: photograph postage stamps, have each one identified, group them into sets, research each set and download a printable reference sheet with a card for each stamp, a completeness checklist and the missing stamps. Single stamps issued on their own get their own sheet too. It looks like a calm sage-green album app with perforated stamp thumbnails, a four-step bar and big buttons. Also called a stamp cataloguer, philately helper or stamp set checklist maker.">
+<meta name="claude:search" content="A phone-first tool for stamp collectors: photograph postage stamps, have each one identified, group them into sets, research each set, estimate its market value in rupees and download a printable reference sheet with a card for each stamp, a completeness checklist and the missing stamps. Single stamps issued on their own get their own sheet too. It looks like a calm sage-green album app with perforated stamp thumbnails, a four-step bar and big buttons. Also called a stamp cataloguer, philately helper or stamp set checklist maker.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Caveat:wght@600&display=swap">
 <style>
@@ -465,11 +465,23 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 .lbx-pages{display:grid;gap:14px}
 .lbx-page{background:#fff;border-radius:4px;box-shadow:0 2px 14px rgba(0,0,0,.14);overflow:hidden;line-height:0}
 .lbx-page svg{display:block;width:100%;height:auto}
-.lbx-pn{font-size:12.5px;color:var(--soft);text-align:center;margin-top:-6px}
+.lbx-pn{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13.5px;color:var(--soft);margin-top:-4px;margin-bottom:6px}
+.lbx-pn button{min-height:44px;padding:8px 16px;font-size:14.5px}
+.lbx-pn .ok{color:var(--ok);font-weight:600}
 .lbx-run{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:12px 14px;margin:6px 0 12px;font-size:14.5px}
 .lbx-run p{margin:0;flex:1 1 240px}.lbx-run small{display:block;color:var(--soft);font-size:12.5px}
 .lbx-run label{display:flex;align-items:center;gap:8px;font-weight:500;white-space:nowrap}.lbx-run select{width:auto;min-height:40px;padding:6px 10px}.lbx-run button{min-height:40px}
 .lbx-empty{padding:40px 16px;text-align:center;color:var(--soft);border:1.5px dashed var(--line);border-radius:12px;font-size:14.5px}
+
+/* prices */
+.pv .pvh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.pv .pvrows{display:grid;gap:6px;margin:10px 0 0}
+.pv .pvr{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding-top:6px}
+.pv .pvr span{color:var(--soft);font-size:14px}.pv .pvr b{white-space:nowrap}
+.pv .pvnote{font-size:13px;color:var(--soft);margin:8px 0 0}
+.pv ol.src{margin:6px 0 0;padding-left:20px;font-size:13px}
+.pvall .pvbtns{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pvtag{white-space:nowrap}
 
 /* ---- backup site layer ---- */
 claude-share{display:none}
@@ -517,6 +529,12 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 /* Album labels are printing, which this site leaves out. */
 [data-nav="labels"],#v-labels{display:none!important}
 
+/* prices: view only, no refresh buttons */
+[data-price],[data-priceall],[data-pricestop],.pvall .pvbtns{display:none!important}
+.pvall{margin:4px 0 18px}
+.pv .pvr b{font-variant-numeric:tabular-nums}
+#nfind{margin:4px 0 14px}
+
 </style>
 </head>
 <body>
@@ -556,6 +574,7 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
     <div class="seg" role="tablist" aria-label="Show" hidden><button role="tab" data-tab3="sets" id="segSets">Sets</button><button role="tab" data-tab3="photos" id="segPhotos">Photos</button></div>
     <div id="photosPane" hidden><div class="fchips" id="pchips" role="group" aria-label="Show photos"></div><div id="pList"></div></div>
     <div id="setsPane">
+    <div id="valLine"></div>
     <div class="findrow"><label class="vh" for="q">Search the catalogue</label><input id="q" type="search" placeholder="Search code, country, year, topic or value" autocomplete="off"></div>
     <div id="fpills"></div><div class="fchips" id="fchips" role="group" aria-label="Show"></div>
     <div id="catList"></div>
@@ -576,6 +595,7 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 
   <section class="view" id="v-new" aria-labelledby="h-new">
     <div class="cathead"><div><h2 id="h-new">New stamps</h2><p class="lead" id="newLead"></p></div><button class="sec" data-nav="labels">Print album labels</button></div>
+    <div class="findrow" id="nfind"><label class="vh" for="nq">Search new stamps</label><input id="nq" type="search" placeholder="Search code, country, year or set name" autocomplete="off"></div>
     <div class="nbar"><div class="fchips" id="nchips" role="group" aria-label="Show"></div><div class="vsw" id="nview" role="group" aria-label="View"><button data-nview="cards">Cards</button><button data-nview="list">List</button></div></div>
     <div id="newList"></div>
     <div style="margin-top:18px;text-align:center"><button class="ghost" id="notedAll" hidden>Mark everything as noted</button></div>
@@ -713,7 +733,7 @@ const FIELDS=[['set_name','Set name'],['country','Country'],['issue_date','Issue
 const MARK={confirmed:['✓','Confirmed by a source'],likely:['~','Likely'],unsure:['?','Unsure'],you:['✎','Entered by you']};
 const CONF={high:['Sure',''],medium:['Fairly sure',''],low:['Check this','low']};
 
-const S={db:null,uid:null,assets:null,sample:null,downloads:null,limits:null,ready:false,
+const S={pricing:{},pq:[],nq:'',db:null,uid:null,assets:null,sample:null,downloads:null,limits:null,ready:false,
   stamps:new Map(),sets:new Map(),photos:new Map(),queue:[],view:'cat',setId:null,filter:'all',navigated:false,research:{},rq:[],setFilter:''};
 const localUrl={}, blobs={};
 
@@ -940,14 +960,14 @@ const FCH=[['all','All'],['missing','Missing stamps'],['complete','Complete'],['
 function fcTest(k,set){const st=setState(set);
   if(k==='missing')return st==='incomplete';if(k==='complete')return st==='complete'||st==='single';
   if(k==='notprinted')return printState(set)!=='yes';if(k==='photo')return stampsOf(set.id).some(needsYou);if(k==='dups')return dupCount(set)>0;if(k==='sets')return kindOf(set)==='set';if(k==='singles')return kindOf(set)==='single';return true}
-function qTest(set){const q=norm(S.q);if(!q)return true;const f=set.fields||{};
+function qTest(set,qq){const q=norm(qq??S.q);if(!q)return true;const f=set.fields||{};
   const hay=norm([setCode(set),String(setCode(set)).replace(/[^a-z0-9]/gi,''),setTitle(set),...themesOf(set),countryOf(set),yearOf(set),set.year,f.occasion?.v,f.theme?.v,f.designer?.v,...stampsOf(set.id).map(x=>[x.title,x.denomination,x.country].join(' ')),...(set.list||[]).map(i=>[i.denomination,i.design].join(' '))].join(' '));
   return q.split(' ').every(w=>hay.includes(w))}
 function stripHTML(set,max=12){const items=dispItems(set);
   return items.slice(0,max).map(it=>`<div class="sl">${dupBadge(it)}${it.stamp?thumb(it.stamp):it.have?'<div class="miss have">have it</div>':'<div class="miss">missing</div>'}<span>${esc(it.value||'')}</span></div>`).join('')+(items.length>max?`<div class="sl more">+${items.length-max}</div>`:'')}
 function entryHTML(set){
   const k=setState(set),st=stampsOf(set.id),bad=st.filter(needsYou).length;
-  const sub=`${st.length} photographed`;
+  const pI=priceInfo(set),sub=`${st.length} photographed`+(pI&&pI.held?` · about ${inrR(pI.held.lo,pI.held.hi)}`:'');
   const act=k==='unchecked'?(S.sample&&S.canWrite!==false?`<button class="sec sm" data-check="${set.id}">Look up the full set</button>`:''):k==='busy'?'':`<div style="display:flex;gap:6px;flex-wrap:wrap"><button class="sec sm" data-print="${set.id}" data-mode="ref">Simple page</button><button class="sec sm" data-print="${set.id}" data-mode="display">Styled page</button></div>`;
   const openB=`<button class="pri sm" data-set="${set.id}">Open ${isSingle(set)?'stamp':'set'}</button>`;
   return `<article class="entry k-${kindOf(set)}"><div class="eh"><button class="etitle" data-set="${set.id}"><b>${esc(setTitle(set))}</b><small>${codeTag(set)}${kindBadge(set)} ${esc(sub)}</small></button>${setChip(set)}</div>
@@ -988,7 +1008,7 @@ function renderCat(){
   $('#h-cat').textContent=pt?'Photos':S.fCountry?S.fCountry:S.fTheme?S.fTheme:S.fc==='notprinted'?'To print':'My stamp catalogue';$('#segSets').setAttribute('aria-selected',!pt);$('#segPhotos').setAttribute('aria-selected',pt);
   $('#segSets').innerHTML=`Sets<em>${n}</em>`;$('#segPhotos').innerHTML=`Photos<em>${S.photos.size+S.queue.filter(q=>!q.photoId&&q.state!=='done').length}</em>`;
   $('#photosPane').hidden=!pt;$('#setsPane').hidden=pt;if(pt)return renderPhotoPane();
-  $('#fchips').hidden=!n;$('.findrow').hidden=!n;
+  $('#fchips').hidden=!n;$('.findrow').hidden=!n;$('#valLine').innerHTML=n?valueLineHTML(all):'';
   $('#fchips').innerHTML=FCH.map(([k,l])=>{const c=all.filter(x=>fcTest(k,x)).length;return k!=='all'&&!c&&S.fc!==k?'':`<button data-fc="${k}" aria-pressed="${S.fc===k}">${l}<em>${c}</em></button>`}).join('');
   if(!n){$('#catList').innerHTML=`<div class="card empty" style="margin-top:12px"><h3>Your catalogue is empty</h3><p class="muted">Lay some stamps on a plain surface and photograph them from above. One photo can hold many stamps.</p>${S.canWrite===false?'':'<button class="pri big" data-add="1">Add stamps</button>'}</div>`;return}
   const list=all.filter(x=>fcTest(S.fc,x)&&qTest(x)&&(!S.fCountry||(countryOf(x)||'Country not known yet')===S.fCountry)&&(!S.fTheme||(themesOf(x).length?themesOf(x):['No theme yet']).includes(S.fTheme)));
@@ -1000,6 +1020,7 @@ function renderCat(){
     return `<h3 class="country">${esc(c==='~'?'Country not known yet':c)}</h3>`+ys.map(y=>`<div class="year">${esc(y==='~'?'Year not known':y)}</div>`+m.get(y).sort((a,b)=>setTitle(a).localeCompare(setTitle(b))).map(entryHTML).join('')).join('')}).join('');
 }
 $('#q').addEventListener('input',e=>{S.q=e.target.value;renderCat()});
+$('#nq').addEventListener('input',e=>{S.nq=e.target.value;renderNew()});
 
 /* ---------- photos pane ---------- */
 S.tab='sets';S.pf='all';
@@ -1130,9 +1151,10 @@ function renderNew(){
   $('#newLead').textContent=N.length?`${N.length} new stamp${N.length>1?'s':''} in ${groups.length} set${groups.length>1?'s':''}, not yet marked as noted in the stamp tool.`:'';
   $('#nchips').hidden=!N.length;$('#nview').hidden=!N.length;$$('#nview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.nview===S.nview));
   $('#nchips').innerHTML=[['all','All',groups.length],['old','Add to a set you have',nOld],['fresh','New sets',nFresh]].map(([k,l,c])=>k!=='all'&&!c?'':`<button data-nf="${k}" aria-pressed="${S.nf===k}">${l}<em>${c}</em></button>`).join('');
-  $('#notedAll').hidden=!N.length||ro||groups.length<2;
+  $('#notedAll').hidden=!N.length||ro||groups.length<2;$('#nfind').hidden=!N.length;
   if(!N.length){$('#newList').innerHTML=`<div class="card empty"><h3>All noted</h3><p class="muted">New stamps show up here until they are marked as noted in the stamp tool.</p>${ro?'':'<button class="pri" data-add="1">Add stamps</button>'}</div>`;return}
-  const list=groups.filter(g=>S.nf==='all'||(S.nf==='old')===g.old).sort((a,b)=>Math.max(...b.arr.map(x=>x.at||0))-Math.max(...a.arr.map(x=>x.at||0)));
+  const list=groups.filter(g=>(S.nf==='all'||(S.nf==='old')===g.old)&&nqTest(g)).sort((a,b)=>Math.max(...b.arr.map(x=>x.at||0))-Math.max(...a.arr.map(x=>x.at||0)));
+  if(!list.length){$('#newList').innerHTML='<p class="muted" style="margin-top:18px">No new stamps match. Try another word.</p>';return}
   if(S.nview==='cards'){$('#newList').innerHTML=`<div class="ngrid">${list.map(({sid,set,arr,old})=>{
     const code=set?setCode(set):'';const {have,total}=set?haveCount(set):{have:0,total:0};
     const sub=[[set&&countryOf(set),set&&yearOf(set)].filter(Boolean).join(' · '),`${arr.length} new stamp${arr.length>1?'s':''}${total?` · you have ${have} of ${total}`:''}`].filter(Boolean);
@@ -1150,6 +1172,8 @@ function renderNew(){
       <div class="nth">${shown.map(x=>`<button data-stamp="${x.id}" aria-label="${esc([x.denomination,x.title].filter(Boolean).join(' ')||'Stamp')}">${thumb(x)}</button>`).join('')}${arr.length>shown.length?`<span class="more">+${arr.length-shown.length}</span>`:''}</div>
       <div class="nbtn">${ro?'':`<button class="pri sm" data-notedset="${sid}">Noted</button>`}</div></div>`}).join('')}</div>`;
 }
+S.nq='';
+function nqTest(g){const q=norm(S.nq);if(!q)return true;if(g.set)return qTest(g.set,S.nq);const hay=norm(g.arr.map(x=>[x.title,x.denomination,x.country,x.year].join(' ')).join(' '));return q.split(' ').every(w=>hay.includes(w))}
 function markNoted(ids){const t=Date.now();ids.forEach(id=>{const x=S.stamps.get(id);if(x&&!x.noted)put('stamps',{...x,noted:true,notedAt:t})});render()}
 function renderTodo(){const T=todoItems();
   $('#todoList').innerHTML=T.length?T.map(x=>`<div class="tdrow">${x.th?thumb(x.th):x.img?`<img class="im" alt="" src="${esc(x.img)}">`:'<div class="im"></div>'}<div><b>${esc(x.t)}</b><small>${esc(x.d)}</small></div><div class="ta">${x.a}</div></div>`).join(''):'<div class="card empty"><h3>Nothing needs you</h3><p class="muted">All photos are read and nothing is waiting for a decision.</p></div>';
@@ -1184,6 +1208,7 @@ function renderSet(){
   ${seen.length?`<div class="gh">PHOTOGRAPHED BEFORE?</div><div class="card" style="padding:4px 14px">${seen.map(x=>`<div class="srow"><div class="slot">${thumb(x)}</div><button class="tx" data-stamp="${x.id}"><b>${esc([x.denomination,x.title].filter(Boolean).join(' · ')||'Stamp')}</b><span>Looks like a stamp already in this set. It isn't counted as a copy.</span></button><div style="display:flex;flex-direction:column;gap:6px"><button class="sec sm" data-same="${x.id}">Same stamp</button><button class="ghost sm" data-copy="${x.id}">Another copy</button></div></div>`).join('')}</div>`:''}
   ${bad.length?`<div class="gh">NEEDS A BETTER PHOTO OR A CHECK</div><div class="card" style="padding:4px 14px">${bad.map(x=>`<div class="srow"><div class="slot">${thumb(x)}</div><button class="tx" data-stamp="${x.id}"><b>${esc([x.denomination,x.title].filter(Boolean).join(' · ')||'Stamp')}</b><span>${x.unclear?'Hard to read: '+esc(x.clarityIssue||'retake it'):x.flag?'May belong to another set':'Not sure it was read correctly'}</span></button>${x.unclear?`<button class="sec sm" data-retk="${x.id}">Retake</button>`:`<button class="ghost sm" data-ok="${x.id}">It's right</button>`}</div>`).join('')}</div>`:''}
   ${set.doubts?`<p class="note warn">${esc(set.doubts)}</p>`:''}
+  ${k!=='busy'&&!queued?priceHTML(set):''}
   ${rows?`<details class="more" open><summary>Checklist</summary>${rows}<button class="ghost" id="addItem" style="padding-inline:0">+ Add a stamp to the list</button></details>`:''}
   ${extra.length?`<details class="more" open><summary>Your stamps not matched to the list (${extra.length})</summary>${extra.map(x=>`<div class="srow"><div class="slot">${thumb(x)}</div><button class="tx" data-stamp="${x.id}"><b>${esc([x.denomination,x.title].filter(Boolean).join(' · ')||'Stamp')}</b><span>Tap to correct it or move it to another set</span></button><span></span></div>`).join('')}</details>`:''}
   ${set.researchedAt?`<p class="small muted" style="margin:14px 0 0">Research saved ${esc(fmtDay(set.researchedAt))}. New stamps from this set are matched against it without searching again.</p>`:''}
@@ -1707,9 +1732,9 @@ Reply with only JSON in this shape:
 "owned" maps each of the collector's stamps to its position (0-based) in stamps_in_set, or -1 if it does not belong to this set. List stamps_in_set in issue order.`;
   try{
     const res=await S.sample.json(prompt,{modelTier:'complex',webSearch:web,signal:ctl.signal,cache:false});
-    applyResearch(setId,res,web);{const s2=S.sets.get(setId),m=missingOf(s2).length;toast(`${setTitle(s2)}: `+((s2.list||[]).length?(m?`${m} missing`:'complete'):'researched'))}
+    applyResearch(setId,res,web);{const pi=priceInfo(S.sets.get(setId));if(!pi||!pi.ok)S.pq.includes(setId)||S.pq.push(setId)}{const s2=S.sets.get(setId),m=missingOf(s2).length;toast(`${setTitle(s2)}: `+((s2.list||[]).length?(m?`${m} missing`:'complete'):'researched'))}
   }catch(e){if(e?.code!=='cancelled'){logErr('research',e);toast(errMsg(e,'research').replace('photo','set'))}}
-  finally{delete S.research[setId];render()}
+  finally{delete S.research[setId];render();if(S.pq.length)pumpPrice()}
 }
 function applyResearch(setId,res,web){
   const old=S.sets.get(setId);if(!old||!res||typeof res!=='object')return;
@@ -1734,6 +1759,101 @@ function applyResearch(setId,res,web){
   set.researchedAt=Date.now();set.searched=web;
   const it=String(res.issue_type||'').toLowerCase();set.single=it.startsWith('single')||(it!=='set'&&set.list.length===1);set.notSingle=it==='set';
   put('sets',set);
+}
+
+/* ---------- prices ---------- */
+var PRICE_LO=0.4;S.pricing={};S.pq=[];
+function rnd5(v){return v<5?Math.max(1,Math.round(v)):Math.round(v/5)*5}
+function inrN(v){return Math.round(v).toLocaleString('en-IN')}
+function inrR(a,b){a=rnd5(a);b=rnd5(b);return a>=b?`Rs ${inrN(b)}`:`Rs ${inrN(a)}–${inrN(b)}`}
+function pnum(v){const n=Number(v);return v!==null&&v!==undefined&&v!==''&&isFinite(n)&&n>0?n:null}
+function priceInfo(set){const p=set&&set.price;if(!p||!Array.isArray(p.items))return null;
+  const L=set.list||[],lo=pnum(p.lo)&&p.lo<=1?p.lo:PRICE_LO,ok=p.items.length===L.length;
+  let cat=0,n=0,unpriced=0;
+  if(ok)L.forEach((it,i)=>{if(!it.have)return;const x=p.items[i]||{};const v=pnum(x.u)??pnum(x.m);if(v){cat+=v;n++}else unpriced++});
+  const held=n?{lo:Math.min(cat,Math.max(cat*lo,5*n)),hi:cat}:null,f=p.full||{};
+  return {p,ok,held,n,unpriced,lo,fullU:pnum(f.u),fullM:pnum(f.m)};
+}
+function collectionValue(all){let lo=0,hi=0,n=0,oldest=0;all.forEach(x=>{const I=priceInfo(x);if(I&&I.held){lo+=I.held.lo;hi+=I.held.hi;n++;const at=I.p.at||0;if(at&&(!oldest||at<oldest))oldest=at}});return {lo,hi,n,oldest}}
+function valueLineHTML(all){const T=collectionValue(all),can=S.sample&&S.canWrite!==false,busy=S.pq.length||Object.keys(S.pricing).length;
+  const btn=busy?`<span class="small muted">Checking prices, ${S.pq.length||1} left…</span><button class="ghost sm" data-pricestop="1">Stop</button>`:can?`<button class="sec sm" data-priceall="1">Refresh all prices</button>`:'';
+  return `<div class="att calm pvall"><div><b>Estimated value: ${T.n?inrR(T.lo,T.hi):'not checked yet'}</b><span>${T.n} of ${all.length} set${all.length>1?'s':''} priced, your stamps valued as used${T.oldest?`. Oldest check ${esc(fmtDay(T.oldest))}`:''}.</span></div><div class="pvbtns">${btn}</div></div>`}
+function priceHTML(set){
+  const I=priceInfo(set),busy=S.pricing[set.id],waiting=S.pq.includes(set.id),can=S.sample&&S.canWrite!==false;
+  if(busy||waiting)return `<div class="card pv" style="margin-top:12px"><b>${busy?'Checking prices…':'Waiting to check prices…'}</b><div class="prog run"><i></i></div><p class="small muted" style="margin:8px 0 0">Searching catalogues and recent sales. Usually under two minutes; you can leave this screen.</p></div>`;
+  const btn=can?`<button class="sec sm" data-price="${set.id}">${I?'Refresh price':'Find the price'}</button>`:'';
+  if(!I)return `<div class="card pv" style="margin-top:12px"><div class="pvh"><b>Estimated value</b>${btn}</div><p class="small muted" style="margin:6px 0 0">No price checked yet.</p></div>`;
+  const p=I.p,R=[];
+  if(!I.ok)R.push(['Your stamps','The checklist changed after the price check. Refresh the price to update it.']);
+  else if(I.held)R.push([`Your ${I.n} stamp${I.n>1?'s':''}, valued as used`,inrR(I.held.lo,I.held.hi)]);
+  else R.push(['Your stamps','No price found for the ones you have']);
+  if(I.fullU)R.push(['Complete set, used',inrR(I.fullU*I.lo,I.fullU)]);
+  if(I.fullM)R.push(['Complete set, mint',inrR(I.fullM*I.lo,I.fullM)]);
+  const sh=p.sheet||{};if(sh.d&&(pnum(sh.m)||pnum(sh.u)))R.push([String(sh.d),[pnum(sh.m)?`Rs ${inrN(rnd5(sh.m))} mint`:'',pnum(sh.u)?`Rs ${inrN(rnd5(sh.u))} used`:''].filter(Boolean).join(' · ')]);
+  const srcs=(p.sources||[]).map(s=>({u:safeUrl(s.url),t:s.title||s.url})).filter(s=>s.u).slice(0,6);
+  const rate=p.rate||{},conf={high:'high',medium:'medium',low:'low'}[p.conf]||'';
+  return `<div class="card pv" style="margin-top:12px"><div class="pvh"><b>Estimated value</b>${btn}</div>
+  <div class="pvrows">${R.map(([a,b])=>`<div class="pvr"><span>${esc(a)}</span><b>${esc(b)}</b></div>`).join('')}</div>
+  ${I.unpriced?`<p class="pvnote">${I.unpriced} of your stamps had no price, so ${I.unpriced>1?'they are':'it is'} left out.</p>`:''}
+  ${dupCount(set)?'<p class="pvnote">Duplicates are not counted.</p>':''}
+  ${p.note?`<p class="pvnote">${esc(p.note)}</p>`:''}
+  ${p.market?`<p class="pvnote">${esc(p.market)}</p>`:''}
+  <p class="pvnote">The top of each range is the ${esc(p.cat||'catalogue')} price in rupees; the bottom is about ${Math.round(I.lo*100)}% of it, nearer what common stamps like these usually sell for.</p>
+  <p class="pvnote">Checked ${esc(fmtDay(p.at||Date.now()))}${pnum(rate.usd)?` · 1 USD = Rs ${esc(String(rate.usd))}${rate.date?` (${esc(rate.date)})`:''}`:''}${conf?` · Confidence: ${conf}`:''}</p>
+  ${srcs.length?`<ol class="src">${srcs.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ol>`:''}</div>`;
+}
+function queuePrice(id){if(!S.sample){toast('Price checks need Claude, which isn\'t available here.');return}if(S.canWrite===false)return viewOnly();if(!S.pq.includes(id)&&!S.pricing[id])S.pq.push(id);render();pumpPrice()}
+var pPumping=false;
+async function pumpPrice(){
+  if(pPumping)return;pPumping=true;
+  try{while(S.pq.length){if(rPumping||pumping){await new Promise(r=>setTimeout(r,3000));continue}const id=S.pq[0];const r=await refreshPrice(id);S.pq.shift();if(r==='stop'){S.pq=[];break}}}finally{pPumping=false;render()}
+}
+async function refreshPrice(setId){
+  const set=S.sets.get(setId);if(!set||!S.sample)return false;
+  const L=set.list||[];if(!L.length){toast(`${setTitle(set)}: look up the full set first, then check its price`);return false}
+  const web=!!S.limits?.webSearch,f=set.fields||{};
+  S.pricing[setId]=1;render();
+  const prompt=`Find the current market value of a postage stamp issue for a collector in India. Today is ${new Date().toDateString()}.
+
+Set: ${set.name||''}
+Country: ${set.country||f.country?.v||'unknown'}
+Year: ${set.year||'unknown'}
+Issue date: ${f.issue_date?.v||'unknown'}
+Catalogue numbers: ${f.catalogue_refs?.v||'unknown'}
+Stamps in the set, in order (index | denomination | design | catalogue):
+${L.map((i,n)=>`${n} | ${i.denomination||''} | ${i.design||''} | ${i.catalogue||''}`).join('\n')}
+
+${web?'Search the web.':'Answer from your own knowledge and say so in the note.'}
+1. Find catalogue prices for each stamp, mint never hinged and used, preferably from StampWorld (stampworld.com), which prices in US dollars; otherwise Colnect or another catalogue. Give them in USD, converting if needed.
+2. Find the current US dollar to Indian rupee exchange rate and its date.
+3. Look for real market evidence: recent sold or asking prices on eBay, Delcampe or Indian dealers for this set or very similar stamps. Use it to judge what fraction of the catalogue price used copies really sell for (low_factor, 0.1 to 1). Common cancelled-to-order thematic stamps usually sell for 0.3 to 0.5 of catalogue.
+4. Do not inflate. Use null for any price you cannot find. Never invent numbers.
+
+Reply with only JSON:
+{"catalogue":"name of the catalogue used","usd_inr":0,"rate_date":"","items":[{"index":0,"mint_usd":null,"used_usd":null}],"full_set_mint_usd":null,"full_set_used_usd":null,"souvenir_sheet":"short name of any souvenir sheet or block, empty if none","souvenir_sheet_mint_usd":null,"souvenir_sheet_used_usd":null,"low_factor":0.4,"market_evidence":"one or two sentences on real sale or asking prices, with currency","confidence":"high, medium or low","note":"anything uncertain, empty if none","sources":[{"title":"","url":""}]}`;
+  try{const res=await S.sample.json(prompt,{modelTier:'complex',webSearch:web,cache:false});const ok=applyPrice(setId,res,web);const s2=S.sets.get(setId),I=priceInfo(s2);toast(ok?`${setTitle(s2)}: ${I&&I.held?inrR(I.held.lo,I.held.hi):'price saved'}`:`${setTitle(s2)}: no usable price found`);return ok}
+  catch(e){if(e?.code==='cancelled')return false;if(e?.code==='rate_limited'||e?.code==='not_granted'){toast(e.code==='rate_limited'?'Price checks paused: Claude usage limit reached. Try again later.':'Price checks need permission to ask Claude.');return 'stop'}logErr('price',e);toast(errMsg(e,'research').replace('photo','price'));return false}
+  finally{delete S.pricing[setId];render()}
+}
+function applyPrice(setId,res,web){
+  const old=S.sets.get(setId);if(!old||!res||typeof res!=='object')return false;
+  const prev=old.price||{},str=v=>String(v??'').trim().slice(0,600);
+  let rate=pnum(res.usd_inr);let rdate=str(res.rate_date).slice(0,40);
+  if(!rate||rate<40||rate>250){rate=pnum(prev.rate?.usd);rdate=prev.rate?.date||'';}
+  if(!rate)return false;
+  const L=old.list||[],toI=v=>{const n=pnum(v);return n&&n<100000?Math.round(n*rate*10)/10:null};
+  const items=L.map((_,i)=>{const x=(Array.isArray(res.items)?res.items:[]).find(o=>o&&Number(o.index)===i)||{};return {m:toI(x.mint_usd),u:toI(x.used_usd)}});
+  if(!items.some(x=>x.m||x.u))return false;
+  const sum=k=>items.reduce((a,x)=>a+(x[k]||0),0);
+  let lo=Number(res.low_factor);if(!isFinite(lo)||lo<0.1||lo>1)lo=PRICE_LO;
+  const sheetD=str(res.souvenir_sheet).slice(0,80);
+  const price={v:1,at:Date.now(),by:'tool',searched:web,rate:{usd:Math.round(rate*100)/100,date:rdate},cat:str(res.catalogue).slice(0,60)||'catalogue',items,
+    full:{m:toI(res.full_set_mint_usd)||Math.round(sum('m'))||null,u:toI(res.full_set_used_usd)||Math.round(sum('u'))||null},
+    sheet:sheetD?{d:sheetD,m:toI(res.souvenir_sheet_mint_usd),u:toI(res.souvenir_sheet_used_usd)}:null,
+    lo:Math.round(lo*100)/100,conf:['high','medium','low'].includes(String(res.confidence).toLowerCase())?String(res.confidence).toLowerCase():'low',
+    market:str(res.market_evidence),note:str(res.note)+(web?'':(res.note?' ':'')+'Checked without a web search.'),
+    sources:(Array.isArray(res.sources)?res.sources:[]).map(s=>({title:str(s?.title).slice(0,200),url:safeUrl(s?.url)})).filter(s=>s.url).slice(0,8)};
+  put('sets',{...old,price});return true;
 }
 
 /* ---------- dialogs ---------- */
@@ -1890,7 +2010,8 @@ function lbUpdate(){
   $('#lbQuick').innerHTML=[['all','All sets',coded],['todo','Not labelled yet',todo],['new','With new stamps',withNew],['none','None',[]]].map(([k,l,a])=>`<button data-lbq="${k}" aria-pressed="${same(a)&&(k!=='none'||!sel.length)}">${l}${k==='none'?'':`<em>${a.length}</em>`}</button>`).join('');
   const pages=lbChunks(sel,sz);
   $('#lbSum').textContent=sel.length?`${sel.length} label${sel.length>1?'s':''} on ${pages.length} A4 sheet${pages.length>1?'s':''}, sorted by album code.`:'';
-  $('#lbPages').innerHTML=sel.length?pages.map((p,i)=>`<div class="lbx-page">${lbPageSVG(p,sz,S.lb.cut)}</div>${pages.length>1?`<div class="lbx-pn">Sheet ${i+1} of ${pages.length}</div>`:''}`).join(''):'<div class="lbx-empty">Tick the sets you want labels for.</div>';
+  S.lbPages=pages.map(p=>p.map(x=>x.id));
+  $('#lbPages').innerHTML=sel.length?pages.map((p,i)=>{const left=p.filter(x=>lbState(x)!=='yes').length;return `<div class="lbx-page">${lbPageSVG(p,sz,S.lb.cut)}</div><div class="lbx-pn"><span>Sheet ${i+1} of ${pages.length} · ${p.length} label${p.length>1?'s':''}</span>${ro?'':left?`<button class="sec" data-lbpage="${i}">Mark sheet ${i+1} as printed</button>`:'<span class="ok">✓ Printed</span>'}</div>`}).join(''):'<div class="lbx-empty">Tick the sets you want labels for.</div>';
   const dl=!!S.downloads,pb=$('#lbPdf');pb.hidden=!dl;pb.disabled=!sel.length;if(!pb.dataset.busy)pb.textContent=sel.length?`Download PDF (${sel.length} label${sel.length>1?'s':''})`:'Download PDF';
   const nm=sel.filter(x=>lbState(x)!=='yes').length,mb=$('#lbMark');mb.hidden=ro;mb.disabled=!nm;mb.textContent=nm?`Mark ${nm} as labelled`:'Mark as labelled';
   lbRunBox();
@@ -1904,8 +2025,10 @@ function lbRunBox(){const box=$('#lbRun');if(!box)return;const r=S.lbRun,P=lbRun
   const cur=Math.min(+(box.querySelector('#lbRunN')?.value)||P.length,P.length);
   box.innerHTML=`<div class="lbx-run"><p>Printed only part of your last PDF?<small>Made ${esc(fmtWhen(r.at))}, ${P.length} sheet${P.length>1?'s':''}. Sheets you mark won't come up under Not labelled yet again.</small></p><label for="lbRunN">Printed sheets 1 to <select id="lbRunN">${P.map((_,i)=>`<option value="${i+1}"${i+1===cur?' selected':''}>${i+1}</option>`).join('')}</select></label><button class="sec" id="lbRunMark">Mark as labelled</button></div>`}
 function lbRunMark(n){const P=lbRunPages().slice(0,n),at=Date.now();let c=0;P.flat().forEach(x=>{if(lbState(x)!=='yes'){put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)});c++}});S.lb.sel=null;toast(c?`${c} label${c>1?'s':''} on sheet${n>1?'s 1 to '+n:' 1'} marked as labelled`:'Those sheets were already marked');render()}
+const LBASCII={'Ł':'L','ł':'l','Đ':'D','đ':'d','ı':'i','Œ':'OE','œ':'oe','ß':'SS'};
+function lbPlain(t){return [...String(t??'')].map(ch=>ch.charCodeAt(0)<=255?ch:(LBASCII[ch]??ch.normalize('NFD').replace(/[\u0300-\u036f]/g,''))).join('')}
 async function lbPdf(sel,sz,cut){
-  const JsPDF=await needPdf();const doc=new JsPDF({unit:'mm',format:'a4'});const G=lbGrid(sz);
+  const JsPDF=await needPdf();const L1=t=>L1base(lbPlain(t));const doc=new JsPDF({unit:'mm',format:'a4'});const G=lbGrid(sz);
   const meas=(t,pt,bold)=>{doc.setFont('helvetica',bold?'bold':'normal');doc.setFontSize(pt);return doc.getTextWidth(L1(t))};
   lbChunks(sel,sz).forEach((page,pi)=>{if(pi)doc.addPage();
     if(cut){doc.setDrawColor(181);doc.setLineWidth(.25);doc.setLineDashPattern([1.6,1.2],0);for(let i=0;i<=sz.cols;i++){const x=G.x0+i*sz.w;doc.line(x,0,x,297)}for(let j=0;j<=sz.rows;j++){const y=G.y0+j*sz.h;doc.line(0,y,210,y)}doc.setLineDashPattern([],0)}
@@ -1930,6 +2053,7 @@ document.addEventListener('change',e=>{const t=e.target;
 document.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;
   if(t.dataset.lbq){const coded=lbSets().filter(x=>setCode(x)),k=t.dataset.lbq;S.lb.sel=new Set((k==='all'?coded:k==='todo'?coded.filter(x=>lbState(x)!=='yes'):k==='new'?coded.filter(lbHasNew):[]).map(x=>x.id));lbSave();return renderLabels()}
   if(t.dataset.lbedit){e.preventDefault();return lbEdit(t.dataset.lbedit)}
+  if(t.dataset.lbpage!=null&&t.dataset.lbpage!==''){const ids=S.lbPages?.[+t.dataset.lbpage]||[],at=Date.now();let c=0;ids.forEach(id=>{const x=S.sets.get(id);if(x&&lbState(x)!=='yes'){put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)});c++}});toast(c?`Sheet ${+t.dataset.lbpage+1}: ${c} label${c>1?'s':''} marked as printed`:'That sheet was already marked');return render()}
   if(t.id==='lbRunMark'){const n=+($('#lbRunN')?.value)||0;if(n)lbRunMark(n);return}
   if(t.id==='lbMark'){const at=Date.now(),sel=lbSel().filter(x=>lbState(x)!=='yes');sel.forEach(x=>put('sets',{...x,labelledAt:at,labelledKey:lbKey(x)}));toast(sel.length>1?`${sel.length} sets marked as labelled`:'Marked as labelled');return render()}
   if(t.id==='lbPdf'){const sel=lbSel();if(!sel.length||!S.downloads)return;t.dataset.busy=1;t.disabled=true;t.textContent='Making the PDF…';
@@ -1965,6 +2089,9 @@ document.addEventListener('click',e=>{
   if(t.dataset.cv){const v=t.dataset.cv,id=t.dataset.ci;if(v==='sets'||v==='photos')return goNav(v);return go(v,id)}
   if(t.dataset.sres)return researchStamp(t.dataset.sres);
   if(t.dataset.recheck)return research(t.dataset.recheck);
+  if(t.dataset.price){queuePrice(t.dataset.price);return}
+  if(t.dataset.pricestop){S.pq=S.pq.slice(0,1);toast('Stopping after the set being checked now');return render()}
+  if(t.dataset.priceall){if(t.dataset.sure){const ids=[...S.sets.values()].filter(x=>(x.list||[]).length).sort((a,b)=>((a.price&&a.price.at)||0)-((b.price&&b.price.at)||0)).map(x=>x.id);ids.forEach(id=>{if(!S.pq.includes(id))S.pq.push(id)});render();pumpPrice();toast(`Checking prices for ${ids.length} sets, oldest first`)}else{t.dataset.sure=1;t.textContent='Tap again to check every set';setTimeout(()=>{if(t.isConnected){delete t.dataset.sure;t.textContent='Refresh all prices'}},5000)}return}
   if(t.dataset.same){const x=S.stamps.get(t.dataset.same);if(x){if(t.dataset.sure){del('stamps',x.id);const set=S.sets.get(x.setId);if(set&&(set.list||[]).length){const list=set.list.map(i=>({...i,stampIds:(i.stampIds||[]).filter(id=>id!==x.id)}));put('sets',{...set,list})}toast('Removed the repeat');if(S.view==='stamp')go('set',x.setId);else render()}else{t.dataset.sure=1;t.textContent='Tap again to remove'}}return}
   if(t.dataset.copy){const x=S.stamps.get(t.dataset.copy);if(x){put('stamps',{...x,extraCopy:true,seenBefore:false});toast('Counted as another copy')}return render()}
   if(t.dataset.label){const ph=S.photos.get(t.dataset.label);if(!ph)return;return openDlg(`<h3>Photo label</h3><label class="f" for="l-in">Where are the stamps in this photo from?</label><input id="l-in" value="${esc(ph.label||'')}" placeholder="For example: Album 2, page 5"><div class="btns"><button class="pri" id="l-save">Save</button><button class="sec" id="l-cancel">Cancel</button></div>`,d=>{d.querySelector('#l-cancel').onclick=closeDlg;d.querySelector('#l-save').onclick=()=>{put('photos',{...S.photos.get(ph.id),label:d.querySelector('#l-in').value.trim().slice(0,80)});closeDlg();render()}})}
@@ -2032,6 +2159,7 @@ async function needPdf(){
   return window.jspdf.jsPDF;
 }
 const L1=s=>String(s??'').replace(/₹/g,'Rs ').replace(/[‘’‚′]/g,"'").replace(/[“”„″]/g,'"').replace(/[–—−]/g,'-').replace(/…/g,'...').replace(/[•·]/g,'·').replace(/×/g,'x').replace(/\u00a0/g,' ').normalize('NFC').replace(/[^\x09\x0a\x0d\x20-\x7e\xa0-\xff]/g,'').replace(/[ \t]+/g,' ').trim();
+const L1base=s=>L1(s);
 async function buildPdf(set){
   const JsPDF=await needPdf();
   const doc=new JsPDF({unit:'mm',format:'a4'});const W=210,H=297,M=16,CW=W-2*M;let y=M;

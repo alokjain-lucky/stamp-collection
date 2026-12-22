@@ -42,3 +42,9 @@ details.more[open] summary{border-bottom:1px solid var(--line)}
 }
 /* Album labels are printing, which this site leaves out. */
 [data-nav="labels"],#v-labels{display:none!important}
+
+/* prices: view only, no refresh buttons */
+[data-price],[data-priceall],[data-pricestop],.pvall .pvbtns{display:none!important}
+.pvall{margin:4px 0 18px}
+.pv .pvr b{font-variant-numeric:tabular-nums}
+#nfind{margin:4px 0 14px}

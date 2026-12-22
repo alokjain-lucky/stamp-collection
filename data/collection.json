@@ -1,5 +1,5 @@
 {
- "exportedAt": 1797932169815,
+ "exportedAt": 1797934613775,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 67,
@@ -180,6 +180,74 @@
    "name": "450th Death Anniversary of Correggio",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 567.5,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 246.8,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 450th Death Anniversary of Correggio",
+      "url": "https://stampworld.com/stamps/Laos/Postage-stamps/g0758"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797920997765,
    "searched": true,
    "single": false,
@@ -347,6 +415,74 @@
    "name": "Olympic Games Munich 1972: Past Olympic Champions",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 342.9,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 67-73.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Munich 1972: Past Olympic Champions",
+      "url": "https://www.stampworld.com/da/stamps/Equatorial-Guinea/Postage%20stamps/?year=1972"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921208192,
    "searched": true,
    "single": false,
@@ -479,6 +615,62 @@
    "name": "ABRAFEX '92 Argentine-Brazilian Stamp Exhibition",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 221.8,
+     "u": 221.8
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Issued as a block of four; StampWorld prices the whole block at about 2.40 USD.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: ABRAFEX '92 Argentine-Brazilian Stamp Exhibition",
+      "url": "https://stampworld.com/stamps/Brazil/Postage-stamps/g2480"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921327752,
    "searched": true,
    "single": false,
@@ -598,6 +790,66 @@
    "name": "Sport 1981",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 173.7,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Sport 1981",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g4878"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -724,6 +976,70 @@
    "name": "Olympic Games Atlanta 1996",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 641.4,
+     "u": 320.7
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 73.9
+     },
+     {
+      "m": 197.8,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Atlanta 1996",
+      "url": "https://stampworld.com/stamps/Congo,-Rep./Postage-stamps/g1441"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -841,6 +1157,66 @@
    "name": "Olympic Games Atlanta 1996",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 271.7,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Atlanta 1996",
+      "url": "https://stampworld.com/stamps/Laos/Postage-stamps/g1503"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -958,6 +1334,66 @@
    "name": "Olympic Games Atlanta 1996",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 346.6,
+     "u": 271.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Atlanta 1996",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g3915"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -1037,6 +1473,58 @@
    "name": "Sport 1993",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 518.5,
+     "u": 518.5
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": null,
+      "u": null
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Matched to StampWorld 1477-1483 (1993 Sports, seven values); StampWorld does not name the marathon design, so this is likely, not certain.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Minisheet (300Sh)",
+     "m": 197.8,
+     "u": 197.8
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Sport 1993",
+      "url": "https://www.stampworld.com/en_US/stamps/Tanzania/Postage stamps?year=1993"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -1171,6 +1659,74 @@
    "name": "Olympic Games Barcelona 1992 (1990 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 519.4,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992 (1990 issue)",
+      "url": "https://stampworld.com/stamps/Cambodia/Postage-stamps/g1135"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -1303,6 +1859,74 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 518.5,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Nicaragua/Postage-stamps/g2919"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -1410,6 +2034,66 @@
    "name": "OLYMPHILEX '90 Stamp Exhibition, Varna",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 172.8,
+     "u": 172.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Imperforate souvenir sheet",
+     "m": 987,
+     "u": 987
+    },
+    "sources": [
+     {
+      "title": "StampWorld: OLYMPHILEX '90 Stamp Exhibition, Varna",
+      "url": "https://stampworld.com/stamps/Bulgaria/Postage-stamps/g3880"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921472312,
    "searched": true,
    "single": false,
@@ -1545,6 +2229,74 @@
    "name": "Russian Paintings 1972",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 247.7,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Russian Paintings 1972",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g3804"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921671307,
    "searched": true,
    "single": false,
@@ -1605,6 +2357,8 @@
    },
    "id": "mxzplcr3r90387",
    "key": "ussr|1971|russian paintings 1971 (peredvizhniki centenary)",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"USSR-1971-01\",\"country\":\"USSR-1971\",\"name\":\"Russian Paintings 1971 (Peredvizhniki centenary)\",\"year\":\"1971\"}",
    "list": [
     {
      "c": "likely",
@@ -1676,6 +2430,70 @@
    "name": "Russian Paintings 1971 (Peredvizhniki centenary)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 271.7,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Russian Paintings 1971 (Peredvizhniki centenary)",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g3721"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -1736,6 +2554,8 @@
    },
    "id": "mxzonrmvj7zssd",
    "key": "são tomé and príncipe|1989|olympic games barcelona 1992 (1989 issue)",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"STP-1989-01\",\"country\":\"São Tomé and Príncipe-1989\",\"name\":\"Olympic Games Barcelona 1992\",\"year\":\"1989\"}",
    "list": [
     {
      "c": "likely",
@@ -1783,6 +2603,62 @@
    "name": "Olympic Games Barcelona 1992 (1989 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 1011.1,
+     "u": 1011.1
+    },
+    "items": [
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 789.3,
+      "u": 789.3
+     }
+    ],
+    "lo": 0.25,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld prices used the same as mint; these were widely sold cancelled to order, so real used prices are lower.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992 (1989 issue)",
+      "url": "https://stampworld.com/stamps/Sao-Tome-And-Principe/Postage-stamps/g1143"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921809485,
    "searched": true,
    "single": false,
@@ -1882,6 +2758,62 @@
    "name": "Olympic Games Moscow 1980",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 296.7,
+     "u": 123.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Moscow 1980",
+      "url": "https://stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2544"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797921809485,
    "searched": true,
    "single": false,
@@ -2017,6 +2949,74 @@
    "name": "Olympic Games Los Angeles 1984",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 494.4,
+     "u": 494.4
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     },
+     {
+      "m": 197.8,
+      "u": 197.8
+     }
+    ],
+    "lo": 0.3,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Vietnamese issues of this period were mostly sold cancelled to order, so used copies are common.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984",
+      "url": "https://stampworld.com/stamps/Vietnam/Postage-stamps/g0590"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797922094479,
    "searched": true,
    "single": false,
@@ -2156,6 +3156,78 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 199.6
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Romania/Postage-stamps/g4463"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797922094479,
    "searched": true,
    "single": false,
@@ -2279,6 +3351,70 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 197.8,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Poland/Postage-stamps/g3152"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797922094479,
    "searched": true,
    "single": false,
@@ -2388,6 +3524,70 @@
    "name": "Olympic Games Montreal 1976",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 124.8,
+     "u": 124.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4273-4277.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Souvenir sheet (50K)",
+     "m": 197.8,
+     "u": 98.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Montreal 1976",
+      "url": "https://www.stampworld.com/en_US/stamps/USSR/Postage stamps/1970-1979?year=1976"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797922094479,
    "searched": true,
    "single": false,
@@ -2521,6 +3721,74 @@
    "name": "Olympic Games Barcelona 1992 (1989 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 593.3,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 246.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992 (1989 issue)",
+      "url": "https://stampworld.com/stamps/Cambodia/Postage-stamps/g1059"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797922094479,
    "searched": true,
    "single": false,
@@ -2654,6 +3922,70 @@
    "name": "World Athletics Championships Tokyo 1991",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 295.7,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "A complete mint set sold on eBay for 5 USD plus postage in October.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: World Athletics Championships Tokyo 1991",
+      "url": "https://stampworld.com/stamps/Romania/Postage-stamps/g4728"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": false,
@@ -2746,6 +4078,58 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 937.1,
+     "u": 937.1
+    },
+    "items": [
+     {
+      "m": 147.9,
+      "u": 147.9
+     },
+     {
+      "m": 295.7,
+      "u": 295.7
+     },
+     {
+      "m": 493.5,
+      "u": 493.5
+     }
+    ],
+    "lo": 0.3,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld gives the same price used as mint for this issue, which is unusual; a used single most likely sells for less.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Guyana/Postage-stamps/g1906"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": false,
@@ -2815,6 +4199,50 @@
    "name": "Pre-Olympic Women's Basketball Tournament 1984",
    "notSingle": false,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 73,
+     "u": 24
+    },
+    "items": [
+     {
+      "m": 73,
+      "u": 24
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Pre-Olympic Women's Basketball Tournament 1984",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g2860"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": true,
@@ -2938,6 +4366,70 @@
    "name": "Olympic Games Los Angeles 1984",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 445.5,
+     "u": 222.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 197.8,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g2872"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": false,
@@ -3075,6 +4567,74 @@
    "name": "Olympic Games Los Angeles 1984",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 740.3,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 246.8,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984",
+      "url": "https://stampworld.com/stamps/Cambodia/Postage-stamps/g0581"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": false,
@@ -3164,6 +4724,58 @@
    "name": "Centenary of the International Olympic Committee",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 493.5,
+     "u": 197.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 394.6,
+      "u": 147.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Centenary of the International Olympic Committee",
+      "url": "https://stampworld.com/stamps/Laos/Postage-stamps/g1401"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926571524,
    "searched": true,
    "single": false,
@@ -3300,6 +4912,74 @@
    "name": "The Seven Wonders of the Ancient World",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 479.7,
+     "u": 225.5
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 50.8,
+      "u": 25
+     },
+     {
+      "m": 75.8,
+      "u": 25
+     },
+     {
+      "m": 75.8,
+      "u": 25
+     },
+     {
+      "m": 202.4,
+      "u": 75.8
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: The Seven Wonders of the Ancient World",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3434"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926788567,
    "searched": true,
    "single": false,
@@ -3432,6 +5112,74 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 666.3,
+     "u": 223.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 295.7,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Laos/Postage-stamps/g1072"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926788567,
    "searched": true,
    "single": false,
@@ -3559,6 +5307,74 @@
    "name": "11th Asian Games Beijing 1990",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 395.6
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     },
+     {
+      "m": 147.9,
+      "u": 147.9
+     }
+    ],
+    "lo": 0.3,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 11th Asian Games Beijing 1990",
+      "url": "https://stampworld.com/stamps/Vietnam/Postage-stamps/g1350"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926788567,
    "searched": true,
    "single": false,
@@ -3675,6 +5491,66 @@
    "name": "International Competitions Friendship-84",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 148.8,
+     "u": 148.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: International Competitions Friendship-84",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g5218"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797926788567,
    "searched": true,
    "single": false,
@@ -3817,6 +5693,70 @@
    "name": "Games of the XXII Olympiad, Moscow 1980 – Athletics (semi-postal series, Colnect 'Summer Olympics 1980 (XIV)')",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 172.8,
+     "u": 172.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 49,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4729-4733 (12 March 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Souvenir sheet (50+25K)",
+     "m": 493.5,
+     "u": 493.5
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Games of the XXII Olympiad, Moscow 1980 – Athletics (semi-postal series, Colnect 'Summer Olympics 1980 (XIV)')",
+      "url": "https://stampworld.com/en_US/stamps/USSR/Postage stamps/1980-1989?year=1980"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927639059,
    "searched": true,
    "single": false,
@@ -3990,6 +5930,78 @@
    "name": "Christmas 1974",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 272.6,
+     "u": 223.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Christmas 1974",
+      "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0603"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4083,6 +6095,58 @@
    "name": "European Athletics Championships Prague 1978",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 148.8,
+     "u": 98.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: European Athletics Championships Prague 1978",
+      "url": "https://stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2434"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4159,6 +6223,50 @@
    "name": "30th Anniversary of the Academy of Fine Arts, Bratislava",
    "notSingle": false,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 25,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 30th Anniversary of the Academy of Fine Arts, Bratislava",
+      "url": "https://stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2496"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": true,
@@ -4340,6 +6448,94 @@
    "name": "Olympic Games Montreal 1976",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 1381.7,
+     "u": 520.3
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 197.8,
+      "u": 73.9
+     },
+     {
+      "m": 246.8,
+      "u": 98.9
+     },
+     {
+      "m": 295.7,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Montreal 1976",
+      "url": "https://stampworld.com/stamps/Guinea/Postage-stamps/g0747"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4473,6 +6669,74 @@
    "name": "Stained Glass Windows",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Stained Glass Windows",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g2840"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4590,6 +6854,66 @@
    "name": "5th Summer Spartakiad of the Peoples of the USSR",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 144.2,
+     "u": 120.1
+    },
+    "items": [
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 48.1,
+      "u": 24
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 5th Summer Spartakiad of the Peoples of the USSR",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g3684"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4713,6 +7037,70 @@
    "name": "Olympic Games Los Angeles 1984 (1983 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 296.7,
+     "u": 197.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984 (1983 issue)",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g2720"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927262882,
    "searched": true,
    "single": false,
@@ -4836,6 +7224,66 @@
    "name": "Ukrainian Paintings",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 124.8,
+     "u": 124.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Ukrainian Paintings",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g4690"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927432159,
    "searched": true,
    "single": false,
@@ -4913,6 +7361,50 @@
    "name": "International Henryk Wieniawski Violin Competition 1981",
    "notSingle": false,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 25,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: International Henryk Wieniawski Violin Competition 1981",
+      "url": "https://stampworld.com/stamps/Poland/Postage-stamps/g2772"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927432159,
    "searched": true,
    "single": true,
@@ -5018,6 +7510,62 @@
    "name": "Olympic Games Barcelona 1992",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 197.8,
+     "u": 123.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992",
+      "url": "https://stampworld.com/stamps/Bulgaria/Postage-stamps/g4000"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927432159,
    "searched": true,
    "single": false,
@@ -5153,6 +7701,74 @@
    "name": "Folk Art: Woodcarvings of the Rozhen Monastery",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 272.6,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 2317-2323 (\"Folk Art\", 15 January 1974).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Folk Art: Woodcarvings of the Rozhen Monastery",
+      "url": "https://www.stampworld.com/en_US/stamps/Bulgaria/Postage stamps?year=1974"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927432159,
    "searched": true,
    "single": false,
@@ -5257,6 +7873,62 @@
    "name": "Christmas 1989 (Rubens paintings)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "low",
+    "full": {
+     "m": 961.2,
+     "u": null
+    },
+    "items": [
+     {
+      "m": 240.3,
+      "u": null
+     },
+     {
+      "m": 240.3,
+      "u": null
+     },
+     {
+      "m": 240.3,
+      "u": null
+     },
+     {
+      "m": 240.3,
+      "u": null
+     }
+    ],
+    "lo": 0.25,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld gives no used price, so the mint price is used as the top of the range; cancelled-to-order copies usually sell for much less.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Christmas 1989 (Rubens paintings)",
+      "url": "https://stampworld.com/stamps/Sao-Tome-And-Principe/Postage-stamps/g1172"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927432159,
    "searched": true,
    "single": false,
@@ -5319,6 +7991,8 @@
    },
    "id": "mxyfn1cnh2oayv",
    "key": "ussr|1979|olympic games moscow 1980 (1979 issue, team sports)",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"USSR-1979-02\",\"country\":\"USSR-1979\",\"name\":\"Olympic Games Moscow 1980\",\"year\":\"1979\"}",
    "list": [
     {
      "c": "likely",
@@ -5376,6 +8050,66 @@
    "name": "Olympic Games Moscow 1980 (1979 issue, team sports)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 148.8,
+     "u": 124.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Matched to StampWorld 4653-4657 (20 June 1979, same values); StampWorld does not name the sports, so the match is likely, not certain.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Moscow 1980 (1979 issue, team sports)",
+      "url": "https://www.stampworld.com/en_US/stamps/USSR/Postage stamps/1970-1979?year=1979"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927546252,
    "searched": true,
    "single": false,
@@ -5553,6 +8287,90 @@
    "name": "Olympic Games Rome 1960",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 545.3,
+     "u": 323.5
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Rome 1960",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g1709"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927546252,
    "searched": true,
    "single": false,
@@ -5675,6 +8493,70 @@
    "name": "Olympic Games Barcelona 1992 (1991 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 272.6,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992 (1991 issue)",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g3469"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927546252,
    "searched": true,
    "single": false,
@@ -5808,6 +8690,74 @@
    "name": "Olympic Games Seoul 1988 (1987 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 493.5,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988 (1987 issue)",
+      "url": "https://stampworld.com/stamps/Laos/Postage-stamps/g0978"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797927546252,
    "searched": true,
    "single": false,
@@ -5862,6 +8812,8 @@
    },
    "id": "mxyhvr26tc3rvi",
    "key": "north korea|1979|olympic games moscow 1980 (july 1979 issue)",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"PRK-1979-01\",\"country\":\"North Korea-1979\",\"name\":\"Olympic Games Moscow 1980\",\"year\":\"1979\"}",
    "list": [
     {
      "c": "unsure",
@@ -5929,6 +8881,74 @@
    "name": "Olympic Games Moscow 1980 (July 1979 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 517.6,
+     "u": 221.8
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Priced as the July 1979 set; if your 20ch is from the August set, the price is similar.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Minisheet",
+     "m": 987,
+     "u": null
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Moscow 1980 (July 1979 issue)",
+      "url": "https://stampworld.com/stamps/North-Korea/Postage-stamps/g1914"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6068,6 +9088,78 @@
    "name": "Historical Monuments 1990",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 199.6,
+     "u": 199.6
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Historical Monuments 1990",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g5907"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6121,6 +9213,8 @@
    },
    "id": "mxyhvr289n2zab",
    "key": "nicaragua|1983|olympic games los angeles 1984 (1983 issue)",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"NIC-1983-01\",\"country\":\"Nicaragua-1983\",\"name\":\"Olympic Games Los Angeles 1984\",\"year\":\"1983\"}",
    "list": [
     {
      "c": "likely",
@@ -6198,6 +9292,74 @@
    "name": "Olympic Games Los Angeles 1984 (1983 issue)",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 271.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Postage values from StampWorld 2412-2415, airmail values from 2416-2418.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984 (1983 issue)",
+      "url": "https://stampworld.com/stamps/Nicaragua/Postage-stamps/g2412"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6248,6 +9410,8 @@
    },
    "id": "mxyhvr29x9mf5i",
    "key": "guinea|1969|olympic games mexico 1968",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"GIN-1969-01\",\"country\":\"Guinea-1969\",\"name\":\"Olympic Games Mexico 1968\",\"year\":\"1969\"}",
    "list": [
     {
      "c": "likely",
@@ -6355,6 +9519,86 @@
    "name": "Olympic Games Mexico 1968",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 1037,
+     "u": 445.5
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 246.8,
+      "u": 98.9
+     },
+     {
+      "m": 394.6,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Mexico 1968",
+      "url": "https://stampworld.com/stamps/Guinea/Postage-stamps/g0519"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6409,6 +9653,8 @@
    },
    "id": "mxyhvr2alh7j9i",
    "key": "guinea-bissau|1988|olympic games seoul 1988",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"GNB-1988-01\",\"country\":\"Guinea-Bissau-1988\",\"name\":\"Olympic Games Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -6486,6 +9732,74 @@
    "name": "Olympic Games Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 1332.7,
+     "u": 444.5
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 197.8,
+      "u": 73.9
+     },
+     {
+      "m": 295.7,
+      "u": 98.9
+     },
+     {
+      "m": 592.4,
+      "u": 147.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Seoul 1988",
+      "url": "https://stampworld.com/stamps/Guinea-Bissau/Postage-stamps/g0597"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6540,6 +9854,8 @@
    },
    "id": "mxyhvr2b5bfd0m",
    "key": "tanzania|1984|olympic games los angeles 1984",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"TZA-1984-01\",\"country\":\"Tanzania-1984\",\"name\":\"Olympic Games Los Angeles 1984\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -6587,6 +9903,62 @@
    "name": "Olympic Games Los Angeles 1984",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 425.1,
+     "u": 425.1
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 74.9,
+      "u": 74.9
+     },
+     {
+      "m": 300.4,
+      "u": 300.4
+     }
+    ],
+    "lo": 0.3,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Los Angeles 1984",
+      "url": "https://stampworld.com/stamps/Tanzania/Postage-stamps/g0242"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6645,6 +10017,8 @@
    },
    "id": "mxyhvr2cdoe2ki",
    "key": "hungary|1974|paintings: nudes",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"HUN-1974-01\",\"country\":\"Hungary-1974\",\"name\":\"Paintings: Nudes\",\"year\":\"1974\"}",
    "list": [
     {
      "c": "likely",
@@ -6732,6 +10106,78 @@
    "name": "Paintings: Nudes",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 969.5,
+     "u": 815.1
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 592.4,
+      "u": 592.4
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 2992-2999; the 10Ft was issued only in a miniature sheet, priced at about 6.41 USD.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Paintings: Nudes",
+      "url": "https://www.stampworld.com/en_US/stamps/Hungary/Postage stamps?year=1974"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6781,6 +10227,8 @@
    },
    "id": "mxyhvr2dl6yg73",
    "key": "hungary|1989|world indoor athletics championships budapest 1989",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"HUN-1989-01\",\"country\":\"Hungary-1989\",\"name\":\"World Indoor Athletics Championships Budapest 1989\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -6798,6 +10246,50 @@
    "name": "World Indoor Athletics Championships Budapest 1989",
    "notSingle": false,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 25,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 4033.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: World Indoor Athletics Championships Budapest 1989",
+      "url": "https://www.stampworld.com/en_US/stamps/Hungary/Postage stamps?year=1989"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": true,
@@ -6855,6 +10347,8 @@
    },
    "id": "mxyhvr2eb2y642",
    "key": "ussr|1984|english paintings in the hermitage",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"USSR-1984-02\",\"country\":\"USSR-1984\",\"name\":\"English Paintings in the Hermitage\",\"year\":\"1984\"}",
    "list": [
     {
      "c": "likely",
@@ -6914,6 +10408,70 @@
    "name": "English Paintings in the Hermitage",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 271.7,
+     "u": 271.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Souvenir sheet (50+50K Gainsborough)",
+     "m": 197.8,
+     "u": 147.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: English Paintings in the Hermitage",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g5160"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -6967,6 +10525,8 @@
    },
    "id": "mxyhvr2f952fns",
    "key": "ussr|1984|french paintings in the hermitage",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"USSR-1984-03\",\"country\":\"USSR-1984\",\"name\":\"French Paintings in the Hermitage\",\"year\":\"1984\"}",
    "list": [
     {
      "c": "likely",
@@ -7016,6 +10576,66 @@
    "name": "French Paintings in the Hermitage",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 296.7,
+     "u": 296.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 5249-5253 lists a fifth stamp, 50K Poussin, so the full set is five stamps, not four.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Souvenir sheet (50+50K Renoir)",
+     "m": 246.8,
+     "u": 197.8
+    },
+    "sources": [
+     {
+      "title": "StampWorld: French Paintings in the Hermitage",
+      "url": "https://www.stampworld.com/stamps/USSR/Postage stamps/1923-1991?page=106"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -7073,6 +10693,8 @@
    },
    "id": "mxyhvr2giqy2fm",
    "key": "hungary|1981|54th stamp day: bridal chests",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"HUN-1981-01\",\"country\":\"Hungary-1981\",\"name\":\"54th Stamp Day: Bridal Chests\",\"year\":\"1981\"}",
    "list": [
     {
      "c": "likely",
@@ -7100,6 +10722,54 @@
    "name": "54th Stamp Day: Bridal Chests",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 122.9,
+     "u": 122.9
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 54th Stamp Day: Bridal Chests",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3528"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -7149,6 +10819,8 @@
    },
    "id": "mxyhvr2h0mzell",
    "key": "cuba|1992|cuban olympic medal winners, barcelona 1992",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"CUB-1992-01\",\"country\":\"Cuba-1992\",\"name\":\"Cuban Olympic Medal Winners, Barcelona 1992\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -7246,6 +10918,86 @@
    "name": "Cuban Olympic Medal Winners, Barcelona 1992",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 666.3,
+     "u": 295.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Minisheet of all nine",
+     "m": 666.3,
+     "u": 295.7
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cuban Olympic Medal Winners, Barcelona 1992",
+      "url": "https://stampworld.com/stamps/Cuba/Postage-stamps/g3630"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931312059,
    "searched": true,
    "single": false,
@@ -7300,6 +11052,8 @@
    },
    "id": "mxyi6joht2nll9",
    "key": "poland|1982|centenary of the death of ignacy łukasiewicz",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"POL-1982-01\",\"country\":\"Poland-1982\",\"name\":\"Centenary of the Death of Ignacy ukasiewicz\",\"year\":\"1982\"}",
    "list": [
     {
      "c": "likely",
@@ -7369,6 +11123,70 @@
    "name": "Centenary of the Death of Ignacy Łukasiewicz",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 312.4,
+     "u": 168.2
+    },
+    "items": [
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 24,
+      "u": 24
+     },
+     {
+      "m": 48.1,
+      "u": 24
+     },
+     {
+      "m": 96.1,
+      "u": 24
+     },
+     {
+      "m": 96.1,
+      "u": 48.1
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Centenary of the Death of Ignacy Łukasiewicz",
+      "url": "https://stampworld.com/stamps/Poland/Postage-stamps/g2800"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931815711,
    "searched": true,
    "single": false,
@@ -7429,6 +11247,8 @@
    },
    "id": "mxyi6joil2n069",
    "key": "north korea|1977|korean cultural relics",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"PRK-1977-01\",\"country\":\"North Korea-1977\",\"name\":\"Korean Cultural Relics\",\"year\":\"1977\"}",
    "list": [
     {
      "c": "likely",
@@ -7514,6 +11334,78 @@
    "name": "Korean Cultural Relics",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 542.5,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Minisheet",
+     "m": 789.3,
+     "u": 197.8
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Korean Cultural Relics",
+      "url": "https://stampworld.com/stamps/North-Korea/Postage-stamps/g1646"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931815711,
    "searched": true,
    "single": false,
@@ -7570,6 +11462,8 @@
    },
    "id": "mxyi6joj0ijsah",
    "key": "north korea|1977|porcelain vases",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"PRK-1977-02\",\"country\":\"North Korea-1977\",\"name\":\"Porcelain Vases\",\"year\":\"1977\"}",
    "list": [
     {
      "c": "likely",
@@ -7621,6 +11515,62 @@
    "name": "Porcelain Vases",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 469.5,
+     "u": 99.8
+    },
+    "items": [
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Porcelain Vases",
+      "url": "https://stampworld.com/stamps/North-Korea/Postage-stamps/g1677"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797931815711,
    "searched": true,
    "single": false,
@@ -7678,6 +11628,8 @@
    },
    "id": "mxyiclkwsv4uag",
    "key": "czechoslovakia|1988|olympic games calgary and seoul 1988",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"CSK-1988-01\",\"country\":\"Czechoslovakia-1988\",\"name\":\"Olympic Games Calgary and Seoul 1988\",\"year\":\"\"}",
    "list": [
     {
      "c": "likely",
@@ -7715,6 +11667,58 @@
    "name": "Olympic Games Calgary and Seoul 1988",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 148.8,
+     "u": 98.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Calgary and Seoul 1988",
+      "url": "https://stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2938"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797932098110,
    "searched": true,
    "single": false,
@@ -7765,6 +11769,8 @@
    },
    "id": "mxyiclkx9njuhb",
    "key": "hungary|1986|59th stamp day: paintings",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"HUN-1986-01\",\"country\":\"Hungary-1986\",\"name\":\"59th Stamp Day: Paintings\",\"year\":\"1986\"}",
    "list": [
     {
      "c": "likely",
@@ -7802,6 +11808,58 @@
    "name": "59th Stamp Day: Paintings",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 492.6,
+     "u": 492.6
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 394.6,
+      "u": 394.6
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "The third item is the 10Ft miniature sheet.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: 59th Stamp Day: Paintings",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3860"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797932098110,
    "searched": true,
    "single": false,
@@ -7889,6 +11947,58 @@
    "name": "Olympic Games Barcelona 1992",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 74.9,
+     "u": 74.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Olympic Games Barcelona 1992",
+      "url": "https://stampworld.com/stamps/USSR/Postage-stamps/g6025"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797932098110,
    "searched": true,
    "single": false,
@@ -7939,6 +12049,8 @@
    },
    "id": "mxyiclkzpn8ghj",
    "key": "poland|1976|stamp day: corinthian vase paintings",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"POL-1976-01\",\"country\":\"Poland-1976\",\"name\":\"Stamp Day: Corinthian Vase Paintings\",\"year\":\"1976\"}",
    "list": [
     {
      "c": "likely",
@@ -8006,6 +12118,70 @@
    "name": "Stamp Day: Corinthian Vase Paintings",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 223.7,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Stamp Day: Corinthian Vase Paintings",
+      "url": "https://stampworld.com/stamps/Poland/Postage-stamps/g2458"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797932098110,
    "searched": true,
    "single": false,
@@ -8062,6 +12238,8 @@
    },
    "id": "mxyicll0ce8vub",
    "key": "hungary|1980|statues from garamszentbenedek",
+   "labelledAt": 1797932466575,
+   "labelledKey": "{\"code\":\"HUN-1980-02\",\"country\":\"Hungary-1980\",\"name\":\"Statues from Garamszentbenedek\",\"year\":\"1980\"}",
    "list": [
     {
      "c": "likely",
@@ -8119,6 +12297,66 @@
    "name": "Statues from Garamszentbenedek",
    "notSingle": true,
    "notes": "",
+   "price": {
+    "at": 1797934459054,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 320.7,
+     "u": 295.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Statues from Garamszentbenedek",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3443"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
    "researchedAt": 1797932098110,
    "searched": true,
    "single": false,
@@ -9276,7 +13514,8 @@
    "conf": "high",
    "country": "Cambodia",
    "denomination": "0.80R",
-   "id": "mxyf25bihg2r0o",
+   "noted": true,
+   "notedAt": 1797934562662,
    "notes": "Cancelled.",
    "photoId": "mxyf258k5007n8",
    "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · 0,80 RIEL · POSTES · XXIII JEUX OLYMPIQUES LOS ANGELES 84 · 1984",
@@ -9286,7 +13525,8 @@
    "type": "stamp",
    "unclear": false,
    "used": "used",
-   "year": "1984"
+   "year": "1984",
+   "id": "mxyf25bihg2r0o"
   },
   {
    "at": 1797926571531,
@@ -11169,13 +15409,13 @@
    "err": "",
    "h": 732,
    "hash": "bc0655cd97b676066044d759",
-   "id": "mxyi6jogf1ntib",
    "label": "",
    "name": "20261222_092824.jpg",
-   "phash": "",
+   "phash": "f8d9e09cb6a936a776a736a534a5b4c35252730073006100490049000b000e00",
    "size": 577456,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxyi6jogf1ntib"
   },
   {
    "assetId": "1be11deaf9f13bfa631d1e8bf373458b",
@@ -11183,13 +15423,13 @@
    "err": "",
    "h": 1124,
    "hash": "d097c1bb173096852dd868f2",
-   "id": "mxyiclkv1zy589",
    "label": "",
    "name": "20261222_093135.jpg",
-   "phash": "",
+   "phash": "dcdcd09cacd4bcb4ada49ae2d0b094c49aa290a690d290009000800080000000",
    "size": 600396,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxyiclkv1zy589"
   }
  ]
 }
