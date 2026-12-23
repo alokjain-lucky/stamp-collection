@@ -1,13 +1,16 @@
 {
- "exportedAt": 1798009335972,
+ "exportedAt": 1798009723999,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 75,
-  "stamps": 124,
-  "photos": 30
+  "sets": 79,
+  "stamps": 133,
+  "photos": 31
  },
  "sets": [
   {
+   "apart": [
+    "mxzsjol51udy5y"
+   ],
    "at": 1797920997765,
    "background": "Laos issued this set on 26 June 1984 to mark 450 years since the death of Antonio Allegri, the Italian Renaissance painter known as Correggio, who died in 1534. Each stamp reproduces one of his religious paintings in a gold-green frame with brushes and a palette in the top corner. The Lao inscription at the bottom reads as a 450th anniversary of the painter's death, and the stamps spell his name \"A. CORREGIO\". A 10K miniature sheet showing a Madonna and Child was issued alongside the seven stamps.",
    "code": "LAO-1984-01",
@@ -13866,6 +13869,758 @@
     "Athletics"
    ],
    "year": "1983"
+  },
+  {
+   "at": 1798009690933,
+   "background": "Hungary issued this set of seven on 25 November 1975 showing icons kept in Hungarian churches, designed by Pál Varga. Yours is the 40f, the 18th-century icon from Szigetcsép (the Virgin and Child), and you have two copies.",
+   "code": "HUN-1975-01",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't name the icon on each value; the 40f is the first value and your copies are captioned Szigetcsép.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3104–3110"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Pál Varga"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "25 November 1975"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Icons in Hungary"
+    }
+   },
+   "id": "mxzsjol3bife6d",
+   "key": "hungary|1975|icons in hungary",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3104",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "Szigetcsép icon, 18th century",
+     "have": true,
+     "spot": "The Virgin and Child enthroned on a gold border",
+     "stampIds": [
+      "mxzsjol77ybyn1",
+      "mxzsjol883t8cv"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3105",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3106",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3107",
+     "colour": "Multicoloured",
+     "denomination": "1.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3108",
+     "colour": "Multicoloured",
+     "denomination": "2.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3109",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3110",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Icons in Hungary",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009690933,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 248.6
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 98.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3104–3110 (25 November 1975).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Icons in Hungary 1975",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3104//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009690933,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Icons in Hungary 1975",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3104//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Religion"
+   ],
+   "year": "1975"
+  },
+  {
+   "at": 1798009690933,
+   "background": "Hungary issued this set of four small stamps on 28 December 1988 showing old Hungarian silverware, designed by György Lengyel. Yours are the 2Ft lidded jug from Buda (late 18th century), the 4Ft sugar bowl from Pest (1822) and the 2Ft teapot from Pest (1846). Only the 5Ft is missing.",
+   "code": "HUN-1988-01",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't say which 2Ft shows which piece, so the jug and teapot are placed by guess.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4026–4029"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "György Lengyel (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "28 December 1988"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Metal Crafts: Silverware"
+    }
+   },
+   "id": "mxzsjol4drspa0",
+   "key": "hungary|1988|metal crafts: silverware",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4026",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Lidded silver jug, Buda, late 18th century",
+     "have": true,
+     "spot": "A silver jug with a spout and lid, grey on white",
+     "stampIds": [
+      "mxzsjol9t02new"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4027",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Silver teapot, Pest, 1846",
+     "have": true,
+     "spot": "A fluted silver teapot with a tall handle",
+     "stampIds": [
+      "mxzsjolb0eqknd"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4028",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "Silver sugar bowl, Pest, 1822",
+     "have": true,
+     "spot": "A footed silver sugar bowl with handles",
+     "stampIds": [
+      "mxzsjolao73gdf"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4029",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Metal Crafts: Silverware",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009690933,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 295.7,
+     "u": 99.8
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4026–4029 (28 December 1988).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Metal Crafts 1988",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g4026//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009690933,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Metal Crafts 1988",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g4026//"
+    }
+   ],
+   "themes": [
+    "Art"
+   ],
+   "year": "1988"
+  },
+  {
+   "apart": [
+    "mxybqohx6wl9w0"
+   ],
+   "at": 1798009690933,
+   "background": "Laos issued this set of seven on 26 October 1984 (\"L'Art Lao\") showing traditional carved and painted decorative motifs. Yours are the 3K leaf-scroll frieze and a triangular flower motif. It's a different issue from the 1984 Correggio set.",
+   "code": "LAO-1984-02",
+   "country": "Laos",
+   "doubts": "The value on the flower motif is partly under the postmark and reads like 6.00 or 8.00; the set has an 8K but no 6K, so it's placed on the 8K. Check the stamp to confirm.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 790–796"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Laos"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "26 October 1984"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Lao Art: Decorative Motifs"
+    }
+   },
+   "id": "mxzsjol51udy5y",
+   "key": "laos|1984|lao art: decorative motifs",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 790",
+     "colour": "Multicoloured",
+     "denomination": "0.50K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 791",
+     "colour": "Multicoloured",
+     "denomination": "1K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 792",
+     "colour": "Multicoloured",
+     "denomination": "2K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 793",
+     "colour": "Multicoloured",
+     "denomination": "2K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 794",
+     "colour": "Multicoloured",
+     "denomination": "3K",
+     "design": "Leaf-scroll frieze",
+     "have": true,
+     "spot": "Green carved leaf scrolls above a border on pale green",
+     "stampIds": [
+      "mxzsjolcf45czq"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 795",
+     "colour": "Multicoloured",
+     "denomination": "4K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 796",
+     "colour": "Multicoloured",
+     "denomination": "8K",
+     "design": "Triangular flower motif",
+     "have": true,
+     "spot": "A triangle of green scrolls with red and yellow flowers",
+     "stampIds": [
+      "mxzsjoldzau13b"
+     ]
+    }
+   ],
+   "name": "Lao Art: Decorative Motifs",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009690933,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 616.4,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 246.8,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 790–796 (26 October 1984).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Laos, Laotian Art 1984",
+      "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g0790//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009690933,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Laos, Laotian Art 1984",
+     "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g0790//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Folk art"
+   ],
+   "year": "1984"
+  },
+  {
+   "at": 1798009690933,
+   "background": "North Korea issued this set of six on 10 October 1976 showing paintings of scenes from Kim Il Sung's early life, with a 50 chon miniature sheet. Yours are the 2 chon (visiting the Tosongrang) and the 5 chon (bringing light to the downtrodden homeland).",
+   "code": "PRK-1976-01",
+   "country": "North Korea",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1617–1622, sheet 1623; the 2ch is Michel 1563"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "10 October 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps and a 50ch miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Revolutionary Activities of Kim Il Sung"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "50ch miniature sheet"
+    }
+   },
+   "id": "mxzsjol6nfsy39",
+   "key": "north korea|1976|revolutionary activities of kim il sung",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1617",
+     "colour": "Multicoloured",
+     "denomination": "2ch",
+     "design": "Visiting the Tosongrang",
+     "have": true,
+     "spot": "Kim Il Sung as a young man with boys on a rocky hilltop",
+     "stampIds": [
+      "mxzsjolei6hlki"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1618",
+     "colour": "Multicoloured",
+     "denomination": "5ch",
+     "design": "Bringing light to the downtrodden homeland",
+     "have": true,
+     "spot": "Kim Il Sung standing among seated villagers",
+     "stampIds": [
+      "mxzsjolf6nah1c"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1619",
+     "colour": "Multicoloured",
+     "denomination": "10ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1620",
+     "colour": "Multicoloured",
+     "denomination": "15ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1621",
+     "colour": "Multicoloured",
+     "denomination": "25ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1622",
+     "colour": "Multicoloured",
+     "denomination": "40ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Revolutionary Activities of Kim Il Sung",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009690933,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1617–1622 (10 October 1976).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "50ch miniature sheet",
+     "m": 147.9,
+     "u": 147.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: North Korea, Revolutionary Activities of Kim Il Sung 1976",
+      "url": "https://www.stampworld.com/stamps/North-Korea/Postage-stamps/g1617//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009690933,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea, Revolutionary Activities of Kim Il Sung 1976",
+     "url": "https://www.stampworld.com/stamps/North-Korea/Postage-stamps/g1617//"
+    },
+    {
+     "title": "Allnumis: 2 Chon 1976, Visiting the Tosongrang",
+     "url": "https://allnumis.com/stamps-catalog/korea-north/1976/2-chon-1976-visiting-the-tosongrang-51259"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "History"
+   ],
+   "year": "1976"
   }
  ],
  "stamps": [
@@ -17241,6 +17996,231 @@
    "unclear": false,
    "used": "used",
    "year": "1989"
+  },
+  {
+   "at": 1798009690933,
+   "box": [
+    0.0113,
+    0.0145,
+    0.1976,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "40f",
+   "id": "mxzsjol77ybyn1",
+   "notes": "Cancelled. You have two of this stamp.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "MAGYAR POSTA · 40f · SZIGETCSÉPI IKON XVIII. sz. · 1975",
+   "setId": "mxzsjol3bife6d",
+   "spot": "The Virgin and Child enthroned on a gold border",
+   "title": "Szigetcsép icon, 18th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1975"
+  },
+  {
+   "at": 1798009690934,
+   "box": [
+    0.2088,
+    0.0145,
+    0.3918,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "40f",
+   "id": "mxzsjol883t8cv",
+   "notes": "Cancelled. Second copy (duplicate).",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "MAGYAR POSTA · 40f · SZIGETCSÉPI IKON XVIII. sz. · 1975",
+   "setId": "mxzsjol3bife6d",
+   "spot": "The Virgin and Child enthroned on a gold border",
+   "title": "Szigetcsép icon, 18th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1975"
+  },
+  {
+   "at": 1798009690935,
+   "box": [
+    0.4031,
+    0.0145,
+    0.5861,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxzsjol9t02new",
+   "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "Magyar Posta · 2Ft · Füleskanna, ezüst, Buda, 18. sz. vége · 1988",
+   "setId": "mxzsjol4drspa0",
+   "spot": "A silver jug with a spout and lid, grey on white",
+   "title": "Lidded silver jug, Buda, late 18th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798009690936,
+   "box": [
+    0.5974,
+    0.0145,
+    0.787,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "4Ft",
+   "id": "mxzsjolao73gdf",
+   "notes": "Cancelled.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "Magyar Posta · 4Ft · Cukortartó, ezüst, Pest, 1822 · 1988 · LENGYEL GY.",
+   "setId": "mxzsjol4drspa0",
+   "spot": "A footed silver sugar bowl with handles",
+   "title": "Silver sugar bowl, Pest, 1822",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798009690937,
+   "box": [
+    0.7982,
+    0.0145,
+    0.9887,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxzsjolb0eqknd",
+   "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "Magyar Posta · 2Ft · Teáskanna, ezüst, Pest, 1846 · 1988 · LENGYEL GY.",
+   "setId": "mxzsjol4drspa0",
+   "spot": "A fluted silver teapot with a tall handle",
+   "title": "Silver teapot, Pest, 1846",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798009690938,
+   "box": [
+    0.0113,
+    0.343,
+    0.3416,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "3K",
+   "id": "mxzsjolcf45czq",
+   "notes": "Cancelled.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "POSTES LAO · 3.00K · 1984 · L'Art Lao",
+   "setId": "mxzsjol51udy5y",
+   "spot": "Green carved leaf scrolls above a border on pale green",
+   "title": "Leaf-scroll frieze",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798009690939,
+   "box": [
+    0.3529,
+    0.343,
+    0.687,
+    0.657
+   ],
+   "clarityIssue": "The value is partly under the postmark and reads like 6.00 or 8.00. The set has an 8K but no 6K, so it's placed on the 8K.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Laos",
+   "denomination": "8K",
+   "id": "mxzsjoldzau13b",
+   "notes": "Cancelled (Vientiane). Value partly hidden by the postmark.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "POSTES LAO · 1984 · L'Art Lao",
+   "setId": "mxzsjol51udy5y",
+   "spot": "A triangle of green scrolls with red and yellow flowers",
+   "title": "Triangular flower motif",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798009690940,
+   "box": [
+    0.6983,
+    0.343,
+    0.9775,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "2ch",
+   "id": "mxzsjolei6hlki",
+   "notes": "Cancelled.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "조선우표 · 2전 · 1976 · D.P.R. OF KOREA · The great leader Comrade Kim Il Sung visiting the \"Tosongrang\"",
+   "setId": "mxzsjol6nfsy39",
+   "spot": "Kim Il Sung as a young man with boys on a rocky hilltop",
+   "title": "Visiting the Tosongrang",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1798009690941,
+   "box": [
+    0.0113,
+    0.6715,
+    0.3064,
+    0.9855
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "5ch",
+   "id": "mxzsjolf6nah1c",
+   "notes": "Cancelled.",
+   "photoId": "mxzsjol2j0nj7i",
+   "printed": "조선우표 · 5전 · 1976 · D.P.R. OF KOREA",
+   "setId": "mxzsjol6nfsy39",
+   "spot": "Kim Il Sung standing among seated villagers",
+   "title": "Bringing light to the downtrodden homeland",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
   }
  ],
  "photos": [
@@ -17661,6 +18641,20 @@
    "name": "photo-12.jpg",
    "phash": "",
    "size": 676272,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "8555f054ef949ff6eba2c2ff18d772e7",
+   "at": 1798009690933,
+   "err": "",
+   "h": 1243,
+   "hash": "33e4250a5784ea20332c1f1b",
+   "id": "mxzsjol2j0nj7i",
+   "label": "",
+   "name": "photo-13.jpg",
+   "phash": "",
+   "size": 721323,
    "status": "done",
    "w": 1600
   }
