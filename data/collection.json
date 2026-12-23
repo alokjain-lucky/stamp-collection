@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798008667259,
+ "exportedAt": 1798009032038,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 68,
-  "stamps": 107,
-  "photos": 28
+  "sets": 71,
+  "stamps": 115,
+  "photos": 29
  },
  "sets": [
   {
@@ -4842,9 +4842,11 @@
      "colour": "Multicoloured",
      "denomination": "40f",
      "design": "Hanging Gardens of Semiramis",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "have": true,
+     "spot": "A terraced garden palace beside a map of Babylon, mauve tones",
+     "stampIds": [
+      "mxzs4tb1f4o5j4"
+     ]
     },
     {
      "c": "likely",
@@ -4852,9 +4854,11 @@
      "colour": "Multicoloured",
      "denomination": "60f",
      "design": "Temple of Artemis, Ephesus",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "have": true,
+     "spot": "A columned temple beside a map of Ephesus and Samos, green tones",
+     "stampIds": [
+      "mxzs4tb2afodkm"
+     ]
     },
     {
      "c": "likely",
@@ -8776,10 +8780,10 @@
   },
   {
    "at": 1797931312059,
-   "background": "North Korea (DPRK) issued several sets in 1979 for the Moscow Olympics. Your 20 chon shows basketball players against the Moscow '80 emblem and a red star.",
+   "background": "North Korea (DPRK) issued several sets in 1979 for the Moscow Olympics. Your 20 chon shows basketball players and your 30 chon a runner with the Olympic flame, both with the Moscow '80 emblem and a red star.",
    "code": "PRK-1979-01",
    "country": "North Korea",
-   "doubts": "North Korea issued two Moscow '80 sets in 1979 that both have a 20 chon (July: StampWorld 1914–1919; August: 1927–1934), and the catalogue doesn't describe the designs. I've put yours in the July set; check it against a catalogue if it matters.",
+   "doubts": "North Korea issued two Moscow '80 sets in 1979 that both have a 20 chon (July: StampWorld 1914–1919; August: 1927–1934), and the catalogue doesn't describe the designs. Both also have a 30 chon. I've put yours in the July set, as the two share the same emblem and star; check it against a catalogue if it matters.",
    "fields": {
     "catalogue_refs": {
      "c": "unsure",
@@ -8852,10 +8856,12 @@
      "catalogue": "StampWorld 1917",
      "colour": "Multicoloured",
      "denomination": "30ch",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Runner with the Olympic flame",
+     "have": true,
+     "spot": "A sprinter in yellow running from a huge torch flame with the Moscow '80 emblem",
+     "stampIds": [
+      "mxzs4tb7uhzgmh"
+     ]
     },
     {
      "c": "unsure",
@@ -9176,6 +9182,9 @@
    "year": "1990"
   },
   {
+   "apart": [
+    "mxzs4taz2zfadb"
+   ],
    "at": 1797931312059,
    "background": "Nicaragua issued this set on 31 January 1983 ahead of the Los Angeles Olympics: four ordinary stamps and three airmail (aéreo), with a 15 córdoba airmail miniature sheet. Your C$4.00 is the first airmail value.",
    "code": "NIC-1983-01",
@@ -12586,6 +12595,594 @@
     "Stamp exhibitions"
    ],
    "year": "1985"
+  },
+  {
+   "at": 1798008997208,
+   "background": "Hungary issued this set of seven on 15 May 1984 showing 10th-century metalwork from the age of the Hungarian Conquest (\"A honfoglalás kora\"), drawn by Attila Bánó. Yours are the 1Ft Rakamaz disc pair, the 1Ft sabretache plates from Szolnok-Strázsahalom and Galgóc, and the 2Ft Sárospatak disc pair.",
+   "code": "HUN-1984-01",
+   "country": "Hungary",
+   "doubts": "The catalogues I could read don't describe each design, so which 1Ft and which 2Ft yours are is a guess. StampWorld calls the issue \"Hungarian Art\".",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3696–3702"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "Attila Bánó (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 May 1984"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Archaeological Finds: Goldsmith Work of the Conquest Period"
+    }
+   },
+   "id": "mxzs4tay3qxjdc",
+   "key": "hungary|1984|archaeological finds: goldsmith work of the conquest period",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3696",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Rakamaz disc pair",
+     "have": true,
+     "spot": "Two round silver discs with eagles on pale green",
+     "stampIds": [
+      "mxzs4tb36go5lf"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3697",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Sabretache plates from Szolnok-Strázsahalom and Galgóc",
+     "have": true,
+     "spot": "Two engraved silver purse plates with leaf patterns on pale green",
+     "stampIds": [
+      "mxzs4tb4pw9f57"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3698",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Sárospatak disc pair",
+     "have": true,
+     "spot": "Two round openwork discs with palmettes on pale green",
+     "stampIds": [
+      "mxzs4tb51cps4a"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3699",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3700",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3701",
+     "colour": "Multicoloured",
+     "denomination": "6Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3702",
+     "colour": "Multicoloured",
+     "denomination": "8Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Archaeological Finds: Goldsmith Work of the Conquest Period",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798008997208,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3696–3702 (15 May 1984).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Hungarian Art 1984 (archaeological finds)",
+      "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3696"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798008997208,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Hungarian Art 1984 (archaeological finds)",
+     "url": "https://stampworld.com/stamps/Hungary/Postage-stamps/g3696"
+    },
+    {
+     "title": "Stamps of the World: Hungary 1984 Archaeological Finds",
+     "url": "https://www.stampsoftheworld.co.uk/wiki/Hungary_1984_Archaeological_Finds"
+    }
+   ],
+   "themes": [
+    "Art",
+    "History"
+   ],
+   "year": "1984"
+  },
+  {
+   "apart": [
+    "mxyhvr289n2zab"
+   ],
+   "at": 1798008997208,
+   "background": "Nicaragua issued this set on 30 May 1983 for the IX Pan American Games in Caracas: five ordinary stamps and two airmail, with a 15 córdoba airmail miniature sheet. Yours is the C$0.65, a pack of distance runners. It's a different issue from the January 1983 Los Angeles Olympics set.",
+   "code": "NIC-1983-02",
+   "country": "Nicaragua",
+   "doubts": "StampWorld lists the airmail values as a separate group, so the 7 values here combine both.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2466–2470, airmail 2471–2472, sheet 2473"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Nicaragua"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "30 May 1983"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps (5 ordinary, 2 airmail)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "9th Pan American Games, Caracas 1983"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "A 15 córdoba airmail miniature sheet"
+    }
+   },
+   "id": "mxzs4taz2zfadb",
+   "key": "nicaragua|1983|9th pan american games, caracas 1983",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2466",
+     "colour": "Multicoloured",
+     "denomination": "C$0.15",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2467",
+     "colour": "Multicoloured",
+     "denomination": "C$0.50",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2468",
+     "colour": "Multicoloured",
+     "denomination": "C$0.65",
+     "design": "Distance runners",
+     "have": true,
+     "spot": "A pack of runners in blue and red vests on a yellow panel",
+     "stampIds": [
+      "mxzs4tb6u579s5"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2469",
+     "colour": "Multicoloured",
+     "denomination": "C$1",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2470",
+     "colour": "Multicoloured",
+     "denomination": "C$2",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2471",
+     "colour": "Multicoloured",
+     "denomination": "C$7 airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2472",
+     "colour": "Multicoloured",
+     "denomination": "C$8 airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "9th Pan American Games, Caracas 1983",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798008997208,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 355.8,
+     "u": 280
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 103.5,
+      "u": 77.6
+     },
+     {
+      "m": 103.5,
+      "u": 77.6
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Postage values StampWorld 2466–2470, airmail 2471–2472 (30 May 1983).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "15 córdoba airmail miniature sheet",
+     "m": 259.7,
+     "u": 103.5
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Nicaragua, The 9th Pan American Games 1983",
+      "url": "https://www.stampworld.com/stamps/Nicaragua/Postage-stamps/g2466//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798008997208,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Nicaragua, The 9th Pan American Games 1983",
+     "url": "https://www.stampworld.com/stamps/Nicaragua/Postage-stamps/g2466//"
+    }
+   ],
+   "themes": [
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1983"
+  },
+  {
+   "at": 1798008997208,
+   "background": "This is an unofficial label in the name of the Sahrawi Arab Democratic Republic (\"Sahara Occ. RASD\"), dated 1995, for the Atlanta 1996 Olympics. Yours is the 68 pesetas hurdler. Lists of illegal issues show it as a set of six with a miniature sheet, made outside the territory for sale to collectors and never used for real post there, so the cancel is printed or for show.",
+   "code": "ESH-1995-01",
+   "country": "Western Sahara",
+   "doubts": "Not a real postage stamp: the main catalogues don't list it and give it no value. The other five values and their sports aren't listed in the source I could read.",
+   "fields": {
+    "country": {
+     "c": "confirmed",
+     "v": "Western Sahara"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1995 (date printed on the label)"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 labels and a miniature sheet"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Atlanta 1996 Olympic Games (unofficial issue)"
+    },
+    "status": {
+     "c": "likely",
+     "v": "Unofficial (illegal) issue, not valid for postage"
+    }
+   },
+   "id": "mxzs4tb04lj6bq",
+   "key": "western sahara|1995|atlanta 1996 olympic games (unofficial issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "68 ptas",
+     "design": "Hurdles",
+     "have": true,
+     "spot": "A hurdler in a red vest with the Olympic rings and a blue star",
+     "stampIds": [
+      "mxzs4tb8gvhmfc"
+     ]
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Atlanta 1996 Olympic Games (unofficial issue)",
+   "notSingle": true,
+   "notes": "Unofficial label, not a real stamp.",
+   "price": {
+    "at": 1798008997208,
+    "by": "claude",
+    "cat": "No catalogue value (unofficial label)",
+    "conf": "low",
+    "full": {
+     "m": 149.7,
+     "u": 60.1
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "No catalogue value: unofficial labels like this sell for a few rupees each. Priced as a token amount, not from a catalogue.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1995",
+      "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1995.htm"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798008997208,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1995",
+     "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1995.htm"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1995"
   }
  ],
  "stamps": [
@@ -15536,6 +16133,206 @@
    "unclear": false,
    "used": "used",
    "year": "1985"
+  },
+  {
+   "at": 1798008997208,
+   "box": [
+    0.0113,
+    0.0145,
+    0.309,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "40f",
+   "id": "mxzs4tb1f4o5j4",
+   "notes": "Cancelled.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "MAGYAR POSTA · 40f · Szemiramisz függőkertjei · Babylon · 1980 · DUDÁS L.",
+   "setId": "mxyf6spudjsj5p",
+   "spot": "A terraced garden palace beside a map of Babylon, mauve tones",
+   "title": "Hanging Gardens of Semiramis, Babylon",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798008997209,
+   "box": [
+    0.3203,
+    0.0145,
+    0.6528,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "60f",
+   "id": "mxzs4tb2afodkm",
+   "notes": "Cancelled.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "MAGYAR POSTA · 60f · Az epheszoszi Artemisz-templom · 1980 · DUDÁS L.",
+   "setId": "mxyf6spudjsj5p",
+   "spot": "A columned temple beside a map of Ephesus and Samos, green tones",
+   "title": "Temple of Artemis at Ephesus",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798008997210,
+   "box": [
+    0.6642,
+    0.0145,
+    0.9713,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzs4tb36go5lf",
+   "notes": "Cancelled. Which of the two 1Ft stamps this is is a guess.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "MAGYAR POSTA · 1Ft · A rakamazi korongpár · A honfoglalás kora · 1984 · BÁNÓ ATTILA",
+   "setId": "mxzs4tay3qxjdc",
+   "spot": "Two round silver discs with eagles on pale green",
+   "title": "Rakamaz disc pair",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798008997211,
+   "box": [
+    0.0113,
+    0.343,
+    0.3212,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzs4tb4pw9f57",
+   "notes": "Cancelled. Which of the two 1Ft stamps this is is a guess.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "MAGYAR POSTA · 1Ft · A szolnok-strázsahalmi és a galgóci tarsolylemez · A honfoglalás kora · 1984 · BÁNÓ ATTILA",
+   "setId": "mxzs4tay3qxjdc",
+   "spot": "Two engraved silver purse plates with leaf patterns on pale green",
+   "title": "Sabretache plates from Szolnok-Strázsahalom and Galgóc",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798008997212,
+   "box": [
+    0.3325,
+    0.343,
+    0.6472,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxzs4tb51cps4a",
+   "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "MAGYAR POSTA · 2Ft · A sárospataki korongpár · A honfoglalás kora · 1984 · BÁNÓ ATTILA",
+   "setId": "mxzs4tay3qxjdc",
+   "spot": "Two round openwork discs with palmettes on pale green",
+   "title": "Sárospatak disc pair",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798008997213,
+   "box": [
+    0.6585,
+    0.343,
+    0.9887,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Nicaragua",
+   "denomination": "C$0.65",
+   "id": "mxzs4tb6u579s5",
+   "notes": "Cancelled.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "NICARAGUA CORREOS · C$ 0.65 · IX JUEGOS DEPORTIVOS PANAMERICANOS 1983",
+   "setId": "mxzs4taz2zfadb",
+   "spot": "A pack of runners in blue and red vests on a yellow panel",
+   "title": "Distance runners",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798008997214,
+   "box": [
+    0.0113,
+    0.6715,
+    0.3523,
+    0.9855
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "North Korea",
+   "denomination": "30ch",
+   "id": "mxzs4tb7uhzgmh",
+   "notes": "Cancelled. Placed in the July 1979 set with the basketball 20ch, since both have the same emblem and red star; the August 1979 set also has a 30ch.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "조선우표 · DPRK · 30전 · 모스크바올림픽 1980 · MOSCOW 1980",
+   "setId": "mxyhvr26tc3rvi",
+   "spot": "A sprinter in yellow running from a huge torch flame with the Moscow '80 emblem",
+   "title": "Runner with the Olympic flame",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1979"
+  },
+  {
+   "at": 1798008997215,
+   "box": [
+    0.3636,
+    0.6715,
+    0.7202,
+    0.9855
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Western Sahara",
+   "denomination": "68 ptas",
+   "id": "mxzs4tb8gvhmfc",
+   "notes": "Unofficial label (Sahrawi Republic), not a real postage stamp. The cancel is likely printed.",
+   "photoId": "mxzs4taxug31hk",
+   "printed": "SAHARA OCC R.A.S.D · Correos 1995 · JUEGOS OLIMPICOS ATLANTA '96 · 68 PTAS",
+   "setId": "mxzs4tb04lj6bq",
+   "spot": "A hurdler in a red vest with the Olympic rings and a blue star",
+   "title": "Hurdles",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1995"
   }
  ],
  "photos": [
@@ -15928,6 +16725,20 @@
    "name": "photo-10.jpg",
    "phash": "",
    "size": 526185,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "6e02d97766cb48d57a14f012366828fc",
+   "at": 1798008997208,
+   "err": "",
+   "h": 1248,
+   "hash": "d74ff3a02bb4e61e1dc05ef1",
+   "id": "mxzs4taxug31hk",
+   "label": "",
+   "name": "photo-11.jpg",
+   "phash": "",
+   "size": 645345,
    "status": "done",
    "w": 1600
   }
