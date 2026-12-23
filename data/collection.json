@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798013035551,
+ "exportedAt": 1798013318906,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 87,
-  "stamps": 151,
-  "photos": 34
+  "sets": 92,
+  "stamps": 160,
+  "photos": 35
  },
  "sets": [
   {
@@ -12401,6 +12401,9 @@
    "year": "1980"
   },
   {
+   "apart": [
+    "mxzuosryvqn2xa"
+   ],
    "at": 1798008474325,
    "background": "Cambodia (then the People's Republic of Kampuchea) issued this set of seven on 25 October 1985 for the Italia '85 international stamp exhibition in Rome, each showing a painting from an Italian collection, plus a 6 riel miniature sheet. Yours are the 0.20 riel Michelangelo \"The Flood\" (Sistine Chapel), the 0.50 riel Parmigianino (Mazzola) \"Madonna of Saint Margaret\" and the 0.80 riel Domenichino \"Martyrdom of Saint Peter\". The paintings on the 1R to 3R values aren't named in the sources I could read.",
    "code": "KHM-1985-01",
@@ -16162,6 +16165,809 @@
     "Stamp exhibitions"
    ],
    "year": "1989"
+  },
+  {
+   "apart": [
+    "mxzrtlufb9psee"
+   ],
+   "at": 1798013288876,
+   "background": "Cambodia (then the People's Republic of Kampuchea) issued this set of seven on 13 June 1985 for the International Year of Music, each showing a painting of musicians, with a 6 riel miniature sheet. Yours are the 0.20, 0.50, 1, 1.50 and 2 riel stamps. It's a different issue from the 1985 Italia '85 paintings set.",
+   "code": "KHM-1985-02",
+   "country": "Cambodia",
+   "doubts": "StampWorld doesn't name the paintings.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 696–702, sheet 703"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cambodia"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "13 June 1985"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps and a 6R miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "International Year of Music: Paintings"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "6R miniature sheet (StampWorld 703)"
+    }
+   },
+   "id": "mxzuosryvqn2xa",
+   "key": "cambodia|1985|international year of music: paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 696",
+     "colour": "Multicoloured",
+     "denomination": "0.20R",
+     "design": "Musician playing a mandolin",
+     "have": true,
+     "spot": "A dancing figure in blue playing a lute, grey tones",
+     "stampIds": [
+      "mxzuoss3iybyyp"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 697",
+     "colour": "Multicoloured",
+     "denomination": "0.50R",
+     "design": "Angel musicians",
+     "have": true,
+     "spot": "A winged angel and a woman with a lute and cello",
+     "stampIds": [
+      "mxzuoss4sahtfc"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 698",
+     "colour": "Multicoloured",
+     "denomination": "0.80R",
+     "design": "Street musicians",
+     "have": true,
+     "spot": "Three masked musicians with an accordion in a stylised scene",
+     "stampIds": [
+      "mxzuoss5vldyc8"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 699",
+     "colour": "Multicoloured",
+     "denomination": "1R",
+     "design": "Orchestra",
+     "have": true,
+     "spot": "An orchestra with a bassoon player in front",
+     "stampIds": [
+      "mxzuoss6xmgzew"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 700",
+     "colour": "Multicoloured",
+     "denomination": "1.50R",
+     "design": "Violinists",
+     "have": true,
+     "spot": "A woman playing violin with another figure in warm tones",
+     "stampIds": [
+      "mxzuoss70c61wq"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 701",
+     "colour": "Multicoloured",
+     "denomination": "2R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 702",
+     "colour": "Multicoloured",
+     "denomination": "3R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "International Year of Music: Paintings",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798013288876,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 444.5,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 696–702 (13 June 1985).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "6R miniature sheet",
+     "m": 790.2,
+     "u": 147.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cambodia stamps of 1985 (International Year of Music)",
+      "url": "https://stampworld.com/en/stamps/Cambodia/Postage stamps/1980-1989?year=1985"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013288876,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cambodia stamps of 1985 (International Year of Music)",
+     "url": "https://stampworld.com/en/stamps/Cambodia/Postage stamps/1980-1989?year=1985"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "Music"
+   ],
+   "year": "1985"
+  },
+  {
+   "at": 1798013288876,
+   "background": "The USSR issued this set of three charity stamps on 22 August 1988 for the Soviet Culture Fund (Советский фонд культуры), each showing a Russian painting with a surcharge for the fund. Yours is the 10+5K, Zinaida Serebryakova's portrait of O. K. Lanceray (1910).",
+   "code": "USSR-1988-01",
+   "country": "USSR",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 5659–5661"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "A. Zharov"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "22 August 1988"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "3 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¾ × 12¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Soviet Culture Fund: Paintings"
+    }
+   },
+   "id": "mxzuosrzj923n1",
+   "key": "ussr|1988|soviet culture fund: paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5659",
+     "colour": "Multicoloured",
+     "denomination": "10+5K",
+     "design": "Z. E. Serebryakova, portrait of O. K. Lanceray, 1910",
+     "have": true,
+     "spot": "A woman with long black braids at a dressing table",
+     "stampIds": [
+      "mxzuoss88kt7j2"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5660",
+     "colour": "Multicoloured",
+     "denomination": "15+7K",
+     "design": "K. V. Lebedev, 1905",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5661",
+     "colour": "Multicoloured",
+     "denomination": "30+15K",
+     "design": "N. P. Bogdanov-Belsky",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Soviet Culture Fund: Paintings",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798013288876,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 147.9,
+     "u": 147.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 5659–5661 (22 August 1988).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: USSR, Painting 1988 (Soviet Culture Fund)",
+      "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5659//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013288876,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR, Painting 1988 (Soviet Culture Fund)",
+     "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5659//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1988"
+  },
+  {
+   "at": 1798013288876,
+   "background": "Hungary issued this single 1Ft stamp on 4 November 1980 for the 100th birthday of the painter Bertalan Pór (1880–1964), showing his self-portrait.",
+   "code": "HUN-1980-03",
+   "country": "Hungary",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3473"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "4 November 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "Single stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Centenary of the Birth of Bertalan Pór"
+    }
+   },
+   "id": "mxzuoss0qwt66c",
+   "key": "hungary|1980|centenary of the birth of bertalan pór",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3473",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Bertalan Pór, self-portrait",
+     "have": true,
+     "spot": "A young man in a white shirt against a blue ground",
+     "stampIds": [
+      "mxzuoss9dwwrzj"
+     ]
+    }
+   ],
+   "name": "Centenary of the Birth of Bertalan Pór",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798013288876,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 25,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld number 3473 (4 November 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Centenary of the Birth of Bertalan Pór 1980",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3473//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013288876,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Centenary of the Birth of Bertalan Pór 1980",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3473//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1980"
+  },
+  {
+   "at": 1798013288876,
+   "background": "Grenada issued this set of seven on 20 July 1976 for the 75th anniversary of the death of Henri de Toulouse-Lautrec, each showing one of his paintings. Yours is the ½c, a Moulin Rouge dance scene.",
+   "code": "GRD-1976-01",
+   "country": "Grenada",
+   "doubts": "StampWorld doesn't name the paintings.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 774–780"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Grenada"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 July 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "75th Anniversary of the Death of Toulouse-Lautrec"
+    }
+   },
+   "id": "mxzuoss1abb1rh",
+   "key": "grenada|1976|75th anniversary of the death of toulouse-lautrec",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 774",
+     "colour": "Multicoloured",
+     "denomination": "½c",
+     "design": "Toulouse-Lautrec, Moulin Rouge dancers",
+     "have": true,
+     "spot": "A dancer in a yellow frilled dress among a crowd",
+     "stampIds": [
+      "mxzuossat0twmq"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 775",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 776",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 777",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 778",
+     "colour": "Multicoloured",
+     "denomination": "40c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 779",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 780",
+     "colour": "Multicoloured",
+     "denomination": "$2",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "75th Anniversary of the Death of Toulouse-Lautrec",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798013288876,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 742.1,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 395.6,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 774–780 (20 July 1976).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Grenada, 75th Anniversary of the Death of Toulouse-Lautrec 1976",
+      "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0774"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013288876,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Grenada, 75th Anniversary of the Death of Toulouse-Lautrec 1976",
+     "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0774"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1976"
+  },
+  {
+   "at": 1798013288876,
+   "background": "This 14F Burundi airmail stamp shows a Nativity painting. It's placed provisionally in Burundi's 1970 Christmas airmail charity set of three (14+3F Velázquez, 26+3F Van Cleve, 40+3F Van der Weyden), the closest match found.",
+   "code": "BDI-1970-01",
+   "country": "Burundi",
+   "doubts": "Not confirmed: your stamp shows 14F and no +3 surcharge is clear, and the painting doesn't obviously match the Velázquez named in the catalogue. Burundi issued many airmail painting sets; check the stamp's small print or year.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "unsure",
+     "v": "StampWorld 686–688 (provisional)"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Burundi"
+    },
+    "issue_date": {
+     "c": "unsure",
+     "v": "14 December 1970"
+    },
+    "number_of_stamps": {
+     "c": "unsure",
+     "v": "3 stamps and a miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "unsure",
+     "v": "Airmail: Christmas 1970"
+    }
+   },
+   "id": "mxzuoss2ekw1po",
+   "key": "burundi|1970|airmail: christmas 1970 (provisional)",
+   "list": [
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 686",
+     "colour": "Multicoloured",
+     "denomination": "14F airmail",
+     "design": "Nativity",
+     "have": true,
+     "spot": "The Virgin standing beside the Child in a manger",
+     "stampIds": [
+      "mxzuossbzsjrkm"
+     ]
+    },
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 687",
+     "colour": "Multicoloured",
+     "denomination": "26+3F airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 688",
+     "colour": "Multicoloured",
+     "denomination": "40+3F airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Airmail: Christmas 1970 (provisional)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798013288876,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "low",
+    "full": {
+     "m": 270.8,
+     "u": 98.9
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "Provisional: priced as StampWorld 686–688 (14 December 1970).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "Miniature sheet of the three",
+     "m": 395.6,
+     "u": 395.6
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Burundi, Airmail Christmas 1970",
+      "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0686//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013288876,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Burundi, Airmail Christmas 1970",
+     "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0686//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "Christmas"
+   ],
+   "year": "1970"
   }
  ],
  "stamps": [
@@ -20212,6 +21018,231 @@
    "unclear": false,
    "used": "used",
    "year": "1989"
+  },
+  {
+   "at": 1798013288876,
+   "box": [
+    0.0109,
+    0.0216,
+    0.1924,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.20R",
+   "id": "mxzuoss3iybyyp",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "R.P. Kampuchea · postes 1985 · 0,20 Riel",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "A dancing figure in blue playing a lute, grey tones",
+   "title": "Musician playing a mandolin",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798013288877,
+   "box": [
+    0.2034,
+    0.0216,
+    0.4054,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.50R",
+   "id": "mxzuoss4sahtfc",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "R.P. Kampuchea · postes 1985 · 0,50 Riel",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "A winged angel and a woman with a lute and cello",
+   "title": "Angel musicians",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798013288878,
+   "box": [
+    0.4163,
+    0.0216,
+    0.596,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "1R",
+   "id": "mxzuoss5vldyc8",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "R.P. Kampuchea · postes 1985 · 1,00 Riel",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "Three masked musicians with an accordion in a stylised scene",
+   "title": "Street musicians",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798013288879,
+   "box": [
+    0.6069,
+    0.0216,
+    0.7898,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "1.50R",
+   "id": "mxzuoss6xmgzew",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "R.P. Kampuchea · postes 1985 · 1,50 Riels",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "An orchestra with a bassoon player in front",
+   "title": "Orchestra",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798013288880,
+   "box": [
+    0.8007,
+    0.0216,
+    0.9891,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "2R",
+   "id": "mxzuoss70c61wq",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "R.P. Kampuchea · postes 1985 · 2,00 Riels",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "A woman playing violin with another figure in warm tones",
+   "title": "Violinists",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798013288881,
+   "box": [
+    0.0109,
+    0.5108,
+    0.1861,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "10+5K",
+   "id": "mxzuoss88kt7j2",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "ПОЧТА СССР · 1988 · 10+5 КОП · СОВЕТСКИЙ ФОНД КУЛЬТУРЫ · З.Е. СЕРЕБРЯКОВА · ПОРТРЕТ О.К. ЛАНСЕРЕ. 1910 г.",
+   "setId": "mxzuosrzj923n1",
+   "spot": "A woman with long black braids at a dressing table",
+   "title": "Serebryakova, portrait of O. K. Lanceray",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798013288882,
+   "box": [
+    0.197,
+    0.5108,
+    0.3803,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzuoss9dwwrzj",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "MAGYAR POSTA · 1Ft · PÓR BERTALAN FESTŐMŰVÉSZ 1880–1964 · ÖNARCKÉP c. MŰVE",
+   "setId": "mxzuoss0qwt66c",
+   "spot": "A young man in a white shirt against a blue ground",
+   "title": "Bertalan Pór, self-portrait",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798013288883,
+   "box": [
+    0.3913,
+    0.5108,
+    0.5519,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Grenada",
+   "denomination": "½c",
+   "id": "mxzuossat0twmq",
+   "notes": "Cancelled.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "GRENADA · ½c · TOULOUSE-LAUTREC 75th ANNIVERSARY of DEATH",
+   "setId": "mxzuoss1abb1rh",
+   "spot": "A dancer in a yellow frilled dress among a crowd",
+   "title": "Toulouse-Lautrec, Moulin Rouge dancers",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1798013288884,
+   "box": [
+    0.5628,
+    0.5108,
+    0.7475,
+    0.9784
+   ],
+   "clarityIssue": "The set isn't confirmed. It's placed provisionally in Burundi's 1970 Christmas airmail set; the year and painter aren't printed clearly on the stamp.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Burundi",
+   "denomination": "14F",
+   "id": "mxzuossbzsjrkm",
+   "notes": "Cancelled. Set not confirmed.",
+   "photoId": "mxzuosrxzaxlz3",
+   "printed": "REPUBLIQUE DU BURUNDI · POSTE AERIENNE · 14F",
+   "setId": "mxzuoss2ekw1po",
+   "spot": "The Virgin standing beside the Child in a manger",
+   "title": "Nativity",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": "1970"
   }
  ],
  "photos": [
@@ -20688,6 +21719,20 @@
    "name": "photo-16.jpg",
    "phash": "",
    "size": 551825,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "e072a807f83095015c94582897f4b83b",
+   "at": 1798013288876,
+   "err": "",
+   "h": 809,
+   "hash": "75bdf14035e7b6acceae56e8",
+   "id": "mxzuosrxzaxlz3",
+   "label": "",
+   "name": "photo-17.jpg",
+   "phash": "",
+   "size": 608778,
    "status": "done",
    "w": 1600
   }
