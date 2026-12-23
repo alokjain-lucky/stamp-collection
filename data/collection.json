@@ -1,5 +1,5 @@
 {
- "exportedAt": 1798008541775,
+ "exportedAt": 1798008667259,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 68,
@@ -12378,7 +12378,7 @@
   },
   {
    "at": 1798008474325,
-   "background": "Kampuchea issued this set of seven on 25 October 1985 for the Italia '85 international stamp exhibition in Rome, each showing a painting from an Italian collection, plus a 6 riel miniature sheet. Yours are the 0.20 riel Michelangelo \"The Flood\" (Sistine Chapel), the 0.50 riel Parmigianino (Mazzola) \"Madonna of Saint Margaret\" and the 0.80 riel Domenichino \"Martyrdom of Saint Peter\". The paintings on the 1R to 3R values aren't named in the sources I could read.",
+   "background": "Cambodia (then the People's Republic of Kampuchea) issued this set of seven on 25 October 1985 for the Italia '85 international stamp exhibition in Rome, each showing a painting from an Italian collection, plus a 6 riel miniature sheet. Yours are the 0.20 riel Michelangelo \"The Flood\" (Sistine Chapel), the 0.50 riel Parmigianino (Mazzola) \"Madonna of Saint Margaret\" and the 0.80 riel Domenichino \"Martyrdom of Saint Peter\". The paintings on the 1R to 3R values aren't named in the sources I could read.",
    "code": "KHM-1985-01",
    "country": "Cambodia",
    "doubts": "The designs of the 1R, 1.50R, 2R and 3R aren't named in the sources I could read.",
@@ -12389,7 +12389,7 @@
     },
     "country": {
      "c": "confirmed",
-     "v": "Cambodia (People's Republic of Kampuchea)"
+     "v": "Cambodia"
     },
     "issue_date": {
      "c": "likely",
