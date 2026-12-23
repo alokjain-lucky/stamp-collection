@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798009723999,
+ "exportedAt": 1798010177667,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 79,
-  "stamps": 133,
-  "photos": 31
+  "sets": 86,
+  "stamps": 146,
+  "photos": 33
  },
  "sets": [
   {
@@ -7315,6 +7315,9 @@
    "id": "mxyfklbei4umc2"
   },
   {
+   "apart": [
+    "mxzst1noatkb4v"
+   ],
    "at": 1797927432159,
    "background": "Poland issued this 2.50 zł on 10 October 1981 for the International Henryk Wieniawski Violin Competition in Poznań. It shows Wieniawski's profile above the scroll of a violin, designed by S. Małecki.",
    "code": "POL-1981-01",
@@ -7796,7 +7799,8 @@
   },
   {
    "apart": [
-    "mxzonrmvj7zssd"
+    "mxzonrmvj7zssd",
+    "mxzst1nlj510xc"
    ],
    "at": 1797927432159,
    "background": "São Tomé and Príncipe issued this Christmas set (NATAL 89) on 23 December 1989: four 25 Db stamps with paintings by Rubens, and a 100 Db miniature sheet.",
@@ -10063,9 +10067,11 @@
      "colour": "Multicoloured",
      "denomination": "1 Ft",
      "design": "Károly Brocky, Venus and Cupid",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "have": true,
+     "spot": "Reclining Venus with Cupid in a dark landscape",
+     "stampIds": [
+      "mxzst1nrj5u4mc"
+     ]
     },
     {
      "c": "likely",
@@ -11030,6 +11036,9 @@
    "year": "1992"
   },
   {
+   "apart": [
+    "mxzst1npypyqsg"
+   ],
    "at": 1797931815711,
    "background": "Poland issued this set of six on 22 March 1982 for the 100th anniversary of the death of Ignacy Łukasiewicz (1822–1882), the pharmacist who invented the kerosene lamp. Five values show historic oil lamps; the 1 zł shows Łukasiewicz. Designed by W. Andrzejewski.",
    "code": "POL-1982-01",
@@ -12603,6 +12612,9 @@
    "year": "1985"
   },
   {
+   "apart": [
+    "mxzst1nm5pk4cv"
+   ],
    "at": 1798008997208,
    "background": "Hungary issued this set of seven on 15 May 1984 showing 10th-century metalwork from the age of the Hungarian Conquest (\"A honfoglalás kora\"), drawn by Attila Bánó. Yours are the 1Ft Rakamaz disc pair, the 1Ft sabretache plates from Szolnok-Strázsahalom and Galgóc, and the 2Ft Sárospatak disc pair.",
    "code": "HUN-1984-01",
@@ -14233,10 +14245,10 @@
     "mxybqohx6wl9w0"
    ],
    "at": 1798009690933,
-   "background": "Laos issued this set of seven on 26 October 1984 (\"L'Art Lao\") showing traditional carved and painted decorative motifs. Yours are the 3K leaf-scroll frieze and a triangular flower motif. It's a different issue from the 1984 Correggio set.",
+   "background": "Laos issued this set of seven on 26 October 1984 (\"L'Art Lao\") showing traditional carved and painted decorative motifs. Yours are the 0.50K naga serpent, the 1K carved finial, both 2K stamps (the flower motif and the green oval), and the 3K leaf-scroll frieze. It's a different issue from the 1984 Correggio set.",
    "code": "LAO-1984-02",
    "country": "Laos",
-   "doubts": "The value on the flower motif is partly under the postmark and reads like 6.00 or 8.00; the set has an 8K but no 6K, so it's placed on the 8K. Check the stamp to confirm.",
+   "doubts": "The big value on these stamps is in Lao numerals; the small Arabic value under it gives the real value. The set has two 2K stamps, and which is the flower motif and which the green oval is a guess.",
    "fields": {
     "catalogue_refs": {
      "c": "likely",
@@ -14271,40 +14283,48 @@
      "catalogue": "StampWorld 790",
      "colour": "Multicoloured",
      "denomination": "0.50K",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Naga serpent balustrade",
+     "have": true,
+     "spot": "A green and gold naga serpent on an orange step",
+     "stampIds": [
+      "mxzst1nxqklwlb"
+     ]
     },
     {
      "c": "likely",
      "catalogue": "StampWorld 791",
      "colour": "Multicoloured",
      "denomination": "1K",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Carved finial",
+     "have": true,
+     "spot": "A gilded carved finial with leaf decoration on orange",
+     "stampIds": [
+      "mxzst1ny7hglee"
+     ]
     },
     {
      "c": "likely",
      "catalogue": "StampWorld 792",
      "colour": "Multicoloured",
      "denomination": "2K",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Triangular flower motif",
+     "have": true,
+     "spot": "A triangle of green scrolls with red and yellow flowers",
+     "stampIds": [
+      "mxzsjoldzau13b"
+     ]
     },
     {
      "c": "likely",
      "catalogue": "StampWorld 793",
      "colour": "Multicoloured",
      "denomination": "2K",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Green oval with vine scrolls",
+     "have": true,
+     "spot": "An oval green panel of vine scrolls",
+     "stampIds": [
+      "mxzst1nzmlsj8r"
+     ]
     },
     {
      "c": "likely",
@@ -14333,12 +14353,10 @@
      "catalogue": "StampWorld 796",
      "colour": "Multicoloured",
      "denomination": "8K",
-     "design": "Triangular flower motif",
-     "have": true,
-     "spot": "A triangle of green scrolls with red and yellow flowers",
-     "stampIds": [
-      "mxzsjoldzau13b"
-     ]
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
     }
    ],
    "name": "Lao Art: Decorative Motifs",
@@ -14621,6 +14639,1332 @@
     "History"
    ],
    "year": "1976"
+  },
+  {
+   "at": 1798010127772,
+   "background": "North Korea issued this set of four on 20 March 1978 for the 400th anniversary of Peter Paul Rubens (the stamps are dated 1577–1640–1977), with miniature sheets. Yours is the 2 chon, a Rubens self-portrait.",
+   "code": "PRK-1978-01",
+   "country": "North Korea",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1761–1764, sheet 1765; the 2ch is Michel 1702"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 March 1978"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps and a 50ch miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "400th Birth Anniversary of Rubens"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "50ch miniature sheet (StampWorld 1765), and a sheet of the four stamps"
+    }
+   },
+   "id": "mxzst1njp4snwv",
+   "key": "north korea|1978|400th birth anniversary of rubens",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1761",
+     "colour": "Multicoloured",
+     "denomination": "2ch",
+     "design": "Rubens, self-portrait",
+     "have": true,
+     "spot": "Rubens in black with a white ruff, in a gilt frame",
+     "stampIds": [
+      "mxzst1nq4el0gn"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1762",
+     "colour": "Multicoloured",
+     "denomination": "5ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1763",
+     "colour": "Multicoloured",
+     "denomination": "40ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1764",
+     "colour": "Multicoloured",
+     "denomination": "50ch",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "400th Birth Anniversary of Rubens",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 519.4,
+     "u": 155.3
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 207.9,
+      "u": 25.9
+     },
+     {
+      "m": 259.7,
+      "u": 77.6
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1761–1764 (20 March 1978).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "50ch miniature sheet",
+     "m": 207.9,
+     "u": 156.2
+    },
+    "sources": [
+     {
+      "title": "StampWorld: North Korea, 400th Anniversary of the Birth of Rubens 1978",
+      "url": "https://www.stampworld.com/en/stamps/North-Korea/Postage stamps/?year=1978"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea, 400th Anniversary of the Birth of Rubens 1978",
+     "url": "https://www.stampworld.com/en/stamps/North-Korea/Postage stamps/?year=1978"
+    },
+    {
+     "title": "Allnumis: 2 Chon, Rubens",
+     "url": "https://www.allnumis.com/stamps-catalog/korea-north/art/2-chon-rubens-51213"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1978"
+  },
+  {
+   "at": 1798010127772,
+   "background": "Hungary issued this set of seven on 2 June 1970 showing paintings from Hungarian museums, with a separate 10Ft miniature sheet. Yours is the 1Ft, Pierre Mignard's \"Clio\".",
+   "code": "HUN-1970-01",
+   "country": "Hungary",
+   "doubts": "StampWorld names only some of the paintings.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2609–2615; the 1Ft is 2611"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "2 June 1970"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Paintings 1970"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "10Ft miniature sheet (StampWorld 2616), issued separately"
+    }
+   },
+   "id": "mxzst1nk2j90gb",
+   "key": "hungary|1970|paintings 1970",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2609",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2610",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2611",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Pierre Mignard, Clio",
+     "have": true,
+     "spot": "The muse Clio in red robes holding a book",
+     "stampIds": [
+      "mxzst1nslucs01"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2612",
+     "colour": "Multicoloured",
+     "denomination": "1.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2613",
+     "colour": "Multicoloured",
+     "denomination": "2.50Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2614",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2615",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Paintings 1970",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 371.5,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2609–2615 (2 June 1970).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Paintings 1970",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2609//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Paintings 1970",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2609//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1970"
+  },
+  {
+   "apart": [
+    "mxyfklbi5puv28"
+   ],
+   "at": 1798010127772,
+   "background": "São Tomé and Príncipe issued this set of nine on 15 December 1990 showing paintings by famous painters, with a 50 dobras miniature sheet. Yours is a 10 dobras with Picasso's \"La Toilette\" (1906).",
+   "code": "STP-1990-01",
+   "country": "São Tomé and Príncipe",
+   "doubts": "StampWorld doesn't name the paintings, and five of the values are 10 Db, so which one yours is is a guess.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1232–1240, sheet 1241"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "São Tomé and Príncipe"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 December 1990"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "9 stamps and a 50 Db miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13¾ × 14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Paintings and Anniversaries of Famous Painters"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "50 Db miniature sheet (StampWorld 1241)"
+    }
+   },
+   "id": "mxzst1nlj510xc",
+   "key": "são tomé and príncipe|1990|paintings and anniversaries of famous painters",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1232",
+     "colour": "Multicoloured",
+     "denomination": "Db 10",
+     "design": "Picasso, La Toilette",
+     "have": true,
+     "spot": "A nude woman fixing her hair beside a woman in blue holding a mirror",
+     "stampIds": [
+      "mxzst1ntf3ki6y"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1233",
+     "colour": "Multicoloured",
+     "denomination": "Db 10",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1234",
+     "colour": "Multicoloured",
+     "denomination": "Db 10",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1235",
+     "colour": "Multicoloured",
+     "denomination": "Db 10",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1236",
+     "colour": "Multicoloured",
+     "denomination": "Db 10",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1237",
+     "colour": "Multicoloured",
+     "denomination": "Db 20",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1238",
+     "colour": "Multicoloured",
+     "denomination": "Db 20",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1239",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1240",
+     "colour": "Multicoloured",
+     "denomination": "Db 25",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Paintings and Anniversaries of Famous Painters",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 1383.5,
+     "u": 1061
+    },
+    "items": [
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     },
+     {
+      "m": 197.8,
+      "u": 147.9
+     },
+     {
+      "m": 197.8,
+      "u": 147.9
+     },
+     {
+      "m": 246.8,
+      "u": 197.8
+     },
+     {
+      "m": 246.8,
+      "u": 197.8
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1232–1240 (15 December 1990).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "50 Db miniature sheet",
+     "m": 790.2,
+     "u": 790.2
+    },
+    "sources": [
+     {
+      "title": "StampWorld: São Tomé and Príncipe stamps of 1990",
+      "url": "https://stampworld.com/en_US/stamps/Sao-Tome-And-Principe/Postage stamps/1990-1999?year=1990"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: São Tomé and Príncipe stamps of 1990",
+     "url": "https://stampworld.com/en_US/stamps/Sao-Tome-And-Principe/Postage stamps/1990-1999?year=1990"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1990"
+  },
+  {
+   "apart": [
+    "mxzs4tay3qxjdc"
+   ],
+   "at": 1798010127772,
+   "background": "Hungary issued this set of seven on 21 December 1984 showing ritual silver from the Jewish Museum in Budapest, designed by György Lengyel. Yours are the 1Ft Torah crown with rimonim (Buda, early 19th century), the 1Ft goblet from Moscow (19th century) and the 2Ft Elijah goblet from Warsaw (19th century).",
+   "code": "HUN-1984-02",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't say which 1Ft shows which piece. The value on the Moscow goblet is under the postmark but a faint 1Ft shows.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3741–3747"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "György Lengyel (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "21 December 1984"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Jewish Art: Jewish Museum, Budapest"
+    }
+   },
+   "id": "mxzst1nm5pk4cv",
+   "key": "hungary|1984|jewish art: jewish museum, budapest",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3741",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Torah crown with rimonim, Buda, early 19th century",
+     "have": true,
+     "spot": "A silver Torah crown with two finials on pink",
+     "stampIds": [
+      "mxzst1nucxhkat"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3742",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Goblet, Moscow, 19th century",
+     "have": true,
+     "spot": "A tall silver beaker with relief figures on blue",
+     "stampIds": [
+      "mxzst1nv9o1env"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3743",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Elijah goblet, Warsaw, 19th century",
+     "have": true,
+     "spot": "A silver goblet with lobed bowl on pink",
+     "stampIds": [
+      "mxzst1nw7mxodi"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3744",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3745",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3746",
+     "colour": "Multicoloured",
+     "denomination": "6Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3747",
+     "colour": "Multicoloured",
+     "denomination": "8Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Jewish Art: Jewish Museum, Budapest",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 336.4,
+     "u": 181.1
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 51.8,
+      "u": 25.9
+     },
+     {
+      "m": 77.6,
+      "u": 25.9
+     },
+     {
+      "m": 103.5,
+      "u": 25.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3741–3747 (21 December 1984).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Jewish Art 1984",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3741//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Jewish Art 1984",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3741//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Religion"
+   ],
+   "year": "1984"
+  },
+  {
+   "at": 1798010127772,
+   "background": "Burkina Faso issued this set of four on 27 July 1985 (\"Artisanat Burkinabè\") showing local handicrafts; the 120F is airmail. Yours is the 10F, a Tikaré pottery storage jar.",
+   "code": "BFA-1985-01",
+   "country": "Burkina Faso",
+   "doubts": "StampWorld doesn't describe the other designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 82–85"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Burkina Faso"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "27 July 1985"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps (120F airmail)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Burkinabè Handicrafts"
+    }
+   },
+   "id": "mxzst1nnzoft0f",
+   "key": "burkina faso|1985|burkinabè handicrafts",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 82",
+     "colour": "Multicoloured",
+     "denomination": "10F",
+     "design": "Tikaré pottery jar",
+     "have": true,
+     "spot": "A brown clay jar with figures in relief on pink",
+     "stampIds": [
+      "mxzst1o0tu0d95"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 83",
+     "colour": "Multicoloured",
+     "denomination": "40F",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 84",
+     "colour": "Multicoloured",
+     "denomination": "90F",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 85",
+     "colour": "Multicoloured",
+     "denomination": "120F airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Burkinabè Handicrafts",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 394.6,
+     "u": 147.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 82–85 (27 July 1985).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Burkina Faso, Handicrafts 1985",
+      "url": "https://www.stampworld.com/stamps/Burkina-Faso/Postage-stamps/g0082//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Burkina Faso, Handicrafts 1985",
+     "url": "https://www.stampworld.com/stamps/Burkina-Faso/Postage-stamps/g0082//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Folk art"
+   ],
+   "year": "1985"
+  },
+  {
+   "apart": [
+    "mxyfklbffydrjr"
+   ],
+   "at": 1798010127772,
+   "background": "Poland issued this set of six on 15 June 1981 showing Polish faience and porcelain, designed by H. Matuszewska and K. Tarkowska. Yours is the 5 zł, a Nieborów faience plate (1880–1890) with a portrait of King John III Sobieski.",
+   "code": "POL-1981-02",
+   "country": "Poland",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2740–2745"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "H. Matuszewska and K. Tarkowska"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 June 1981"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Polish Ceramics (1st series)"
+    }
+   },
+   "id": "mxzst1noatkb4v",
+   "key": "poland|1981|polish ceramics (1st series)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2740",
+     "colour": "Multicoloured",
+     "denomination": "1 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2741",
+     "colour": "Multicoloured",
+     "denomination": "2 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2742",
+     "colour": "Multicoloured",
+     "denomination": "2.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2743",
+     "colour": "Multicoloured",
+     "denomination": "5 zł",
+     "design": "Nieborów faience plate, 1880–1890",
+     "have": true,
+     "spot": "A blue faience plate with a portrait of King John III Sobieski",
+     "stampIds": [
+      "mxzst1o1av2ool"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2744",
+     "colour": "Multicoloured",
+     "denomination": "6.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2745",
+     "colour": "Multicoloured",
+     "denomination": "8.40 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Polish Ceramics (1st series)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2740–2745 (15 June 1981).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Poland, Polish China and Ceramics 1981",
+      "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2740//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, Polish China and Ceramics 1981",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2740//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Ceramics"
+   ],
+   "year": "1981"
+  },
+  {
+   "apart": [
+    "mxyi6joht2nll9"
+   ],
+   "at": 1798010127772,
+   "background": "Poland issued this set of six on 20 January 1982, the second series of Polish faience and porcelain, designed by H. Matuszewska and K. Tarkowska. Yours is the 6 zł, an 1844 porcelain tray.",
+   "code": "POL-1982-02",
+   "country": "Poland",
+   "doubts": "The factory name at the top of your 6 zł is too faint to read.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2794–2799"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "H. Matuszewska and K. Tarkowska"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 January 1982"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Polish Ceramics (2nd series)"
+    }
+   },
+   "id": "mxzst1npypyqsg",
+   "key": "poland|1982|polish ceramics (2nd series)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2794",
+     "colour": "Multicoloured",
+     "denomination": "1 zł",
+     "design": "Faience plate, about 1890",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2795",
+     "colour": "Multicoloured",
+     "denomination": "2 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2796",
+     "colour": "Multicoloured",
+     "denomination": "2.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2797",
+     "colour": "Multicoloured",
+     "denomination": "6 zł",
+     "design": "Porcelain tray, 1844",
+     "have": true,
+     "spot": "A white porcelain tray with a curled handle on crimson",
+     "stampIds": [
+      "mxzst1o2nfi2m8"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2798",
+     "colour": "Multicoloured",
+     "denomination": "8 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2799",
+     "colour": "Multicoloured",
+     "denomination": "10.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Polish Ceramics (2nd series)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798010127772,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2794–2799 (20 January 1982).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Poland, Polish China and Ceramics 1982",
+      "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2794"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798010127772,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, Polish China and Ceramics 1982",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2794"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Ceramics"
+   ],
+   "year": "1982"
   }
  ],
  "stamps": [
@@ -18155,20 +19499,20 @@
     0.687,
     0.657
    ],
-   "clarityIssue": "The value is partly under the postmark and reads like 6.00 or 8.00. The set has an 8K but no 6K, so it's placed on the 8K.",
+   "clarityIssue": "",
    "colour": "Multicoloured",
-   "conf": "low",
+   "conf": "medium",
    "country": "Laos",
-   "denomination": "8K",
+   "denomination": "2K",
    "id": "mxzsjoldzau13b",
-   "notes": "Cancelled (Vientiane). Value partly hidden by the postmark.",
+   "notes": "Cancelled (Vientiane). The big value is in Lao numerals (looks like 6.00 but means 2.00); placed on the 2K. Which of the two 2K stamps this is is a guess.",
    "photoId": "mxzsjol2j0nj7i",
    "printed": "POSTES LAO · 1984 · L'Art Lao",
    "setId": "mxzsjol51udy5y",
    "spot": "A triangle of green scrolls with red and yellow flowers",
    "title": "Triangular flower motif",
    "type": "stamp",
-   "unclear": true,
+   "unclear": false,
    "used": "used",
    "year": "1984"
   },
@@ -18221,6 +19565,331 @@
    "unclear": false,
    "used": "used",
    "year": "1976"
+  },
+  {
+   "at": 1798010127772,
+   "box": [
+    0.0102,
+    0.0216,
+    0.1528,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "2ch",
+   "id": "mxzst1nq4el0gn",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "조선우표 · DPRK · 2전 · P.P. RUBENS 1577–1640–1977 · 400",
+   "setId": "mxzst1njp4snwv",
+   "spot": "Rubens in black with a white ruff, in a gilt frame",
+   "title": "Rubens, self-portrait",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1978"
+  },
+  {
+   "at": 1798010127773,
+   "box": [
+    0.163,
+    0.0216,
+    0.4511,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1 Ft",
+   "id": "mxzst1nrj5u4mc",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "MAGYAR POSTA · 1Ft · BROCKY KÁROLY: VÉNUSZ ÉS ÁMOR · 1974",
+   "setId": "mxyhvr2cdoe2ki",
+   "spot": "Reclining Venus with Cupid in a dark landscape",
+   "title": "Károly Brocky, Venus and Cupid",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1974"
+  },
+  {
+   "at": 1798010127774,
+   "box": [
+    0.4614,
+    0.0216,
+    0.6376,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzst1nslucs01",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "MAGYAR POSTA · 1Ft · PIERRE MIGNARD: KLIO",
+   "setId": "mxzst1nk2j90gb",
+   "spot": "The muse Clio in red robes holding a book",
+   "title": "Pierre Mignard, Clio",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1970"
+  },
+  {
+   "at": 1798010127775,
+   "box": [
+    0.6479,
+    0.0216,
+    0.8028,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "São Tomé and Príncipe",
+   "denomination": "Db 10",
+   "id": "mxzst1ntf3ki6y",
+   "notes": "Cancelled. Which of the five 10 Db stamps this is is a guess.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "S. TOMÉ E PRÍNCIPE · Db 10 · PICASSO · 1990",
+   "setId": "mxzst1nlj510xc",
+   "spot": "A nude woman fixing her hair beside a woman in blue holding a mirror",
+   "title": "Picasso, La Toilette",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798010127776,
+   "box": [
+    0.8131,
+    0.0216,
+    0.9898,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzst1nucxhkat",
+   "notes": "Cancelled (1991). Which of the two 1Ft stamps this is is a guess.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "MAGYAR POSTA · 1Ft · TÓRAKORONA RIMONOKKAL, BUDA, XIX. sz. eleje · 1984 · LENGYEL GY.",
+   "setId": "mxzst1nm5pk4cv",
+   "spot": "A silver Torah crown with two finials on pink",
+   "title": "Torah crown with rimonim, Buda, early 19th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127777,
+   "box": [
+    0.0102,
+    0.5108,
+    0.1848,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzst1nv9o1env",
+   "notes": "Cancelled (1991). The value is under the postmark but a faint 1Ft shows. Which of the two 1Ft stamps this is is a guess.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "MAGYAR POSTA · 1Ft · SERLEG, MOSZKVA, XIX. sz. · 1984",
+   "setId": "mxzst1nm5pk4cv",
+   "spot": "A tall silver beaker with relief figures on blue",
+   "title": "Goblet, Moscow, 19th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127778,
+   "box": [
+    0.195,
+    0.5108,
+    0.3688,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "mxzst1nw7mxodi",
+   "notes": "Cancelled. Which of the two 2Ft stamps this is is a guess.",
+   "photoId": "mxzst1nhe3makj",
+   "printed": "MAGYAR POSTA · 2Ft · ILLÉS-SERLEG, VARSÓ, XIX. sz. · 1984 · LENGYEL GY.",
+   "setId": "mxzst1nm5pk4cv",
+   "spot": "A silver goblet with lobed bowl on pink",
+   "title": "Elijah goblet, Warsaw, 19th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127779,
+   "box": [
+    0.011,
+    0.0216,
+    0.2023,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "0.50K",
+   "id": "mxzst1nxqklwlb",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "POSTES LAO · 0.50K · 1984 · L'Art Lao",
+   "setId": "mxzsjol51udy5y",
+   "spot": "A green and gold naga serpent on an orange step",
+   "title": "Naga serpent balustrade",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127780,
+   "box": [
+    0.2133,
+    0.0216,
+    0.3963,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "1K",
+   "id": "mxzst1ny7hglee",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "POSTES LAO · 1.00K · 1984 · L'Art Lao",
+   "setId": "mxzsjol51udy5y",
+   "spot": "A gilded carved finial with leaf decoration on orange",
+   "title": "Carved finial",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127781,
+   "box": [
+    0.4073,
+    0.0216,
+    0.6041,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Laos",
+   "denomination": "2K",
+   "id": "mxzst1nzmlsj8r",
+   "notes": "Cancelled (Vientiane). Which of the two 2K stamps this is is a guess.",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "POSTES LAO · 2.00K · 1984 · L'Art Lao",
+   "setId": "mxzsjol51udy5y",
+   "spot": "An oval green panel of vine scrolls",
+   "title": "Green oval with vine scrolls",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798010127782,
+   "box": [
+    0.6151,
+    0.0216,
+    0.7904,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Burkina Faso",
+   "denomination": "10F",
+   "id": "mxzst1o0tu0d95",
+   "notes": "Cancelled (Ouagadougou).",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "BURKINA FASO · POSTES · 10f · 1985 · ARTISANAT BURKINABÈ · POTERIE MEUBLE (TIKARÉ)",
+   "setId": "mxzst1nnzoft0f",
+   "spot": "A brown clay jar with figures in relief on pink",
+   "title": "Tikaré pottery jar",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798010127783,
+   "box": [
+    0.8014,
+    0.0216,
+    0.989,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "5 zł",
+   "id": "mxzst1o1av2ool",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "POLSKA · ZŁ 5,00 · NIEBORÓW 1880–1890 · FAJANS",
+   "setId": "mxzst1noatkb4v",
+   "spot": "A blue faience plate with a portrait of King John III Sobieski",
+   "title": "Nieborów faience plate, 1880–1890",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1981"
+  },
+  {
+   "at": 1798010127784,
+   "box": [
+    0.011,
+    0.5108,
+    0.1968,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "6 zł",
+   "id": "mxzst1o2nfi2m8",
+   "notes": "Cancelled.",
+   "photoId": "mxzst1ni2yf1gw",
+   "printed": "POLSKA · ZŁ 6,00 · 1844 · PORCELANA · PWPW 82",
+   "setId": "mxzst1npypyqsg",
+   "spot": "A white porcelain tray with a curled handle on crimson",
+   "title": "Porcelain tray, 1844",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1982"
   }
  ],
  "photos": [
@@ -18655,6 +20324,34 @@
    "name": "photo-13.jpg",
    "phash": "",
    "size": 721323,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "717b010dfb74358a8a991b4db9b3c92b",
+   "at": 1798010127772,
+   "err": "",
+   "h": 759,
+   "hash": "cf60106b6bbbdb4164c93ded",
+   "id": "mxzst1nhe3makj",
+   "label": "",
+   "name": "photo-14.jpg",
+   "phash": "",
+   "size": 498769,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "193e03fdab1f8b9f4625af1a690c20a2",
+   "at": 1798010127772,
+   "err": "",
+   "h": 816,
+   "hash": "505caeed486defb681b1cc03",
+   "id": "mxzst1ni2yf1gw",
+   "label": "",
+   "name": "photo-15.jpg",
+   "phash": "",
+   "size": 639408,
    "status": "done",
    "w": 1600
   }
