@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798009032038,
+ "exportedAt": 1798009335972,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 71,
-  "stamps": 115,
-  "photos": 29
+  "sets": 75,
+  "stamps": 124,
+  "photos": 30
  },
  "sets": [
   {
@@ -4451,6 +4451,9 @@
    "year": "1984"
   },
   {
+   "apart": [
+    "mxzsba2zptbt1i"
+   ],
    "at": 1797926571524,
    "background": "Issued on 20 April 1984 by the People's Republic of Kampuchea (the stamp reads REPUBLIQUE POPULAIRE DU KAMPUCHEA) for the Los Angeles Olympics, a set of seven with a 6R miniature sheet.",
    "code": "KHM-1984-01",
@@ -13183,6 +13186,686 @@
     "Athletics"
    ],
    "year": "1995"
+  },
+  {
+   "at": 1798009298886,
+   "background": "Bulgaria issued this set of four on 6 December 1991 for 100 years of basketball (\"100 години баскетбол\"), each showing a ball and net with coloured streamers. Yours are the 43 st, 62 st and 90 st; only the 1 lev is missing.",
+   "code": "BGR-1991-01",
+   "country": "Bulgaria",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3954–3957"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Bulgaria"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "6 December 1991"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13¼"
+    },
+    "print_run": {
+     "c": "likely",
+     "v": "520,000 each for 43, 62 and 90 st; 120,000 for the 1 lev"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Centenary of Basketball"
+    }
+   },
+   "id": "mxzsba2wp2jr4d",
+   "key": "bulgaria|1991|centenary of basketball",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3954",
+     "colour": "Multicoloured",
+     "denomination": "43 st",
+     "design": "Ball and net, blue",
+     "have": true,
+     "spot": "A basketball over a white net with streamers on blue",
+     "stampIds": [
+      "mxzsba304vm7yh"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3955",
+     "colour": "Multicoloured",
+     "denomination": "62 st",
+     "design": "Ball and net, green",
+     "have": true,
+     "spot": "A basketball over a white net with streamers on green",
+     "stampIds": [
+      "mxzsba31fcdu8p"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3956",
+     "colour": "Multicoloured",
+     "denomination": "90 st",
+     "design": "Ball and net, ochre",
+     "have": true,
+     "spot": "A basketball falling through a white net on ochre",
+     "stampIds": [
+      "mxzsba324azkfw"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3957",
+     "colour": "Multicoloured",
+     "denomination": "1 lev",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Centenary of Basketball",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009298886,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 147.9,
+     "u": 99.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3954–3957 (6 December 1991).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Bulgaria, The 100th Anniversary of Basketball 1991",
+      "url": "https://www.stampworld.com/stamps/Bulgaria/Postage-stamps/g3954//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009298886,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Bulgaria, The 100th Anniversary of Basketball 1991",
+     "url": "https://www.stampworld.com/stamps/Bulgaria/Postage-stamps/g3954//"
+    }
+   ],
+   "themes": [
+    "Sport",
+    "Basketball"
+   ],
+   "year": "1991"
+  },
+  {
+   "at": 1798009298886,
+   "background": "Hungary issued this set of four on 14 December 1990 showing old clocks from Hungarian museums, designed by László Dudás. Yours are the 3Ft book-shaped table clock by M. Wolff and M. Fenich (Nagyszeben, 1576), the 5Ft tower clock by Schmidt (Kassa, 1643) and the 5Ft mantel clock by J. M. Welz (Kismarton, 1790). Only the 10Ft is missing.",
+   "code": "HUN-1990-01",
+   "country": "Hungary",
+   "doubts": "The catalogue doesn't say which 5Ft shows which clock; I've placed them in date order.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4143–4146"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "confirmed",
+     "v": "László Dudás (name printed on the stamp)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "14 December 1990"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Old Clocks"
+    }
+   },
+   "id": "mxzsba2xs5nznn",
+   "key": "hungary|1990|old clocks",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4143",
+     "colour": "Multicoloured",
+     "denomination": "3Ft",
+     "design": "Book-shaped table clock, M. Wolff and M. Fenich, Nagyszeben 1576",
+     "have": true,
+     "spot": "A gilt box-shaped clock with a round dial",
+     "stampIds": [
+      "mxzsba34nda2dp"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4144",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "Tower clock, Schmidt, Kassa 1643",
+     "have": true,
+     "spot": "A tall gilt tower clock with several dials",
+     "stampIds": [
+      "mxzsba354faub2"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4145",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "Mantel clock, J. M. Welz, Kismarton 1790",
+     "have": true,
+     "spot": "A gilt mantel clock with black columns and figures",
+     "stampIds": [
+      "mxzsba3605akwj"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4146",
+     "colour": "Multicoloured",
+     "denomination": "10Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Old Clocks",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009298886,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 221.8,
+     "u": 123.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4143–4146 (14 December 1990).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Old Clocks 1990",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g4143//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009298886,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Old Clocks 1990",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g4143//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Clocks"
+   ],
+   "year": "1990"
+  },
+  {
+   "at": 1798009298886,
+   "background": "The USSR issued this set of four on 8 February 1989 showing Russian samovars from the 18th and 19th centuries. Yours are the 10K barrel samovar (early 19th century) and the 20K \"Kabachok\" samovar (1830s–1840s).",
+   "code": "USSR-1989-01",
+   "country": "USSR",
+   "doubts": "StampWorld's design notes for the 10K and 20K differ a little from the captions printed on your stamps; the stamps' own captions are used here.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 5723–5726"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "8 February 1989"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Russian Samovars"
+    }
+   },
+   "id": "mxzsba2y0euzax",
+   "key": "ussr|1989|russian samovars",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5723",
+     "colour": "Multicoloured",
+     "denomination": "5K",
+     "design": "Samovar, 18th century",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5724",
+     "colour": "Multicoloured",
+     "denomination": "10K",
+     "design": "Barrel samovar, early 19th century",
+     "have": true,
+     "spot": "A ribbed barrel-shaped brass samovar",
+     "stampIds": [
+      "mxzsba37r0139m"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5725",
+     "colour": "Multicoloured",
+     "denomination": "20K",
+     "design": "\"Kabachok\" samovar, 1830s–1840s",
+     "have": true,
+     "spot": "A brass samovar on curved legs",
+     "stampIds": [
+      "mxzsba38t6k07q"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5726",
+     "colour": "Multicoloured",
+     "denomination": "30K",
+     "design": "Malikov's factory, 1840–1850",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Russian Samovars",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009298886,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 123.8,
+     "u": 123.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 5723–5726 (8 February 1989).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: USSR, Russian Samovars 1989",
+      "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5723//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009298886,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR, Russian Samovars 1989",
+     "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5723//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Folk art"
+   ],
+   "year": "1989"
+  },
+  {
+   "apart": [
+    "mxyf258zm3csmy"
+   ],
+   "at": 1798009298886,
+   "background": "Cambodia (then the People's Republic of Kampuchea) issued this set of seven on 20 January 1983 ahead of the Los Angeles Olympics, with a 6 riel miniature sheet. Yours is the 1.50 riel relay race, two runners passing the baton. It's a different issue from the April 1984 Los Angeles set.",
+   "code": "KHM-1983-01",
+   "country": "Cambodia",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 467–473, sheet 474"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cambodia"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 January 1983"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps and a 6R miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Los Angeles 1984 (1983 issue)"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "6R miniature sheet (92 × 64 mm)"
+    }
+   },
+   "id": "mxzsba2zptbt1i",
+   "key": "cambodia|1983|olympic games los angeles 1984 (1983 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 467",
+     "colour": "Multicoloured",
+     "denomination": "0.20R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 468",
+     "colour": "Multicoloured",
+     "denomination": "0.50R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 469",
+     "colour": "Multicoloured",
+     "denomination": "0.80R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 470",
+     "colour": "Multicoloured",
+     "denomination": "1R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 471",
+     "colour": "Multicoloured",
+     "denomination": "1.50R",
+     "design": "Relay race",
+     "have": true,
+     "spot": "Two runners passing a baton, Olympic rings top left",
+     "stampIds": [
+      "mxzsba335cbq99"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 472",
+     "colour": "Multicoloured",
+     "denomination": "2R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 473",
+     "colour": "Multicoloured",
+     "denomination": "3R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Los Angeles 1984 (1983 issue)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798009298886,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 690.4,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 246.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 467–473 (20 January 1983).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "6R miniature sheet",
+     "m": 593.3,
+     "u": 98.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cambodia, Olympic Games Los Angeles 1984 (1983 issue)",
+      "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g0467//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798009298886,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cambodia, Olympic Games Los Angeles 1984 (1983 issue)",
+     "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g0467//"
+    }
+   ],
+   "themes": [
+    "Olympics",
+    "Sport",
+    "Athletics"
+   ],
+   "year": "1983"
   }
  ],
  "stamps": [
@@ -16333,6 +17016,231 @@
    "unclear": false,
    "used": "used",
    "year": "1995"
+  },
+  {
+   "at": 1798009298886,
+   "box": [
+    0.0095,
+    0.0216,
+    0.1681,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "43 st",
+   "id": "mxzsba304vm7yh",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "БЪЛГАРИЯ BULGARIA · 43 ст · ПОЩА · 100 години баскетбол",
+   "setId": "mxzsba2wp2jr4d",
+   "spot": "A basketball over a white net with streamers on blue",
+   "title": "Ball and net, blue",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
+  },
+  {
+   "at": 1798009298887,
+   "box": [
+    0.1776,
+    0.0216,
+    0.3349,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "62 st",
+   "id": "mxzsba31fcdu8p",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "БЪЛГАРИЯ BULGARIA · 62 ст · ПОЩА · 100 години баскетбол",
+   "setId": "mxzsba2wp2jr4d",
+   "spot": "A basketball over a white net with streamers on green",
+   "title": "Ball and net, green",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
+  },
+  {
+   "at": 1798009298888,
+   "box": [
+    0.3444,
+    0.0216,
+    0.5022,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bulgaria",
+   "denomination": "90 st",
+   "id": "mxzsba324azkfw",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "БЪЛГАРИЯ BULGARIA · 90 ст · ПОЩА · 100 години баскетбол",
+   "setId": "mxzsba2wp2jr4d",
+   "spot": "A basketball falling through a white net on ochre",
+   "title": "Ball and net, ochre",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
+  },
+  {
+   "at": 1798009298889,
+   "box": [
+    0.5117,
+    0.0216,
+    0.8212,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "1.50R",
+   "id": "mxzsba335cbq99",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · 1,50 RIEL · POSTES · LOS ANGELES 1984 · 1983",
+   "setId": "mxzsba2zptbt1i",
+   "spot": "Two runners passing a baton, Olympic rings top left",
+   "title": "Relay race",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798009298890,
+   "box": [
+    0.8308,
+    0.0216,
+    0.9905,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "3Ft",
+   "id": "mxzsba34nda2dp",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "Magyar Posta · 3Ft · M. WOLFF–M. FENICH, NAGYSZEBEN, 1576 · IPARMŰVÉSZETI MÚZEUM, BUDAPEST · 1990 · DUDÁS L.",
+   "setId": "mxzsba2xs5nznn",
+   "spot": "A gilt box-shaped clock with a round dial",
+   "title": "Book-shaped table clock, M. Wolff and M. Fenich, Nagyszeben 1576",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798009298891,
+   "box": [
+    0.0095,
+    0.5108,
+    0.1716,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "5Ft",
+   "id": "mxzsba354faub2",
+   "notes": "Cancelled. Which of the two 5Ft stamps this is is a guess.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "Magyar Posta · 5Ft · SCHMIDT, KASSA, 1643 · IPARMŰVÉSZETI MÚZEUM, BUDAPEST · 1990 · DUDÁS L.",
+   "setId": "mxzsba2xs5nznn",
+   "spot": "A tall gilt tower clock with several dials",
+   "title": "Tower clock, Schmidt, Kassa 1643",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798009298892,
+   "box": [
+    0.1811,
+    0.5108,
+    0.3353,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Hungary",
+   "denomination": "5Ft",
+   "id": "mxzsba3605akwj",
+   "notes": "Cancelled (Budapest). The value is mostly under the postmark but reads 5Ft. Which of the two 5Ft stamps this is is a guess.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "Magyar Posta · 5Ft · J. M. WELZ, KISMARTON, 1790 · LISZT FERENC MÚZEUM, SOPRON · 1990 · DUDÁS L.",
+   "setId": "mxzsba2xs5nznn",
+   "spot": "A gilt mantel clock with black columns and figures",
+   "title": "Mantel clock, J. M. Welz, Kismarton 1790",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798009298893,
+   "box": [
+    0.3448,
+    0.5108,
+    0.4966,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "10K",
+   "id": "mxzsba37r0139m",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "ПОЧТА СССР · 10К · 1989 · Самовар-бочонок. Начало XIX в.",
+   "setId": "mxzsba2y0euzax",
+   "spot": "A ribbed barrel-shaped brass samovar",
+   "title": "Barrel samovar, early 19th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1798009298894,
+   "box": [
+    0.5061,
+    0.5108,
+    0.6829,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "20K",
+   "id": "mxzsba38t6k07q",
+   "notes": "Cancelled.",
+   "photoId": "mxzsba2vg1m3m0",
+   "printed": "ПОЧТА СССР · 20К · 1989 · Самовар «Кабачок». 1830–1840-е гг.",
+   "setId": "mxzsba2y0euzax",
+   "spot": "A brass samovar on curved legs",
+   "title": "\"Kabachok\" samovar, 1830s–1840s",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
   }
  ],
  "photos": [
@@ -16739,6 +17647,20 @@
    "name": "photo-11.jpg",
    "phash": "",
    "size": 645345,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "b69dc530975304eec712074dc075baae",
+   "at": 1798009298886,
+   "err": "",
+   "h": 705,
+   "hash": "2a4bd686fb882e5cdbcfb10c",
+   "id": "mxzsba2vg1m3m0",
+   "label": "",
+   "name": "photo-12.jpg",
+   "phash": "",
+   "size": 676272,
    "status": "done",
    "w": 1600
   }
