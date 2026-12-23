@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798010177667,
+ "exportedAt": 1798013035551,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 86,
-  "stamps": 146,
-  "photos": 33
+  "sets": 87,
+  "stamps": 151,
+  "photos": 34
  },
  "sets": [
   {
@@ -15965,6 +15965,203 @@
     "Ceramics"
    ],
    "year": "1982"
+  },
+  {
+   "at": 1798013010261,
+   "background": "Laos issued this set of six on 7 July 1989 for the PHILEXFRANCE '89 stamp exhibition in Paris, each showing a Picasso painting, with a 95K miniature sheet (Woman in a Hat). Yours are the 5K Poor People on the Seashore, 7K Motherhood, 8K Portrait of Jaime Sabartés, 9K Harlequins and 105K Boy with a Dog. Only the 114K Girl on a Ball is missing.",
+   "code": "LAO-1989-01",
+   "country": "Laos",
+   "doubts": "The 7K and 9K values are partly under the postmark; the Lao numerals beside them confirm 7K and 9K.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1167–1172, sheet 1173"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Laos"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "7 July 1989"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps and a 95K miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½ × 12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "PHILEXFRANCE '89: Paintings by Picasso"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "95K miniature sheet, Woman in a Hat (StampWorld 1173)"
+    }
+   },
+   "id": "mxzuitsnu9hi5d",
+   "key": "laos|1989|philexfrance '89: paintings by picasso",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1167",
+     "colour": "Multicoloured",
+     "denomination": "5K",
+     "design": "Poor People on the Seashore",
+     "have": true,
+     "spot": "Three blue-clad figures on a beach on yellow",
+     "stampIds": [
+      "mxzuitsoa2fo95"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1168",
+     "colour": "Multicoloured",
+     "denomination": "7K",
+     "design": "Motherhood",
+     "have": true,
+     "spot": "A mother in blue holding a baby on orange",
+     "stampIds": [
+      "mxzuitspo477dg"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1169",
+     "colour": "Multicoloured",
+     "denomination": "8K",
+     "design": "Portrait of Jaime Sabartés",
+     "have": true,
+     "spot": "A man in black holding a glass on pink",
+     "stampIds": [
+      "mxzuitsqvllvlx"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1170",
+     "colour": "Multicoloured",
+     "denomination": "9K",
+     "design": "Harlequins",
+     "have": true,
+     "spot": "Two harlequins at a red table on green",
+     "stampIds": [
+      "mxzuitsrfshgxf"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1171",
+     "colour": "Multicoloured",
+     "denomination": "105K",
+     "design": "Boy with a Dog",
+     "have": true,
+     "spot": "A boy in brown with a dog on blue",
+     "stampIds": [
+      "mxzuitssggdpqm"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1172",
+     "colour": "Multicoloured",
+     "denomination": "114K",
+     "design": "Girl on a Ball",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "PHILEXFRANCE '89: Paintings by Picasso",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798013010261,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 717.2,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 296.7,
+      "u": 73.9
+     },
+     {
+      "m": 296.7,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1167–1172 (7 July 1989).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "95K miniature sheet",
+     "m": 296.7,
+     "u": 98.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Laos, Philexfrance '89 Paintings by Picasso",
+      "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g1167//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798013010261,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Laos, Philexfrance '89 Paintings by Picasso",
+     "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g1167//"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "Stamp exhibitions"
+   ],
+   "year": "1989"
   }
  ],
  "stamps": [
@@ -19890,6 +20087,131 @@
    "unclear": false,
    "used": "used",
    "year": "1982"
+  },
+  {
+   "at": 1798013010261,
+   "box": [
+    0.0119,
+    0.0216,
+    0.331,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "5K",
+   "id": "mxzuitsoa2fo95",
+   "notes": "Cancelled.",
+   "photoId": "mxzuitsmm48lj4",
+   "printed": "POSTES LAO 1989 · PHILEXFRANCE '89 · PICASSO · PAUVRES AU BORD DE LA MER · 5K",
+   "setId": "mxzuitsnu9hi5d",
+   "spot": "Three blue-clad figures on a beach on yellow",
+   "title": "Picasso, Poor People on the Seashore",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1798013010262,
+   "box": [
+    0.3429,
+    0.0216,
+    0.667,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "7K",
+   "id": "mxzuitspo477dg",
+   "notes": "Cancelled. The Arabic value is under the postmark; the Lao numeral reads 7.",
+   "photoId": "mxzuitsmm48lj4",
+   "printed": "POSTES LAO 1989 · PHILEXFRANCE '89 · PICASSO · MATERNITÉ · 7K",
+   "setId": "mxzuitsnu9hi5d",
+   "spot": "A mother in blue holding a baby on orange",
+   "title": "Picasso, Motherhood",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1798013010263,
+   "box": [
+    0.6789,
+    0.0216,
+    0.9881,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "8K",
+   "id": "mxzuitsqvllvlx",
+   "notes": "Cancelled.",
+   "photoId": "mxzuitsmm48lj4",
+   "printed": "POSTES LAO 1989 · PHILEXFRANCE '89 · PICASSO · PORTRAIT DE JAIME S. LE BOCK · 8K",
+   "setId": "mxzuitsnu9hi5d",
+   "spot": "A man in black holding a glass on pink",
+   "title": "Picasso, Portrait of Jaime Sabartés",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1798013010264,
+   "box": [
+    0.0119,
+    0.5108,
+    0.331,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "9K",
+   "id": "mxzuitsrfshgxf",
+   "notes": "Cancelled. The Arabic value is under the postmark; the Lao numeral reads 9.",
+   "photoId": "mxzuitsmm48lj4",
+   "printed": "POSTES LAO 1989 · PHILEXFRANCE '89 · PICASSO · ARLEQUINS · 9K",
+   "setId": "mxzuitsnu9hi5d",
+   "spot": "Two harlequins at a red table on green",
+   "title": "Picasso, Harlequins",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
+  },
+  {
+   "at": 1798013010265,
+   "box": [
+    0.3429,
+    0.5108,
+    0.6665,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "105K",
+   "id": "mxzuitssggdpqm",
+   "notes": "Cancelled.",
+   "photoId": "mxzuitsmm48lj4",
+   "printed": "POSTES LAO 1989 · PHILEXFRANCE '89 · PICASSO · GARÇON AU CHIEN · 105K",
+   "setId": "mxzuitsnu9hi5d",
+   "spot": "A boy in brown with a dog on blue",
+   "title": "Picasso, Boy with a Dog",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1989"
   }
  ],
  "photos": [
@@ -20352,6 +20674,20 @@
    "name": "photo-15.jpg",
    "phash": "",
    "size": 639408,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "a561a86f4e608b6a1d5b06857ba27d2c",
+   "at": 1798013010261,
+   "err": "",
+   "h": 882,
+   "hash": "91699d66fa77396c340dba20",
+   "id": "mxzuitsmm48lj4",
+   "label": "",
+   "name": "photo-16.jpg",
+   "phash": "",
+   "size": 551825,
    "status": "done",
    "w": 1600
   }
