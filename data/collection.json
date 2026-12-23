@@ -1,10 +1,10 @@
 {
- "exportedAt": 1797937936345,
+ "exportedAt": 1798008541775,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 67,
-  "stamps": 102,
-  "photos": 27
+  "sets": 68,
+  "stamps": 107,
+  "photos": 28
  },
  "sets": [
   {
@@ -12202,7 +12202,7 @@
     "mxyf6spudjsj5p"
    ],
    "at": 1797932098110,
-   "background": "Hungary issued this set of five on 19 March 1980 showing carved wooden figures from the Holy Sepulchre of Garamszentbenedek (about 1480). Yours is the 2Ft, \"Máriák az úrkoporsóról\" (the Marys from the Holy Sepulchre). Designed by Éva Zombory. It's a different issue from the 1980 Seven Wonders set.",
+   "background": "Hungary issued this set of five on 19 March 1980 showing carved wooden figures from the Holy Sepulchre of Garamszentbenedek (about 1480). Yours are the 1Ft (the Holy Sepulchre itself), the 2Ft \"Máriák az úrkoporsóról\" (the Marys from the Holy Sepulchre) and the 3Ft \"Jakab apostol\" (Saint James the Apostle). Designed by Éva Zombory. It's a different issue from the 1980 Seven Wonders set.",
    "code": "HUN-1980-02",
    "country": "Hungary",
    "doubts": "",
@@ -12246,10 +12246,12 @@
      "catalogue": "StampWorld 3443",
      "colour": "Multicoloured",
      "denomination": "1Ft",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "The Holy Sepulchre of Garamszentbenedek, 15th century",
+     "have": true,
+     "spot": "A gilded carved shrine on dark blue",
+     "stampIds": [
+      "mxzrtlugxwfzbr"
+     ]
     },
     {
      "c": "likely",
@@ -12268,10 +12270,12 @@
      "catalogue": "StampWorld 3445",
      "colour": "Multicoloured",
      "denomination": "3Ft",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Saint James the Apostle from the Holy Sepulchre",
+     "have": true,
+     "spot": "A carved apostle with a staff on crimson",
+     "stampIds": [
+      "mxzrtluhktc5gm"
+     ]
     },
     {
      "c": "likely",
@@ -12371,6 +12375,217 @@
     "Religion"
    ],
    "year": "1980"
+  },
+  {
+   "at": 1798008474325,
+   "background": "Kampuchea issued this set of seven on 25 October 1985 for the Italia '85 international stamp exhibition in Rome, each showing a painting from an Italian collection, plus a 6 riel miniature sheet. Yours are the 0.20 riel Michelangelo \"The Flood\" (Sistine Chapel), the 0.50 riel Parmigianino (Mazzola) \"Madonna of Saint Margaret\" and the 0.80 riel Domenichino \"Martyrdom of Saint Peter\". The paintings on the 1R to 3R values aren't named in the sources I could read.",
+   "code": "KHM-1985-01",
+   "country": "Cambodia",
+   "doubts": "The designs of the 1R, 1.50R, 2R and 3R aren't named in the sources I could read.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 720–726, sheet 727; the 0.20R is Michel 704, Yvert 590"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cambodia (People's Republic of Kampuchea)"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "25 October 1985"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps and a 6R miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Italia '85 Stamp Exhibition: Paintings"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "6R miniature sheet (94 × 64 mm)"
+    }
+   },
+   "id": "mxzrtlufb9psee",
+   "key": "cambodia|1985|italia '85 stamp exhibition: paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 720",
+     "colour": "Multicoloured",
+     "denomination": "0.20R",
+     "design": "Michelangelo, The Flood",
+     "have": true,
+     "spot": "Crowded figures from the Sistine Chapel flood fresco",
+     "stampIds": [
+      "mxzrtluieq8eth"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 721",
+     "colour": "Multicoloured",
+     "denomination": "0.50R",
+     "design": "Parmigianino, Madonna of Saint Margaret",
+     "have": true,
+     "spot": "The Virgin and Child with saints in dark gold tones",
+     "stampIds": [
+      "mxzrtlujx7xa59"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 722",
+     "colour": "Multicoloured",
+     "denomination": "0.80R",
+     "design": "Domenichino, Martyrdom of Saint Peter",
+     "have": true,
+     "spot": "A struggle under a dark tree with angels above",
+     "stampIds": [
+      "mxzrtluk6c1lsp"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 723",
+     "colour": "Multicoloured",
+     "denomination": "1R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 724",
+     "colour": "Multicoloured",
+     "denomination": "1.50R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 725",
+     "colour": "Multicoloured",
+     "denomination": "2R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 726",
+     "colour": "Multicoloured",
+     "denomination": "3R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Italia '85 Stamp Exhibition: Paintings",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798008474325,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 593.3,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 720–726 (25 October 1985).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "6R miniature sheet",
+     "m": 790.2,
+     "u": 147.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cambodia, Italia '85 Paintings",
+      "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g0720//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798008474325,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cambodia, Italia '85 Paintings",
+     "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g0720//"
+    },
+    {
+     "title": "Allnumis: 0.20 Riel 1985, The Flood (Michelangelo)",
+     "url": "https://www.allnumis.com/stamps-catalog/kampuchea-democratic/art/020-riel-1985-the-flood-michelangelo-51003"
+    }
+   ],
+   "themes": [
+    "Art",
+    "Paintings",
+    "Stamp exhibitions"
+   ],
+   "year": "1985"
   }
  ],
  "stamps": [
@@ -15196,6 +15411,131 @@
    "used": "used",
    "year": "1980",
    "id": "mxyicll8fshumb"
+  },
+  {
+   "at": 1798008474325,
+   "box": [
+    0.0119,
+    0.0423,
+    0.214,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "mxzrtlugxwfzbr",
+   "notes": "Cancelled.",
+   "photoId": "mxzrtluergnvm1",
+   "printed": "MAGYAR POSTA · 1Ft · A GARAMSZENTBENEDEKI ÚRKOPORSÓ · XV. sz. · 1980 · ZOMBORY ÉVA",
+   "setId": "mxyicll0ce8vub",
+   "spot": "A gilded carved shrine on dark blue",
+   "title": "The Holy Sepulchre of Garamszentbenedek, 15th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798008474326,
+   "box": [
+    0.2259,
+    0.0423,
+    0.4289,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "3Ft",
+   "id": "mxzrtluhktc5gm",
+   "notes": "Cancelled.",
+   "photoId": "mxzrtluergnvm1",
+   "printed": "MAGYAR POSTA · 3Ft · JAKAB APOSTOL AZ ÚRKOPORSÓRÓL · 1980 · ZOMBORY ÉVA",
+   "setId": "mxyicll0ce8vub",
+   "spot": "A carved apostle with a staff on crimson",
+   "title": "Saint James the Apostle from the Holy Sepulchre",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798008474327,
+   "box": [
+    0.4408,
+    0.0423,
+    0.6137,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.20R",
+   "id": "mxzrtluieq8eth",
+   "notes": "Cancelled.",
+   "photoId": "mxzrtluergnvm1",
+   "printed": "R.P. KAMPUCHEA · 1985 · POSTES · 0.20 RIEL · Le Déluge Universel · Michelangelo",
+   "setId": "mxzrtlufb9psee",
+   "spot": "Crowded figures from the Sistine Chapel flood fresco",
+   "title": "Michelangelo, The Flood",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798008474328,
+   "box": [
+    0.6256,
+    0.0423,
+    0.7959,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.50R",
+   "id": "mxzrtlujx7xa59",
+   "notes": "Cancelled.",
+   "photoId": "mxzrtluergnvm1",
+   "printed": "R.P. KAMPUCHEA · 1985 · POSTES · 0.50 RIEL · La Vierge de Sainte Marguerite · Mazzola",
+   "setId": "mxzrtlufb9psee",
+   "spot": "The Virgin and Child with saints in dark gold tones",
+   "title": "Parmigianino, Madonna of Saint Margaret",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798008474329,
+   "box": [
+    0.8078,
+    0.0423,
+    0.9881,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.80R",
+   "id": "mxzrtluk6c1lsp",
+   "notes": "Cancelled.",
+   "photoId": "mxzrtluergnvm1",
+   "printed": "R.P. KAMPUCHEA · 1985 · POSTES · 0.80 RIEL · Le Martyre de Saint Pierre · Domenichino",
+   "setId": "mxzrtlufb9psee",
+   "spot": "A struggle under a dark tree with angels above",
+   "title": "Domenichino, Martyrdom of Saint Peter",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
   }
  ],
  "photos": [
@@ -15576,6 +15916,20 @@
    "status": "done",
    "w": 1600,
    "id": "mxyiclkv1zy589"
+  },
+  {
+   "assetId": "af2bede3e45f250ad08e120c90cfc030",
+   "at": 1798008474325,
+   "err": "",
+   "h": 450,
+   "hash": "aa15ea788ee51eb9e77599b4",
+   "id": "mxzrtluergnvm1",
+   "label": "",
+   "name": "photo-10.jpg",
+   "phash": "",
+   "size": 526185,
+   "status": "done",
+   "w": 1600
   }
  ]
 }

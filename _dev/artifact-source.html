@@ -496,9 +496,9 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 .ent .strip{display:flex;gap:10px;flex-wrap:wrap;padding:14px 0 2px;align-items:flex-end}
 .ent .slot{position:relative;width:84px;display:grid;gap:5px;justify-items:center;font-size:12px;color:var(--soft);line-height:1.2}
 .ent .slot>span{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ent .ph{--W:84px;--H:96px;width:var(--W);height:var(--H);display:flex;align-items:flex-end;justify-content:center}
-.ent .ph .perf{width:min(var(--W),calc((var(--H) - 10px) * var(--ar) + 10px));padding:5px;--r:3px;-webkit-mask-size:auto,9px 9px;mask-size:auto,9px 9px;-webkit-mask-position:0 0,-4.5px -4.5px;mask-position:0 0,-4.5px -4.5px}
-.ent .ph.miss{height:var(--H);border-radius:6px;font-size:11px;font-weight:500;align-items:center}
+.ent .cph{--W:84px;--H:96px;width:var(--W);height:var(--H);display:flex;align-items:flex-end;justify-content:center}
+.ent .cph .perf{width:min(var(--W),calc((var(--H) - 10px) * var(--ar) + 10px));padding:5px;--r:3px;-webkit-mask-size:auto,9px 9px;mask-size:auto,9px 9px;-webkit-mask-position:0 0,-4.5px -4.5px;mask-position:0 0,-4.5px -4.5px}
+.ent .cph.miss{height:var(--H);border-radius:6px;font-size:11px;font-weight:500;align-items:center}
 .ent .slot.more{align-self:center;font-size:13px;font-weight:600;width:auto;padding:0 6px}
 .ent .eline{font-size:13px;margin:6px 0 0}
 .ent .val{grid-area:val;align-self:start;margin-top:2px;background:var(--valbg);border:1px solid var(--valline);border-radius:10px;padding:13px 14px 12px;text-align:start;display:block;width:100%;min-height:0;font-weight:400;color:var(--ink)}
@@ -518,7 +518,7 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 .ent .val{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:baseline;margin-top:12px;padding:10px 12px}
 .ent .val small,.ent .val .full{grid-column:1/-1}.ent .val b{font-size:21px;margin:2px 0 0}
 .ent .val .full{margin-top:6px;padding-top:6px}
-.ent .slot{width:66px}.ent .slot>span{max-width:66px}.ent .ph{--W:66px;--H:78px}.ent .strip{gap:8px}
+.ent .slot{width:66px}.ent .slot>span{max-width:66px}.ent .cph{--W:66px;--H:78px}.ent .strip{gap:8px}
 .ent .acts{margin-left:0;width:100%}.ent .acts button{flex:1;min-height:40px}
 }
 
@@ -914,9 +914,9 @@ function qTest(set,qq){const q=norm(qq??S.q);if(!q)return true;const f=set.field
 function stripHTML(set,max=12){const items=dispItems(set);
   return items.slice(0,max).map(it=>`<div class="sl">${dupBadge(it)}${it.stamp?thumb(it.stamp):it.have?'<div class="miss have">have it</div>':'<div class="miss">missing</div>'}<span>${esc(it.value||'')}</span></div>`).join('')+(items.length>max?`<div class="sl more">+${items.length-max}</div>`:'')}
 function cardThumb(st){const ph=S.photos.get(st.photoId),[x0,y0,x1,y1]=st.box||[0,0,1,1];const ar=ph?.w&&ph?.h?(Math.max(.01,x1-x0)*ph.w)/(Math.max(.01,y1-y0)*ph.h):.8;
-  return `<div class="ph"><div class="perf" style="--ar:${Math.min(3,Math.max(.33,ar)).toFixed(3)}"><div class="crop" style="${esc(cropStyle(st))}"></div></div></div>`}
+  return `<div class="cph"><div class="perf" style="--ar:${Math.min(3,Math.max(.33,ar)).toFixed(3)}"><div class="crop" style="${esc(cropStyle(st))}"></div></div></div>`}
 function cardStrip(set,max=12){const items=dispItems(set);
-  return items.slice(0,max).map(it=>`<div class="slot">${dupBadge(it)}${it.stamp?cardThumb(it.stamp):it.have?'<div class="ph miss have">have it</div>':'<div class="ph miss">missing</div>'}<span>${esc(it.value||'')}</span></div>`).join('')+(items.length>max?`<div class="slot more">+${items.length-max}</div>`:'')}
+  return items.slice(0,max).map(it=>`<div class="slot">${dupBadge(it)}${it.stamp?cardThumb(it.stamp):it.have?'<div class="cph miss have">have it</div>':'<div class="cph miss">missing</div>'}<span>${esc(it.value||'')}</span></div>`).join('')+(items.length>max?`<div class="slot more">+${items.length-max}</div>`:'')}
 function cardVal(set){const pI=priceInfo(set);
   if(S.pricing[set.id]||S.pq.includes(set.id))return '<button class="val none" data-set="'+set.id+'"><small>Estimated value</small><b>Checking price…</b></button>';
   if(!pI)return `<button class="val none" data-set="${set.id}"><small>Estimated value</small><b>Not priced yet</b></button>`;
