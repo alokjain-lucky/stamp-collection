@@ -1,5 +1,5 @@
 {
- "exportedAt": 1798078915403,
+ "exportedAt": 1798079125650,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 92,
@@ -16827,46 +16827,60 @@
    "year": "1976"
   },
   {
-   "at": 1798013288876,
-   "background": "This 14F Burundi airmail stamp shows a Nativity painting. It's placed provisionally in Burundi's 1970 Christmas airmail charity set of three (14+3F Velázquez, 26+3F Van Cleve, 40+3F Van der Weyden), the closest match found.",
-   "code": "BDI-1970-01",
+   "at": 1798079106730,
+   "background": "Burundi issued this airmail set of four on 26 November 1968 for Christmas, each showing an old master painting, with a miniature sheet of the four. Yours is the 14F, Federico Barocci's The Nativity.",
+   "code": "BDI-1968-01",
    "country": "Burundi",
-   "doubts": "Not confirmed: your stamp shows 14F and no +3 surcharge is clear, and the painting doesn't obviously match the Velázquez named in the catalogue. Burundi issued many airmail painting sets; check the stamp's small print or year.",
+   "doubts": "",
    "fields": {
     "catalogue_refs": {
-     "c": "unsure",
-     "v": "StampWorld 686–688 (provisional)"
+     "c": "likely",
+     "v": "StampWorld 466–469, sheet 466–469"
     },
     "country": {
      "c": "confirmed",
      "v": "Burundi"
     },
     "issue_date": {
-     "c": "unsure",
-     "v": "14 December 1970"
+     "c": "likely",
+     "v": "26 November 1968"
     },
     "number_of_stamps": {
-     "c": "unsure",
-     "v": "3 stamps and a miniature sheet"
+     "c": "likely",
+     "v": "4 stamps and a miniature sheet"
     },
     "perforation": {
      "c": "likely",
      "v": "13½"
     },
     "set_name": {
-     "c": "unsure",
-     "v": "Airmail: Christmas 1970"
+     "c": "likely",
+     "v": "Airmail: Christmas 1968"
+    },
+    "souvenir_items": {
+     "c": "likely",
+     "v": "Miniature sheet of the four (120 × 120 mm)"
     }
    },
    "id": "mxzuoss2ekw1po",
-   "key": "burundi|1970|airmail: christmas 1970 (provisional)",
+   "key": "burundi|1968|airmail: christmas 1968",
    "list": [
     {
-     "c": "unsure",
-     "catalogue": "StampWorld 686",
+     "c": "likely",
+     "catalogue": "StampWorld 466",
      "colour": "Multicoloured",
-     "denomination": "14F airmail",
-     "design": "Nativity",
+     "denomination": "10F",
+     "design": "Correggio, Madonna",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 467",
+     "colour": "Multicoloured",
+     "denomination": "14F",
+     "design": "Barocci, The Nativity",
      "have": true,
      "spot": "The Virgin standing beside the Child in a manger",
      "stampIds": [
@@ -16874,69 +16888,73 @@
      ]
     },
     {
-     "c": "unsure",
-     "catalogue": "StampWorld 687",
+     "c": "likely",
+     "catalogue": "StampWorld 468",
      "colour": "Multicoloured",
-     "denomination": "26+3F airmail",
-     "design": "",
+     "denomination": "17F",
+     "design": "El Greco, The Holy Family",
      "have": false,
      "spot": "",
      "stampIds": []
     },
     {
-     "c": "unsure",
-     "catalogue": "StampWorld 688",
+     "c": "likely",
+     "catalogue": "StampWorld 469",
      "colour": "Multicoloured",
-     "denomination": "40+3F airmail",
-     "design": "",
+     "denomination": "26F",
+     "design": "Maino, Adoration of the Magi",
      "have": false,
      "spot": "",
      "stampIds": []
     }
    ],
-   "name": "Airmail: Christmas 1970 (provisional)",
+   "name": "Airmail: Christmas 1968",
    "notSingle": true,
    "notes": "",
    "price": {
-    "at": 1798013288876,
+    "at": 1798079106730,
     "by": "claude",
     "cat": "StampWorld catalogue",
-    "conf": "low",
+    "conf": "medium",
     "full": {
-     "m": 270.8,
-     "u": 98.9
+     "m": 221.8,
+     "u": 123.8
     },
     "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
      {
       "m": 49,
       "u": 25
      },
      {
-      "m": 73.9,
+      "m": 49,
       "u": 25
      },
      {
-      "m": 147.9,
+      "m": 98.9,
       "u": 49
      }
     ],
     "lo": 0.4,
     "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
-    "note": "Provisional: priced as StampWorld 686–688 (14 December 1970).",
+    "note": "StampWorld numbers 466–469 (26 November 1968).",
     "rate": {
      "date": "21 Dec 2026",
      "usd": 92.42
     },
     "searched": true,
     "sheet": {
-     "d": "Miniature sheet of the three",
-     "m": 395.6,
-     "u": 395.6
+     "d": "Miniature sheet of the four",
+     "m": 296.7,
+     "u": 197.8
     },
     "sources": [
      {
-      "title": "StampWorld: Burundi, Airmail Christmas 1970",
-      "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0686//"
+      "title": "StampWorld: Burundi, Airmail Christmas 1968",
+      "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0466//"
      },
      {
       "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
@@ -16953,13 +16971,13 @@
     ],
     "v": 1
    },
-   "researchedAt": 1798013288876,
+   "researchedAt": 1798079106730,
    "searched": true,
    "single": false,
    "sources": [
     {
-     "title": "StampWorld: Burundi, Airmail Christmas 1970",
-     "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0686//"
+     "title": "StampWorld: Burundi, Airmail Christmas 1968",
+     "url": "https://www.stampworld.com/stamps/Burundi/Postage-stamps/g0466//"
     }
    ],
    "themes": [
@@ -16967,7 +16985,7 @@
     "Paintings",
     "Christmas"
    ],
-   "year": "1970"
+   "year": "1968"
   }
  ],
  "stamps": [
@@ -21227,22 +21245,22 @@
     0.7475,
     0.9784
    ],
-   "clarityIssue": "The set isn't confirmed. It's placed provisionally in Burundi's 1970 Christmas airmail set; the year and painter aren't printed clearly on the stamp.",
+   "clarityIssue": "",
    "colour": "Multicoloured",
-   "conf": "low",
+   "conf": "high",
    "country": "Burundi",
    "denomination": "14F",
    "id": "mxzuossbzsjrkm",
-   "notes": "Cancelled. Set not confirmed.",
+   "notes": "Cancelled. Confirmed from a close-up: plain 14F with no surcharge, Barocci's Nativity.",
    "photoId": "mxzuosrxzaxlz3",
    "printed": "REPUBLIQUE DU BURUNDI · POSTE AERIENNE · 14F",
    "setId": "mxzuoss2ekw1po",
    "spot": "The Virgin standing beside the Child in a manger",
-   "title": "Nativity",
+   "title": "Barocci, The Nativity",
    "type": "stamp",
-   "unclear": true,
+   "unclear": false,
    "used": "used",
-   "year": "1970"
+   "year": "1968"
   }
  ],
  "photos": [
