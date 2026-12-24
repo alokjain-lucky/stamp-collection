@@ -319,6 +319,7 @@ mask:linear-gradient(#000 0 0) content-box,radial-gradient(circle var(--r),#0000
 .sheet .rc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1px 8px;font-size:11.5px}
 .sheet .rc dt,.sheet .rc dd{border:0;padding:0}.sheet .rc dt{color:#666}.sheet .rc .nm{font-size:12.5px}
 .sheet .rc .perf{background:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))}
+.sheet .rc .rsz .perf{padding:0;width:auto;display:inline-block;-webkit-mask:none;mask:none;border-radius:0}.sheet .rc .rsz .crop{aspect-ratio:auto!important}
 .sheet .sp{color:#666;font-size:11px}
 .sheet table{width:100%;border-collapse:collapse}
 .sheet td,.sheet th{border-bottom:1px solid #ddd;padding:5px 6px;text-align:start;vertical-align:top}
@@ -867,9 +868,12 @@ function cardLines(set,s){const it=itemOf(set,s);return [
   ['Value',s.denomination||it?.denomination],['Country',[s.country||set?.country,s.year||set?.year].filter(Boolean).join(' · ')],
   ['Colour',s.colour||it?.colour],['Catalogue',it?.catalogue],['Condition',condLabel(s)],['Size',sizeLabel(s)],['How to spot it',it?.spot||s.spot]].filter(x=>x[1])}
 const cardName=(set,s)=>s.title||itemOf(set,s)?.design||'Stamp';
-function refCard(set,s,img,asButton){
-  const inner=`<div>${img!=null?`<div class="perf"><img alt="" src="${esc(img)}" style="width:100%;display:block"></div>`:thumb(s)}</div><dl><dt class="nm">${esc(cardName(set,s))}</dt>${cardLines(set,s).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${s.flag?'<dd class="nm"><span class="badge flag">May be in another set</span></dd>':''}</dl>`;
-  return asButton?`<button class="rc" data-stamp="${s.id}">${inner}</button>`:`<div class="rc">${inner}</div>`;
+function realMM(s){const w=mmNum(s&&s.mmW),h=mmNum(s&&s.mmH);return w&&h?{w,h}:null}
+function refCard(set,s,img,asButton,real){
+  const R=real?realMM(s):null;
+  const pic=R?(img!=null?`<img alt="" src="${esc(img)}" style="width:${R.w}mm;height:${R.h}mm;display:block">`:`<div class="perf"><div class="crop" style="${esc(cropStyle(s))};width:${R.w}mm;height:${R.h}mm"></div></div>`):(img!=null?`<div class="perf"><img alt="" src="${esc(img)}" style="width:100%;display:block"></div>`:thumb(s));
+  const inner=`<div${R?' class="rsz"':''}>${pic}</div><dl><dt class="nm">${esc(cardName(set,s))}</dt>${cardLines(set,s).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${s.flag?'<dd class="nm"><span class="badge flag">May be in another set</span></dd>':''}</dl>`;
+  return asButton?`<button class="rc" data-stamp="${s.id}">${inner}</button>`:`<div class="rc"${R?` style="grid-template-columns:${Math.max(R.w,23)}mm minmax(0,1fr)${R.w>45?';grid-column:1/-1':''}"`:''}>${inner}</div>`;
 }
 const lookUrl=(set,it)=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent([set.country,set.year,'stamp',it.denomination,it.design].filter(Boolean).join(' '));
 const isSingle=set=>!!(set&&(set.single||(set.researchedAt&&(set.list||[]).length===1&&!set.notSingle)));
@@ -1360,7 +1364,7 @@ function sheetHTML(set,imgs){
   const det=FIELDS.filter(([k])=>k!=='set_name'&&f[k]?.v);
   const stat=isSingle(set)?'':!total?'<span class="stat un">NOT CHECKED YET</span>':have>=total?'<span class="stat ok">COMPLETE SET</span>':`<span class="stat no">INCOMPLETE SET · ${total-have} MISSING</span>`;
   return `${setCode(set)?`<div style="margin:0 0 6px"><span class="code" style="font-size:15px">${esc(setCode(set))}</span>${set.virt?esc(' stamp from this set'):''}</div>`:''}<h1>${esc(setTitle(set))}</h1><div class="sub">${esc(sub)}</div>${stat}
-  ${st.length?`<h4>Your stamps (${st.length})</h4><div class="rcs">${st.map(s=>refCard(set,s,imgs?(imgs[s.id]||''):null,false)).join('')}</div>`:''}
+  ${st.length?`<h4>Your stamps (${st.length})</h4><div class="rcs">${st.map(s=>refCard(set,s,imgs?(imgs[s.id]||''):null,false,true)).join('')}</div>`:''}
   ${isSingle(set)?'':`<h4>Completeness${total?` · you have ${have} of ${total}`:''}</h4>`}
   ${total&&!isSingle(set)?`<p style="margin:0 0 6px"><b>${have<total?`Missing (${total-have}):`:'Complete:'}</b> ${esc(have<total?missingText(set,99):'you have every stamp in this set.')}</p>`:''}
   ${isSingle(set)?'':total?`<table><thead><tr><th style="width:26px">Have</th><th>Value</th><th>Design</th><th>Colour</th><th>Catalogue</th><th style="width:18px"></th></tr></thead><tbody>${(set.list||[]).map(it=>`<tr><td><span class="bx ${it.have?'on':''}"></span></td><td>${esc(it.denomination||'')}</td><td>${esc(it.design||'')}${it.spot?`<div class="sp">${esc(it.spot)}</div>`:''}</td><td>${esc(it.colour||'')}</td><td>${esc(it.catalogue||'')}</td><td>${mark(it.c)}</td></tr>`).join('')}</tbody></table>`:'<p>The full list of stamps in this set has not been researched yet.</p>'}
@@ -2282,15 +2286,19 @@ async function buildPdf(set){
     font(10,true,col);const lw=doc.getTextWidth(lab)+6;doc.setDrawColor(...col);doc.setLineWidth(.6);doc.roundedRect(M,y-4,lw,6.5,1,1);doc.text(lab,M+3,y+.6);y+=8}
   font(10,false,[85,85,85]);const sub=[isSingle(set)?(set.virt?'Stamp from '+set.partOf:'Single stamp issue'):'',f.country?.v||set.country,f.issue_date?.v||set.year,total&&!isSingle(set)?`${total} stamps in the set`:''].filter(Boolean).join(' · ');if(sub){const sl=wrap(sub,CW);doc.text(sl,M,y);y+=sl.length*4.6}
   if(st.length){head(`Your stamps (${st.length})`);const cw=(CW-6)/2,iw=26,tw=cw-iw-8;
-    const cards=[];for(const s of st){const im=await cropData(s);let ih=32,w=iw;if(im){ih=Math.min(34,iw*im.h/im.w);w=Math.min(iw,ih*im.w/im.h)}
-      font(9,true);const nm=wrap(cardName(set,s),tw);font(8,false);const lines=cardLines(set,s).map(([k,v])=>[k,wrap(v,tw-22)]);
-      const th=nm.length*3.8+lines.reduce((a,[,v])=>a+v.length*3.4+.6,0);cards.push({im,ih,w,nm,lines,h:Math.max(ih,th)+6})}
-    for(let i=0;i<cards.length;i+=2){const row=cards.slice(i,i+2),rh=Math.max(...row.map(c=>c.h));ensure(rh+3);
-      row.forEach((c,j)=>{const x=M+j*(cw+6);doc.setDrawColor(215);doc.setLineWidth(.25);doc.roundedRect(x,y-3,cw,rh,1.5,1.5);
-        if(c.im)doc.addImage(c.im.url,'JPEG',x+3+(iw-c.w)/2,y,c.w,c.ih);else{doc.setDrawColor(190);doc.rect(x+3,y,iw,c.ih)}
-        let ty=y+1.5;const tx=x+iw+6;font(9,true);doc.text(c.nm,tx,ty+1);ty+=c.nm.length*3.8+.6;
+    const cards=[];for(const s of st){const im=await cropData(s,1200);const rs=realMM(s);let ih=32,w=iw,col=iw;
+      if(rs){w=Math.min(rs.w,CW-40);ih=rs.h*w/rs.w;col=Math.max(iw,w)}else if(im){ih=Math.min(34,iw*im.h/im.w);w=Math.min(iw,ih*im.w/im.h)}
+      const wide=!!rs&&col>cw-40,cwid=wide?CW:cw,ttw=cwid-col-8;
+      font(9,true);const nm=wrap(cardName(set,s),ttw);font(8,false);const lines=cardLines(set,s).map(([k,v])=>[k,wrap(v,ttw-22)]);
+      const th=nm.length*3.8+lines.reduce((a,[,v])=>a+v.length*3.4+.6,0);cards.push({im,ih,w,col,wide,cwid,nm,lines,h:Math.max(ih,th)+6})}
+    const rowsC=[];for(let i=0;i<cards.length;){const a=cards[i],b=cards[i+1];if(a.wide||!b||b.wide){rowsC.push([a]);i++}else{rowsC.push([a,b]);i+=2}}
+    for(const row of rowsC){const rh=Math.max(...row.map(c=>c.h));ensure(rh+3);
+      row.forEach((c,j)=>{const x=M+j*(cw+6);doc.setDrawColor(215);doc.setLineWidth(.25);doc.roundedRect(x,y-3,c.cwid,rh,1.5,1.5);
+        if(c.im)doc.addImage(c.im.url,'JPEG',x+3+(c.col-c.w)/2,y,c.w,c.ih);else{doc.setDrawColor(190);doc.rect(x+3,y,c.w,c.ih)}
+        let ty=y+1.5;const tx=x+c.col+6;font(9,true);doc.text(c.nm,tx,ty+1);ty+=c.nm.length*3.8+.6;
         c.lines.forEach(([k,v])=>{font(7.5,false,[102,102,102]);doc.text(L1(k),tx,ty+.6);font(8,false);doc.text(v,tx+22,ty+.6);ty+=v.length*3.4+.6})});
-      y+=rh+3}}
+      y+=rh+3}
+    if(st.some(realMM)){font(7,false,[120,120,120]);ensure(5);doc.text(L1('Stamps with a size entered are printed at real size. Print at 100% (no "fit to page").'),M,y);y+=4}}
   if(!isSingle(set)){head(total?`Completeness · you have ${have} of ${total}`:'Completeness');
   if(total){const ml=wrap((have<total?`Missing (${total-have}): `+missingText(set,99):'Complete: you have every stamp in this set.'),CW);font(9.5,true,have<total?[176,84,75]:[47,122,79]);ensure(ml.length*4.4+2);doc.text(ml,M,y);y+=ml.length*4.4+2.5}
   if(total){const cols=[[M,8,''],[M+9,26,'Value'],[M+36,62,'Design'],[M+99,30,'Colour'],[M+130,CW-136,'Catalogue']];
