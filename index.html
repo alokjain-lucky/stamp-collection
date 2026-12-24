@@ -540,7 +540,7 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 
 /* ---- backup site layer ---- */
 claude-share{display:none}
-[data-add],#addBtn,.navadd,#editSet,#stEdit,#dEdit,#dWrite,[data-printed],[data-noted],[data-check],[data-checkall],[data-recheck],#research,#viewOnlyNote,#noClaude{display:none!important}
+[data-add],[data-mint],#addBtn,.navadd,#editSet,#stEdit,#dEdit,#dWrite,[data-printed],[data-noted],[data-check],[data-checkall],[data-recheck],#research,#viewOnlyNote,#noClaude{display:none!important}
 /* No printing on the backup site (his choice, Dec 22). */
 [data-nav="print"],[data-print],[data-pstamp],.pst,.printrow,#printedBar,#addItem,#editBg{display:none!important}
 /* View only: hide set-type and theme editing; checklist ticks show state but don't change it. */
@@ -865,7 +865,7 @@ function setSub(set){return [set.country,set.year].filter(Boolean).join(' · ')}
 function itemOf(set,s){return (set?.list||[]).find(i=>(i.stampIds||[]).includes(s.id))}
 function cardLines(set,s){const it=itemOf(set,s);return [
   ['Value',s.denomination||it?.denomination],['Country',[s.country||set?.country,s.year||set?.year].filter(Boolean).join(' · ')],
-  ['Colour',s.colour||it?.colour],['Catalogue',it?.catalogue],['Condition',s.used&&s.used!=='unclear'?s.used:''],['How to spot it',it?.spot||s.spot]].filter(x=>x[1])}
+  ['Colour',s.colour||it?.colour],['Catalogue',it?.catalogue],['Condition',condLabel(s)],['How to spot it',it?.spot||s.spot]].filter(x=>x[1])}
 const cardName=(set,s)=>s.title||itemOf(set,s)?.design||'Stamp';
 function refCard(set,s,img,asButton){
   const inner=`<div>${img!=null?`<div class="perf"><img alt="" src="${esc(img)}" style="width:100%;display:block"></div>`:thumb(s)}</div><dl><dt class="nm">${esc(cardName(set,s))}</dt>${cardLines(set,s).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}${s.flag?'<dd class="nm"><span class="badge flag">May be in another set</span></dd>':''}</dl>`;
@@ -1035,7 +1035,7 @@ function cardVal(set){const pI=priceInfo(set);
   if(S.pricing[set.id]||S.pq.includes(set.id))return '<button class="val none" data-set="'+set.id+'"><small>Estimated value</small><b>Checking price…</b></button>';
   if(!pI)return `<button class="val none" data-set="${set.id}"><small>Estimated value</small><b>Not priced yet</b></button>`;
   if(!pI.ok||!pI.held)return `<button class="val none" data-set="${set.id}"><small>Estimated value</small><b>${pI.ok?'No price for your stamps':'Needs a price refresh'}</b>${pI.fullU?`<div class="full">Full set: ${esc(inrR(pI.fullU*pI.lo,pI.fullU))}</div>`:''}</button>`;
-  return `<button class="val" data-set="${set.id}" aria-label="Estimated value ${esc(inrR(pI.held.lo,pI.held.hi))}, open the set"><small>Estimated value</small><b>${esc(inrR(pI.held.lo,pI.held.hi))}</b><span>your ${pI.n} stamp${pI.n>1?'s':''}, used</span>${pI.fullU?`<div class="full">Full set: ${esc(inrR(pI.fullU*pI.lo,pI.fullU))}</div>`:''}</button>`}
+  return `<button class="val" data-set="${set.id}" aria-label="Estimated value ${esc(inrR(pI.held.lo,pI.held.hi))}, open the set"><small>Estimated value</small><b>${esc(inrR(pI.held.lo,pI.held.hi))}</b><span>your ${pI.n} stamp${pI.n>1?'s':''}, ${esc(heldCond(pI))}</span>${pI.fullU?`<div class="full">Full set: ${esc(inrR(pI.fullU*pI.lo,pI.fullU))}</div>`:''}</button>`}
 function entryHTML(set){
   const k=setState(set),st=stampsOf(set.id),bad=st.filter(needsYou).length,kd=kindOf(set),n=(set.list||[]).length,{have,total}=haveCount(set);
   const kindT=kd==='single'?'Single stamp':kd==='set'?(n>1?`Set of ${n}`:'Part of a set'):'Set or single? Not known yet';
@@ -1140,12 +1140,12 @@ function renderStamp(){
   const x=S.stamps.get(S.stampId);if(!x)return;
   const set=S.sets.get(x.setId),i=x.info||{},busy=S.sresearch===x.id;
   const ph=S.photos.get(x.photoId);
-  const read=[['Face value',x.denomination],['Country',x.country],['Year',x.year],['Colour',x.colour],['Condition',x.used],['Printed on it',x.printed]].filter(r=>r[1]);
+  const read=[['Face value',x.denomination],['Country',x.country],['Year',x.year],['Colour',x.colour],['Condition',condLabel(x)],['Printed on it',x.printed]].filter(r=>r[1]);
   const info=SFIELDS.filter(([k])=>i.fields?.[k]?.v);
   const li=set?itemOf(set,x):null;
   $('#v-stamp').innerHTML=`<div class="stbig">${thumb(x)}</div>
   <div class="phead"><div><h2>${esc(i.name||[x.denomination,x.title].filter(Boolean).join(' · ')||'Stamp')}</h2><div class="meta">${S.sets.get(x.setId)?.code?`<span class="code">${esc(S.sets.get(x.setId).code)}</span>`:''}<span>${esc([x.country,x.year].filter(Boolean).join(' · ')||'Country and year not known yet')}</span>${i.at?'<span class="chipst ok">Researched</span>':''}</div></div>
-  <div class="pacts">${isNew(x)&&S.canWrite!==false?`<button class="sec" data-noted="${x.id}">Noted</button>`:''}${S.sample&&!busy?`<button class="${i.at?'sec':'pri'}" data-sres="${x.id}">${i.at?'Research again':'Research with AI'}</button>`:''}<button class="${i.at?'pri':'sec'}" data-pstamp="${x.id}" data-mode="ref">Simple page</button><button class="sec" data-pstamp="${x.id}" data-mode="display">Styled page</button><button class="sec" id="stEdit">Edit</button></div></div>
+  <div class="pacts">${isNew(x)&&S.canWrite!==false?`<button class="sec" data-noted="${x.id}">Noted</button>`:''}${S.sample&&!busy?`<button class="${i.at?'sec':'pri'}" data-sres="${x.id}">${i.at?'Research again':'Research with AI'}</button>`:''}<button class="${i.at?'pri':'sec'}" data-pstamp="${x.id}" data-mode="ref">Simple page</button><button class="sec" data-pstamp="${x.id}" data-mode="display">Styled page</button>${S.canWrite!==false?`<button class="sec" data-mint="${x.id}">${x.used==='mint'?'Mark as used':'Mark as mint'}</button>`:''}<button class="sec" id="stEdit">Edit</button></div></div>
   ${x.seenBefore&&!x.extraCopy?`<div class="note warn"><b>Photographed before?</b> This looks like a stamp already in the set, so it isn't counted as a copy. <div class="pacts" style="margin-top:8px"><button class="sec sm" data-same="${x.id}">Same stamp, remove it</button><button class="ghost sm" data-copy="${x.id}">I have another copy</button></div></div>`:''}
   ${x.unclear?`<div class="note warn"><b>This stamp needs a clearer photo.</b> ${esc(x.clarityIssue||'It was hard to read.')} <button class="pri sm" data-retk="${x.id}" style="margin-top:8px">Retake</button></div>`:''}
   ${set?`<button class="lrow" data-set="${set.id}" style="margin-top:6px"><div style="width:64px">${(stampsOf(set.id).find(s=>s.id!==x.id))?thumb(stampsOf(set.id).find(s=>s.id!==x.id)):thumb(x)}</div><div><small>${kindBadge(set)}</small><b>${esc(setTitle(set))}</b><small>${esc(setState(set)==='incomplete'?'Missing: '+missingText(set,2):setState(set)==='complete'?'You have the complete set':setState(set)==='unchecked'?'Set not looked up yet':'')}</small></div><span>${setChip(set)}</span></button>`:''}
@@ -1689,7 +1689,7 @@ function addStamps(photoId,res){
   arr.slice(0,40).forEach((s,i)=>{if(!s||typeof s!=='object')return;
     const str=v=>String(v??'').trim().slice(0,300);
     const st={id:rid(),photoId,box:fixBox(s.box),type:str(s.type),country:str(s.country),year:str(s.year),title:str(s.title),denomination:str(s.denomination),colour:str(s.colour),
-      printed:str(s.printed_text),used:str(s.used),spot:str(s.how_to_spot),unclear:String(s.clarity||'').toLowerCase()==='unclear',clarityIssue:str(s.clarity_issue),conf:['high','medium','low'].includes(s.confidence)?s.confidence:'medium',notes:str(s.notes),at:t+i};
+      printed:str(s.printed_text),used:'used',spot:str(s.how_to_spot),unclear:String(s.clarity||'').toLowerCase()==='unclear',clarityIssue:str(s.clarity_issue),conf:['high','medium','low'].includes(s.confidence)?s.confidence:'medium',notes:str(s.notes),at:t+i};
     st.setId=findOrMakeSet(s);
     {const d=num(st.denomination),tw=new Set(norm(st.title).split(' ').filter(w=>w.length>3));
      const prev=[...S.stamps.values()].find(o=>o.setId===st.setId&&o.photoId!==photoId&&num(o.denomination)===d&&(!tw.size&&!norm(o.title)||norm(o.title).split(' ').some(w=>w.length>3&&tw.has(w))));
@@ -1718,7 +1718,7 @@ async function retake(id,file){
     if(!x){setQ(q,'No stamp was found in the new photo. Try again, closer and in good light.','err');return}
     const str=v=>String(v??'').trim().slice(0,300);
     const upd={...old,photoId:pid,box:fixBox(x.box),unclear:String(x.clarity||'').toLowerCase()==='unclear',clarityIssue:str(x.clarity_issue),printed:str(x.printed_text)||old.printed,spot:str(x.how_to_spot)||old.spot};
-    if(!old.edited)Object.assign(upd,{country:str(x.country)||old.country,year:str(x.year)||old.year,title:str(x.title)||old.title,denomination:str(x.denomination)||old.denomination,colour:str(x.colour)||old.colour,used:str(x.used)||old.used,conf:['high','medium','low'].includes(x.confidence)?x.confidence:old.conf,notes:str(x.notes)});
+    if(!old.edited)Object.assign(upd,{country:str(x.country)||old.country,year:str(x.year)||old.year,title:str(x.title)||old.title,denomination:str(x.denomination)||old.denomination,colour:str(x.colour)||old.colour,used:old.used==='mint'?'mint':'used',conf:['high','medium','low'].includes(x.confidence)?x.confidence:old.conf,notes:str(x.notes)});
     put('stamps',upd);stage='sort';afterAdd(old.setId);
     setQ(q,upd.unclear?`Still hard to read: ${upd.clarityIssue||'try once more, closer'}`:'Clearer photo saved and the stamp re-read.',upd.unclear?'err':'done');render();
   }catch(e){stage=e?.stage||stage;logErr('retake-'+stage,e,{type:file?.type,size:file?.size});setQ(q,errMsg(e,stage),'err')}
@@ -1846,11 +1846,13 @@ function inrR(a,b){a=rnd5(a);b=rnd5(b);return a>=b?`Rs ${inrN(b)}`:`Rs ${inrN(a)
 function pnum(v){const n=Number(v);return v!==null&&v!==undefined&&v!==''&&isFinite(n)&&n>0?n:null}
 function priceInfo(set){const p=set&&set.price;if(!p||!Array.isArray(p.items))return null;
   const L=set.list||[],lo=pnum(p.lo)&&p.lo<=1?p.lo:PRICE_LO,ok=p.items.length===L.length;
-  let cat=0,n=0,unpriced=0;
-  if(ok)L.forEach((it,i)=>{if(!it.have)return;const x=p.items[i]||{};const v=pnum(x.u)??pnum(x.m);if(v){cat+=v;n++}else unpriced++});
+  let cat=0,n=0,unpriced=0,nm=0;
+  if(ok)L.forEach((it,i)=>{if(!it.have)return;const x=p.items[i]||{};const mint=(it.stampIds||[]).some(id=>S.stamps.get(id)?.used==='mint');const v=mint?(pnum(x.m)??pnum(x.u)):(pnum(x.u)??pnum(x.m));if(v){cat+=v;n++;if(mint)nm++}else unpriced++});
   const held=n?{lo:Math.min(cat,Math.max(cat*lo,5*n)),hi:cat}:null,f=p.full||{};
-  return {p,ok,held,n,unpriced,lo,fullU:pnum(f.u),fullM:pnum(f.m)};
+  return {p,ok,held,n,nm,unpriced,lo,fullU:pnum(f.u),fullM:pnum(f.m)};
 }
+function heldCond(I){return !I.nm?'used':I.nm>=I.n?'mint':`${I.nm} mint, ${I.n-I.nm} used`}
+const condLabel=s=>s&&s.used==='mint'?'Mint (unused)':'Used';
 function collectionValue(all){let lo=0,hi=0,n=0,oldest=0;all.forEach(x=>{const I=priceInfo(x);if(I&&I.held){lo+=I.held.lo;hi+=I.held.hi;n++;const at=I.p.at||0;if(at&&(!oldest||at<oldest))oldest=at}});return {lo,hi,n,oldest}}
 function statsHTML(all){
   const stamps=[...S.stamps.values()],dups=all.reduce((a,x)=>a+dupCount(x),0);
@@ -1861,7 +1863,7 @@ function statsHTML(all){
   const btn=busy?`<span>Checking prices, ${S.pq.length||1} left…</span><button class="ghost sm" data-pricestop="1">Stop</button>`:can?`<button class="sec sm" data-priceall="1">Refresh all prices</button>`:'';
   const tile=(l,v,s,attr)=>attr?`<button class="st" ${attr}><small>${l}</small><b>${v}</b>${s?`<span>${s}</span>`:''}</button>`:`<div class="st"><small>${l}</small><b>${v}</b>${s?`<span>${s}</span>`:''}</div>`;
   return `<div class="stats" role="group" aria-label="Collection stats">
-  <div class="st v"><small>Estimated value</small><b>${T.n?inrR(T.lo,T.hi):'Not priced yet'}</b><span>${T.n} of ${all.length} entries priced, your stamps valued as used${T.oldest?`. Oldest check ${esc(fmtDay(T.oldest))}`:''}</span>${btn?`<div class="pvbtns">${btn}</div>`:''}</div>
+  <div class="st v"><small>Estimated value</small><b>${T.n?inrR(T.lo,T.hi):'Not priced yet'}</b><span>${T.n} of ${all.length} entries priced, your stamps valued as used unless marked mint${T.oldest?`. Oldest check ${esc(fmtDay(T.oldest))}`:''}</span>${btn?`<div class="pvbtns">${btn}</div>`:''}</div>
   ${tile('Stamps',stamps.length.toLocaleString('en-IN'),dups?`${stamps.length-dups} different · ${dups} duplicate${dups>1?'s':''}`:'no duplicates')}
   ${tile('Sets',nSets,`plus ${c.single} single stamp${c.single===1?'':'s'}`)}
   ${tile('Complete sets',c.complete,'')}
@@ -1871,7 +1873,7 @@ function statsHTML(all){
   </div>`}
 function valueLineHTML(all){const T=collectionValue(all),can=S.sample&&S.canWrite!==false,busy=S.pq.length||Object.keys(S.pricing).length;
   const btn=busy?`<span class="small muted">Checking prices, ${S.pq.length||1} left…</span><button class="ghost sm" data-pricestop="1">Stop</button>`:can?`<button class="sec sm" data-priceall="1">Refresh all prices</button>`:'';
-  return `<div class="att calm pvall"><div><b>Estimated value: ${T.n?inrR(T.lo,T.hi):'not checked yet'}</b><span>${T.n} of ${all.length} set${all.length>1?'s':''} priced, your stamps valued as used${T.oldest?`. Oldest check ${esc(fmtDay(T.oldest))}`:''}.</span></div><div class="pvbtns">${btn}</div></div>`}
+  return `<div class="att calm pvall"><div><b>Estimated value: ${T.n?inrR(T.lo,T.hi):'not checked yet'}</b><span>${T.n} of ${all.length} set${all.length>1?'s':''} priced, your stamps valued as used unless marked mint${T.oldest?`. Oldest check ${esc(fmtDay(T.oldest))}`:''}.</span></div><div class="pvbtns">${btn}</div></div>`}
 function priceHTML(set){
   const I=priceInfo(set),busy=S.pricing[set.id],waiting=S.pq.includes(set.id),can=S.sample&&S.canWrite!==false;
   if(busy||waiting)return `<div class="card pv" style="margin-top:12px"><b>${busy?'Checking prices…':'Waiting to check prices…'}</b><div class="prog run"><i></i></div><p class="small muted" style="margin:8px 0 0">Searching catalogues and recent sales. Usually under two minutes; you can leave this screen.</p></div>`;
@@ -1879,7 +1881,7 @@ function priceHTML(set){
   if(!I)return `<div class="card pv" style="margin-top:12px"><div class="pvh"><b>Estimated value</b>${btn}</div><p class="small muted" style="margin:6px 0 0">No price checked yet.</p></div>`;
   const p=I.p,R=[];
   if(!I.ok)R.push(['Your stamps','The checklist changed after the price check. Refresh the price to update it.']);
-  else if(I.held)R.push([`Your ${I.n} stamp${I.n>1?'s':''}, valued as used`,inrR(I.held.lo,I.held.hi)]);
+  else if(I.held)R.push([`Your ${I.n} stamp${I.n>1?'s':''}, valued as ${heldCond(I)}`,inrR(I.held.lo,I.held.hi)]);
   else R.push(['Your stamps','No price found for the ones you have']);
   if(I.fullU)R.push(['Complete set, used',inrR(I.fullU*I.lo,I.fullU)]);
   if(I.fullM)R.push(['Complete set, mint',inrR(I.fullM*I.lo,I.fullM)]);
@@ -1963,7 +1965,7 @@ function editStamp(id){
   openDlg(`<div style="max-width:220px;margin:0 auto 12px">${thumb(s)}</div><h3>Stamp details</h3>
   ${s.printed||s.notes?`<p class="small muted" style="margin:6px 0 0">${s.printed?'Read on the stamp: '+esc(s.printed)+'. ':''}${esc(s.notes||'')}</p>`:''}
   ${fld('title','What it shows')}${fld('spot','How to spot it')}<div class="two">${fld('country','Country')}${fld('year','Year')}${fld('denomination','Face value')}${fld('colour','Colour')}</div>
-  <div class="two"><div><label class="f" for="e-used">Condition</label><select id="e-used">${['mint','used','unclear'].map(o=>`<option ${s.used===o?'selected':''}>${o}</option>`).join('')}</select></div>
+  <div class="two"><div><label class="f" for="e-used">Condition</label><select id="e-used">${[['used','Used'],['mint','Mint (unused)']].map(([o,l])=>`<option value="${o}" ${(s.used==='mint'?'mint':'used')===o?'selected':''}>${l}</option>`).join('')}</select></div>
   <div><label class="f" for="e-set">Set</label><select id="e-set">${opts}<option value="__new">New set…</option></select></div></div>
   <div id="newSetBox" hidden><label class="f" for="e-newset">New set name</label><input id="e-newset"></div>
   <div class="btns"><button class="pri" id="e-save">Save</button><button class="sec" id="e-cancel">Cancel</button></div>
@@ -2033,7 +2035,7 @@ function editBg(setId){
 function addByHand(qid){
   const q=S.queue.find(x=>x.id===qid);if(!q?.photoId)return;
   const set=findOrMakeSet({set_name:'Unsorted stamps'});
-  const st={id:rid(),photoId:q.photoId,box:[0,0,1,1],title:'',country:'',year:'',denomination:'',colour:'',used:'unclear',conf:'low',setId:set,at:Date.now()};
+  const st={id:rid(),photoId:q.photoId,box:[0,0,1,1],title:'',country:'',year:'',denomination:'',colour:'',used:'used',conf:'low',setId:set,at:Date.now()};
   put('stamps',st);q.state='done';q.msg='Added. Fill in the details.';render();editStamp(st.id);
 }
 
@@ -2178,6 +2180,7 @@ document.addEventListener('click',e=>{
   if(t.dataset.nav)return goNav(t.dataset.nav);
   if(t.dataset.nf){S.nf=t.dataset.nf;return renderNew()}
   if(t.dataset.nview){S.nview=t.dataset.nview;try{localStorage.setItem('stampNewView',S.nview)}catch{}return renderNew()}
+  if(t.dataset.mint){const x=S.stamps.get(t.dataset.mint);if(x){const m=x.used!=='mint';put('stamps',{...x,used:m?'mint':'used'});toast(m?'Marked as mint (unused)':'Marked as used');render()}return}
   if(t.dataset.noted){markNoted([t.dataset.noted]);toast('Noted');if(S.view==='stamp')render();return}
   if(t.dataset.notedset){const ids=newStamps().filter(x=>(x.setId||'~')===t.dataset.notedset).map(x=>x.id);markNoted(ids);toast(ids.length>1?`${ids.length} stamps noted`:'Noted');return}
   if(t.id==='notedAll'){if(t.dataset.sure){const ids=newStamps().map(x=>x.id);markNoted(ids);delete t.dataset.sure;t.textContent='Mark everything as noted';toast(`${ids.length} stamps noted`)}else{t.dataset.sure=1;t.textContent='Tap again to mark all'}return}

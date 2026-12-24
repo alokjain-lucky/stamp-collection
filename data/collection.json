@@ -1,5 +1,5 @@
 {
- "exportedAt": 1798079125650,
+ "exportedAt": 1798079290423,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 92,
@@ -17709,7 +17709,7 @@
    "flag": false,
    "noted": true,
    "notedAt": 1797936370514,
-   "notes": "Mint, no postmark.",
+   "notes": "Used (no postmark visible on the front).",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1971",
    "setId": "mxzplcr3r90387",
@@ -17717,7 +17717,7 @@
    "title": "A. K. Savrasov, Country Road (1873)",
    "type": "stamp",
    "unclear": false,
-   "used": "mint",
+   "used": "used",
    "year": "1971",
    "id": "mxzyuwmghuhgz0"
   },
@@ -17736,7 +17736,7 @@
    "denomination": "10K",
    "noted": true,
    "notedAt": 1797935162989,
-   "notes": "Mint, no postmark.",
+   "notes": "Used (no postmark visible on the front).",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1972",
    "setId": "mxz59z7djc8nec",
@@ -17744,7 +17744,7 @@
    "title": "D. G. Levitsky, Portrait of N. I. Novikov",
    "type": "stamp",
    "unclear": false,
-   "used": "mint",
+   "used": "used",
    "year": "1972",
    "id": "mxzrhq3nww3kf2"
   },
@@ -17763,7 +17763,7 @@
    "denomination": "16K",
    "noted": true,
    "notedAt": 1797935162989,
-   "notes": "Mint, no postmark.",
+   "notes": "Used (no postmark visible on the front).",
    "photoId": "mxztzdntknjmtv",
    "printed": "ПОЧТА СССР · ГОСУДАРСТВЕННАЯ ТРЕТЬЯКОВСКАЯ ГАЛЕРЕЯ · МОСКВА · 1972",
    "setId": "mxz59z7djc8nec",
@@ -17771,7 +17771,7 @@
    "title": "M. Shibanov, Peasant Lunch (1774)",
    "type": "stamp",
    "unclear": false,
-   "used": "mint",
+   "used": "used",
    "year": "1972",
    "id": "mxzctez8dhft9i"
   },
@@ -21176,7 +21176,7 @@
    "country": "USSR",
    "denomination": "10+5K",
    "id": "mxzuoss88kt7j2",
-   "notes": "No postmark visible in either photo (unused or a very clean copy).",
+   "notes": "Used (no postmark visible on the front).",
    "photoId": "mxzuosrxzaxlz3",
    "printed": "ПОЧТА СССР · 1988 · 10+5 КОП · СОВЕТСКИЙ ФОНД КУЛЬТУРЫ · З.Е. СЕРЕБРЯКОВА · ПОРТРЕТ О.К. ЛАНСЕРЕ. 1910 г.",
    "setId": "mxzuosrzj923n1",
@@ -21184,7 +21184,7 @@
    "title": "Serebryakova, portrait of O. K. Lanceray",
    "type": "stamp",
    "unclear": false,
-   "used": "mint",
+   "used": "used",
    "year": "1988"
   },
   {
