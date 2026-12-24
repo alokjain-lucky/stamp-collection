@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798082613283,
+ "exportedAt": 1798096041620,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 105,
-  "stamps": 178,
-  "photos": 40
+  "sets": 123,
+  "stamps": 208,
+  "photos": 45
  },
  "sets": [
   {
@@ -1067,7 +1067,8 @@
   {
    "apart": [
     "mxzj63zmxnycey",
-    "mxzfe8mfye31z6"
+    "mxzfe8mfye31z6",
+    "my17pk9u4wc2sw"
    ],
    "at": 1797921472312,
    "background": "Laos issued this set on 20 February 1996. The catalogue doesn't describe each design, so only the stamps you have are described here.",
@@ -4348,10 +4349,12 @@
      "catalogue": "StampWorld 2873",
      "colour": "Multicoloured",
      "denomination": "3c",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Shot put, the shot at the neck",
+     "have": true,
+     "spot": "A close view of an athlete holding the shot against the neck",
+     "stampIds": [
+      "my17xiv9ihnhty"
+     ]
     },
     {
      "c": "likely",
@@ -4534,20 +4537,24 @@
      "catalogue": "StampWorld 581",
      "colour": "Multicoloured",
      "denomination": "0.20R",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Discus throw",
+     "have": true,
+     "spot": "A discus thrower number 13 on a green field",
+     "stampIds": [
+      "my17xiv8bsaagd"
+     ]
     },
     {
      "c": "likely",
      "catalogue": "StampWorld 582",
      "colour": "Multicoloured",
      "denomination": "0.50R",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Long jump",
+     "have": true,
+     "spot": "A woman landing in the long-jump sand pit",
+     "stampIds": [
+      "my17xivqzrqimf"
+     ]
     },
     {
      "c": "likely",
@@ -4834,7 +4841,8 @@
   },
   {
    "apart": [
-    "mxyicll0ce8vub"
+    "mxyicll0ce8vub",
+    "my17xivjgdr5qw"
    ],
    "at": 1797926788567,
    "background": "Hungary issued this set of seven on 29 February 1980, one stamp for each of the Seven Wonders of the Ancient World, designed by László Dudás. Your 1Ft shows Pheidias' statue of Zeus at Olympia beside a map of the Peloponnese.",
@@ -5619,6 +5627,9 @@
    "year": "1984"
   },
   {
+   "apart": [
+    "my17xivgeosptd"
+   ],
    "at": 1797926788567,
    "background": "Between 1976 and 1980 the Soviet Union issued a long run of semi-postal stamps ahead of the Moscow Olympic Games. Each stamp has a second value (the surcharge), and that money went to the Olympic organising fund. This March 1980 set, designed by Nikolai Litvinov, shows five athletics field events: pole vault, discus, javelin, hammer and shot put, plus a relay-race miniature sheet. The hammer throw was a strong event for the USSR: at the Games, Yuriy Sedykh won with a world record of 81.80 m and Soviet athletes took all three medals.",
    "code": "USSR-1980-01",
@@ -6986,6 +6997,9 @@
    "id": "mxyfgypeukbh88"
   },
   {
+   "apart": [
+    "my17pk9q7lyy5m"
+   ],
    "at": 1797927262882,
    "background": "Cuba issued this set of six on 31 January 1983 ahead of the Los Angeles Olympics, with a 1 peso miniature sheet. Your 6c shows basketball.",
    "code": "CUB-1983-01",
@@ -8454,6 +8468,9 @@
    "year": "1960"
   },
   {
+   "apart": [
+    "my17xiveg9cjge"
+   ],
    "at": 1797927546252,
    "background": "Cuba issued this set of six on 20 February 1991 ahead of the Barcelona Olympics, with a large letter B behind each athlete. A 1 peso miniature sheet came out the same day.",
    "code": "CUB-1991-01",
@@ -8846,6 +8863,9 @@
    "year": "1987"
   },
   {
+   "apart": [
+    "my17pk9s1faryy"
+   ],
    "at": 1797931312059,
    "background": "North Korea (DPRK) issued several sets in 1979 for the Moscow Olympics. Your 20 chon shows basketball players and your 30 chon a runner with the Olympic flame, both with the Moscow '80 emblem and a red star.",
    "code": "PRK-1979-01",
@@ -9040,6 +9060,9 @@
    "year": "1979"
   },
   {
+   "apart": [
+    "my17pk9oiz26gs"
+   ],
    "at": 1797931312059,
    "background": "A Soviet set of eight 15K stamps issued on 1 August 1990, one historic monument for each of eight republics. Yours show St Peter's Church against old Riga (Latvia) and St Sophia Cathedral with the Spaso-Efrosinievsky Monastery in Polotsk (Belarus).",
    "code": "USSR-1990-01",
@@ -9299,10 +9322,12 @@
      "catalogue": "StampWorld 2412",
      "colour": "Multicoloured",
      "denomination": "C$0.50",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Basketball",
+     "have": true,
+     "spot": "A player number 8 going up with the ball, a ball beside him",
+     "stampIds": [
+      "my17xiv5zkna3u"
+     ]
     },
     {
      "c": "likely",
@@ -9319,10 +9344,12 @@
      "catalogue": "StampWorld 2414",
      "colour": "Multicoloured",
      "denomination": "C$1.50",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Sprint",
+     "have": true,
+     "spot": "A sprinter leaning forward, Olympic rings below",
+     "stampIds": [
+      "my17xivrbycvve"
+     ]
     },
     {
      "c": "likely",
@@ -9456,6 +9483,9 @@
    "year": "1983"
   },
   {
+   "apart": [
+    "my17pk9ktk6uxp"
+   ],
    "at": 1797931312059,
    "background": "Guinea issued this set of ten on 28 February 1969 for the Mexico City Olympics (XIX JEUX OLYMPIQUES MEXICO 1968), pairing ancient Mexican sculptures with athletes; the top three values are airmail. Your 50F shows a hammer thrower.",
    "code": "GIN-1969-01",
@@ -10740,6 +10770,9 @@
    "year": "1984"
   },
   {
+   "apart": [
+    "my17pk9eypjktu"
+   ],
    "at": 1797931312059,
    "background": "Hungary issued two stamps for the 54th Stamp Day (54. Bélyegnap) on 5 September 1981, showing painted bridal chests, with a 10 Ft miniature sheet. Your 1 Ft is an 18th-century bridal chest (menyasszonyi láda) from Szentgál, designed by Éva Zombory.",
    "code": "HUN-1981-01",
@@ -10875,6 +10908,9 @@
    "year": "1981"
   },
   {
+   "apart": [
+    "my17xivmkxjcfh"
+   ],
    "at": 1797931312059,
    "background": "Cuba issued this set of nine on 24 September 1992 for its medal winners at the Barcelona Olympics (VICTORIAS OLÍMPICAS), three each at 5c, 20c and 50c, also issued as a sheet.",
    "code": "CUB-1992-01",
@@ -12115,6 +12151,9 @@
    "year": "1991"
   },
   {
+   "apart": [
+    "my17pk9gufn7g6"
+   ],
    "at": 1797932098110,
    "background": "Poland issued this set of six for Stamp Day (Dzień Znaczka) on 30 September 1976, showing animals from Corinthian vase paintings of the 7th century BC. Yours is the 4.20 zł bull. Designed by H. Matuszewska.",
    "code": "POL-1976-01",
@@ -12299,7 +12338,8 @@
   },
   {
    "apart": [
-    "mxyf6spudjsj5p"
+    "mxyf6spudjsj5p",
+    "my17xivjgdr5qw"
    ],
    "at": 1797932098110,
    "background": "Hungary issued this set of five on 19 March 1980 showing carved wooden figures from the Holy Sepulchre of Garamszentbenedek (about 1480). Yours are the 1Ft (the Holy Sepulchre itself), the 2Ft \"Máriák az úrkoporsóról\" (the Marys from the Holy Sepulchre) and the 3Ft \"Jakab apostol\" (Saint James the Apostle). Designed by Éva Zombory. It's a different issue from the 1980 Seven Wonders set.",
@@ -13845,10 +13885,12 @@
      "catalogue": "StampWorld 470",
      "colour": "Multicoloured",
      "denomination": "1R",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Discus throw",
+     "have": true,
+     "spot": "A discus thrower in a red vest, Olympic rings at top left",
+     "stampIds": [
+      "my17xiv6qzv67d"
+     ]
     },
     {
      "c": "likely",
@@ -14176,6 +14218,9 @@
    "year": "1975"
   },
   {
+   "apart": [
+    "my17pk9mnxcwns"
+   ],
    "at": 1798009690933,
    "background": "Hungary issued this set of four small stamps on 28 December 1988 showing old Hungarian silverware, designed by György Lengyel. Yours are the 2Ft lidded jug from Buda (late 18th century), the 4Ft sugar bowl from Pest (1822) and the 2Ft teapot from Pest (1846). Only the 5Ft is missing.",
    "code": "HUN-1988-01",
@@ -14542,6 +14587,9 @@
    "year": "1984"
   },
   {
+   "apart": [
+    "my17xivap8m93m"
+   ],
    "at": 1798009690933,
    "background": "North Korea issued this set of six on 10 October 1976 showing paintings of scenes from Kim Il Sung's early life, with a 50 chon miniature sheet. Yours are the 2 chon (visiting the Tosongrang) and the 5 chon (bringing light to the downtrodden homeland).",
    "code": "PRK-1976-01",
@@ -16339,10 +16387,12 @@
      "catalogue": "StampWorld 698",
      "colour": "Multicoloured",
      "denomination": "0.80R",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Cubist guitar painting",
+     "have": true,
+     "spot": "A brown cubist still life with a guitar and white shapes",
+     "stampIds": [
+      "my17pk9wwaajz1"
+     ]
     },
     {
      "c": "likely",
@@ -16627,6 +16677,9 @@
    "year": "1988"
   },
   {
+   "apart": [
+    "my17xivjgdr5qw"
+   ],
    "at": 1798013288876,
    "background": "Hungary issued this single 1Ft stamp on 4 November 1980 for the 100th birthday of the painter Bertalan Pór (1880–1964), showing his self-portrait.",
    "code": "HUN-1980-03",
@@ -18505,10 +18558,12 @@
      "catalogue": "StampWorld 483",
      "colour": "Multicoloured",
      "denomination": "50 xu",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Running",
+     "have": true,
+     "spot": "Two runners, numbers 140 and 110",
+     "stampIds": [
+      "my17xivl2kdxlf"
+     ]
     },
     {
      "c": "likely",
@@ -18547,10 +18602,12 @@
      "catalogue": "StampWorld 487",
      "colour": "Multicoloured",
      "denomination": "5đ",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Shot put",
+     "have": true,
+     "spot": "A shot putter number 20 on an orange checked ground",
+     "stampIds": [
+      "my17xiv771z91r"
+     ]
     },
     {
      "c": "likely",
@@ -19271,6 +19328,3307 @@
     "Paintings"
    ],
    "year": "1984"
+  },
+  {
+   "apart": [
+    "my17pk9bdpwiup"
+   ],
+   "at": 1798095625675,
+   "background": "Grenada issued this set of seven on 21 May 1975 for Easter, each showing a painting of the Crucifixion or the Deposition. Yours is the ½c, by Giovanni Bellini.",
+   "code": "GRD-1975-01",
+   "country": "Grenada",
+   "doubts": "StampWorld doesn't name each painting.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 670–676"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Grenada"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "M. Shamir"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "21 May 1975"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "15"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Easter 1975"
+    }
+   },
+   "id": "my17pk9ad7xxdu",
+   "key": "grenada|1975|easter 1975: crucifixion and deposition paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 670",
+     "colour": "Multicoloured",
+     "denomination": "½c",
+     "design": "Bellini, the dead Christ with the cross",
+     "have": true,
+     "spot": "Christ standing beside the cross on a checkered floor",
+     "stampIds": [
+      "my17pk9crc393t"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 671",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 672",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 673",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 674",
+     "colour": "Multicoloured",
+     "denomination": "35c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 675",
+     "colour": "Multicoloured",
+     "denomination": "75c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 676",
+     "colour": "Multicoloured",
+     "denomination": "$1",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Easter 1975: Crucifixion and Deposition paintings",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 271.7,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 670–676 (21 May 1975).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Grenada, Easter 1975",
+      "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0670"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Grenada, Easter 1975",
+     "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0670"
+    }
+   ],
+   "story": "Grenada marked Easter 1975 with paintings of the Crucifixion and the Deposition, when Christ's body is taken down from the cross, by European masters. Yours shows a work by Giovanni Bellini (about 1430–1516), the leading painter of Renaissance Venice, known for calm landscapes and soft natural light.",
+   "themes": [
+    "Art",
+    "Paintings",
+    "Easter"
+   ],
+   "year": "1975"
+  },
+  {
+   "apart": [
+    "my17pk9ad7xxdu"
+   ],
+   "at": 1798095625675,
+   "background": "Grenada issued this set of seven in 1975 for the 500th birthday of Michelangelo, showing his sculptures and paintings. Yours is the 2c, his statue of Moses.",
+   "code": "GRD-1975-02",
+   "country": "Grenada",
+   "doubts": "StampWorld doesn't describe most of the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 710–716"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Grenada"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1975"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "500th Anniversary of the Birth of Michelangelo"
+    }
+   },
+   "id": "my17pk9bdpwiup",
+   "key": "grenada|1975|500th anniversary of the birth of michelangelo",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 710",
+     "colour": "Multicoloured",
+     "denomination": "½c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 711",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 712",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "Michelangelo, Moses",
+     "have": true,
+     "spot": "The marble head of Moses with a long beard, in black and white",
+     "stampIds": [
+      "my17pk9dh6lxmh"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 713",
+     "colour": "Multicoloured",
+     "denomination": "40c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 714",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 715",
+     "colour": "Multicoloured",
+     "denomination": "75c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 716",
+     "colour": "Multicoloured",
+     "denomination": "$2",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "500th Anniversary of the Birth of Michelangelo",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 272.6,
+     "u": 174.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 710–716 (1975).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Grenada, 500th Anniversary of the Birth of Michelangelo 1975",
+      "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0710"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Grenada, 500th Anniversary of the Birth of Michelangelo 1975",
+     "url": "https://stampworld.com/stamps/Grenada/Postage-stamps/g0710"
+    }
+   ],
+   "story": "Michelangelo Buonarroti was born on 6 March 1475 in Caprese, Tuscany, and became one of the greatest artists of the Renaissance: sculptor of David and the Pietà and painter of the Sistine Chapel ceiling. Your stamp shows his marble Moses, carved for the tomb of Pope Julius II in Rome, with the horns that came from a old mistranslation of the Bible.",
+   "themes": [
+    "Art",
+    "Sculpture"
+   ],
+   "year": "1975"
+  },
+  {
+   "apart": [
+    "mxyhvr2giqy2fm"
+   ],
+   "at": 1798095625675,
+   "background": "Hungary issued two stamps on 4 December 1981 for Christmas. Yours is the 1Ft, a ceramic Madonna nursing the Child by Margit Kovács.",
+   "code": "HUN-1981-02",
+   "country": "Hungary",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3545–3546"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Éva Zombory"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "4 December 1981"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "2 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 11½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Christmas 1981"
+    }
+   },
+   "id": "my17pk9eypjktu",
+   "key": "hungary|1981|christmas 1981",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3545",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Margit Kovács, Nursing Madonna (ceramic)",
+     "have": true,
+     "spot": "A glazed ceramic Madonna nursing the Child on a dark ground",
+     "stampIds": [
+      "my17pk9fijr97l"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3546",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Christmas 1981",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 98.9,
+     "u": 49.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3545–3546 (4 December 1981).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Christmas 1981",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3545//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Christmas 1981",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3545//"
+    }
+   ],
+   "story": "Margit Kovács (1902–1977) was Hungary's best-loved ceramic artist, known for glazed clay figures of mothers, children and saints with long, gentle faces. A museum of her work opened in Szentendre near Budapest in 1973. Hungary's Christmas 1981 stamp shows her Nursing Madonna (Szoptató).",
+   "themes": [
+    "Art",
+    "Sculpture",
+    "Christmas"
+   ],
+   "year": "1981"
+  },
+  {
+   "apart": [
+    "mxyiclkzpn8ghj"
+   ],
+   "at": 1798095625675,
+   "background": "Poland issued two stamps on 15 December 1976 for Christmas, showing Polish religious art. Yours is the 6 zł, a 15th-century Beautiful Madonna (Piękna Madonna).",
+   "code": "POL-1976-02",
+   "country": "Poland",
+   "doubts": "StampWorld doesn't describe the designs; the 6 zł matches.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2470–2471"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "St. Małecki"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 December 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "2 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Christmas 1976: Polish Art"
+    }
+   },
+   "id": "my17pk9gufn7g6",
+   "key": "poland|1976|christmas 1976: polish art",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2470",
+     "colour": "Multicoloured",
+     "denomination": "1 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2471",
+     "colour": "Multicoloured",
+     "denomination": "6 zł",
+     "design": "Beautiful Madonna, 15th century",
+     "have": true,
+     "spot": "A crowned Gothic Madonna in green and gold robes holding the Child",
+     "stampIds": [
+      "my17pk9hkz7dio"
+     ]
+    }
+   ],
+   "name": "Christmas 1976: Polish Art",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 73.9,
+     "u": 49.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2470–2471 (15 December 1976).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Poland, Christmas 1976: Polish Art",
+      "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2470//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, Christmas 1976: Polish Art",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2470//"
+    }
+   ],
+   "story": "'Beautiful Madonnas' (Schöne Madonnen) were a style of Gothic sculpture popular in Central Europe around 1400: graceful standing figures of Mary in deeply folded robes, holding a playful Child. Fine examples survive in Polish churches and museums, such as the Beautiful Madonnas of Wrocław and Gdańsk. Poland's Christmas 1976 stamp shows one of them.",
+   "themes": [
+    "Art",
+    "Sculpture",
+    "Christmas"
+   ],
+   "year": "1976"
+  },
+  {
+   "at": 1798095625675,
+   "background": "Romania issued this set of six on 27 November 1990 with portraits of famous Romanians, designed by Vlasto. Yours is the 50 bani, Stolnic Constantin Cantacuzino.",
+   "code": "ROU-1990-01",
+   "country": "Romania",
+   "doubts": "StampWorld doesn't name the people on the other values.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4617–4622"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Romania"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Vlasto"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "27 November 1990"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Personalities"
+    }
+   },
+   "id": "my17pk9i3ykbim",
+   "key": "romania|1990|personalities",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4617",
+     "colour": "Multicoloured",
+     "denomination": "50b",
+     "design": "Stolnic Constantin Cantacuzino (1640–1716)",
+     "have": true,
+     "spot": "A brown portrait of a man in a fur-trimmed collar",
+     "stampIds": [
+      "my17pk9j84n8ea"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4618",
+     "colour": "Multicoloured",
+     "denomination": "1.50L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4619",
+     "colour": "Multicoloured",
+     "denomination": "2L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4620",
+     "colour": "Multicoloured",
+     "denomination": "3L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4621",
+     "colour": "Multicoloured",
+     "denomination": "4L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4622",
+     "colour": "Multicoloured",
+     "denomination": "5L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Personalities",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 320.7,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4617–4622 (27 November 1990).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Romania, Personalities 1990",
+      "url": "https://www.stampworld.com/stamps/Romania/Postage-stamps/g4617//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Romania, Personalities 1990",
+     "url": "https://www.stampworld.com/stamps/Romania/Postage-stamps/g4617//"
+    }
+   ],
+   "story": "Constantin Cantacuzino (1640–1716) was a Wallachian scholar and statesman who held the court title of stolnic (high steward). He studied in Padua, wrote one of the first histories of the Romanians and drew an early map of Wallachia. Romania included him in its 1990 Personalities set, 350 years after his birth.",
+   "themes": [
+    "People",
+    "History"
+   ],
+   "year": "1990"
+  },
+  {
+   "apart": [
+    "mxyhvr29x9mf5i"
+   ],
+   "at": 1798095625675,
+   "background": "Guinea issued this set of thirteen on 1 June 1982 for the 1980 Moscow Olympics, eight postage values and five airmail. Yours is the 8 syli, a long jumper, with the Moscow emblem and Misha the bear.",
+   "code": "GIN-1982-01",
+   "country": "Guinea",
+   "doubts": "Issued two years after the Games; StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 903–915"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Guinea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1 June 1982"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "13 stamps (5 airmail)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Moscow 1980"
+    }
+   },
+   "id": "my17pk9ktk6uxp",
+   "key": "guinea|1982|olympic games moscow 1980 (1982 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 903",
+     "colour": "Multicoloured",
+     "denomination": "1S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 904",
+     "colour": "Multicoloured",
+     "denomination": "2S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 905",
+     "colour": "Multicoloured",
+     "denomination": "3S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 906",
+     "colour": "Multicoloured",
+     "denomination": "4S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 907",
+     "colour": "Multicoloured",
+     "denomination": "5S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 908",
+     "colour": "Multicoloured",
+     "denomination": "6S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 909",
+     "colour": "Multicoloured",
+     "denomination": "7S",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 910",
+     "colour": "Multicoloured",
+     "denomination": "8S",
+     "design": "Long jump",
+     "have": true,
+     "spot": "A long jumper in front of rainbow bands and a stadium, Misha the bear at right",
+     "stampIds": [
+      "my17pk9ljp0tud"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 911",
+     "colour": "Multicoloured",
+     "denomination": "9S airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 912",
+     "colour": "Multicoloured",
+     "denomination": "10S airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 913",
+     "colour": "Multicoloured",
+     "denomination": "11S airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 914",
+     "colour": "Multicoloured",
+     "denomination": "20S airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 915",
+     "colour": "Multicoloured",
+     "denomination": "25S airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Moscow 1980 (1982 issue)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 1630.3,
+     "u": 518.5
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     },
+     {
+      "m": 296.7,
+      "u": 73.9
+     },
+     {
+      "m": 395.6,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 903–915 (1 June 1982).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Guinea, Olympic Games Moscow 1980 (1982)",
+      "url": "https://www.stampworld.com/stamps/Guinea/Postage-stamps/g0903//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Guinea, Olympic Games Moscow 1980 (1982)",
+     "url": "https://www.stampworld.com/stamps/Guinea/Postage-stamps/g0903//"
+    }
+   ],
+   "story": "The 1980 Moscow Olympics were the first held in Eastern Europe, and the mascot was Misha the bear, who appears on your stamp. Guinea issued its Moscow set in 1982, well after the Games. The syli was Guinea's currency from 1972 to 1986.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1982"
+  },
+  {
+   "apart": [
+    "mxzsjol4drspa0"
+   ],
+   "at": 1798095625675,
+   "background": "Hungary issued this set of four on 20 April 1988 for the Seoul Olympics, with a 20Ft miniature sheet. Yours is one of the two 4Ft stamps.",
+   "code": "HUN-1988-02",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't say which 4Ft shows which sport, so it's placed on the first.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3982–3985, sheet 3986"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 April 1988"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps and a 20Ft miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13¼ × 13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Seoul 1988"
+    }
+   },
+   "id": "my17pk9mnxcwns",
+   "key": "hungary|1988|olympic games seoul 1988",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3982",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3983",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "Athlete in action, Seoul emblem",
+     "have": true,
+     "spot": "An athlete in brown tones with the Olympic rings, Budapest postmark",
+     "stampIds": [
+      "my17pk9n5od4l3"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3984",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3985",
+     "colour": "Multicoloured",
+     "denomination": "6Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Seoul 1988",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 271.7,
+     "u": 123.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3982–3985 (20 April 1988).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "20Ft miniature sheet",
+     "m": 593.3,
+     "u": 593.3
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Olympic Games Seoul 1988",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3982//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Olympic Games Seoul 1988",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3982//"
+    }
+   ],
+   "story": "The 1988 Summer Olympics in Seoul, South Korea, brought back most of the countries that had boycotted Moscow 1980 or Los Angeles 1984. Hungary, which had stayed away from Los Angeles, won 11 gold medals in Seoul. Hungary's set shows Olympic sports in front of the Seoul Games emblem.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1988"
+  },
+  {
+   "apart": [
+    "mxyhvr27yfx7wl"
+   ],
+   "at": 1798095625675,
+   "background": "The USSR issued this pair of charity stamps on 12 December 1990 with paintings by Nicholas Roerich. Yours is the 20+10 kopek, Pskovo-Pechersky Monastery (1907).",
+   "code": "USSR-1990-02",
+   "country": "USSR",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 5953–5954"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "12 December 1990"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "2 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Paintings by Nicholas Roerich"
+    }
+   },
+   "id": "my17pk9oiz26gs",
+   "key": "ussr|1990|paintings by nicholas roerich",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5953",
+     "colour": "Multicoloured",
+     "denomination": "10+5K",
+     "design": "Unkrada (1909)",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 5954",
+     "colour": "Multicoloured",
+     "denomination": "20+10K",
+     "design": "Pskovo-Pechersky Monastery (1907)",
+     "have": true,
+     "spot": "White monastery walls with domed towers, painted in 1907",
+     "stampIds": [
+      "my17pk9p3xcctf"
+     ]
+    }
+   ],
+   "name": "Paintings by Nicholas Roerich",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 49.9,
+     "u": 49.9
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 5953–5954 (12 December 1990).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: USSR, Painting by N. K. Rerikh 1990",
+      "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5953//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR, Painting by N. K. Rerikh 1990",
+     "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g5953//"
+    }
+   ],
+   "story": "Nicholas Roerich (1874–1947) was a Russian painter, writer and archaeologist, famous for paintings of old Russia and later of the Himalayas, where he settled in India's Kullu valley. He also proposed the Roerich Pact of 1935 to protect cultural monuments in war. Your stamp shows his 1907 painting of the Pskovo-Pechersky Monastery, an old cave monastery near Pskov.",
+   "themes": [
+    "Art",
+    "Paintings"
+   ],
+   "year": "1990"
+  },
+  {
+   "apart": [
+    "mxyfgypfdrgsay"
+   ],
+   "at": 1798095625675,
+   "background": "Cuba issued this set of six on 14 August 1983 for the 9th Pan American Games in Caracas, Venezuela. Yours is the 30c, basketball.",
+   "code": "CUB-1983-02",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2751–2756"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "14 August 1983"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾ × 12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "9th Pan American Games, Caracas 1983"
+    }
+   },
+   "id": "my17pk9q7lyy5m",
+   "key": "cuba|1983|9th pan american games, caracas 1983",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2751",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2752",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2753",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2754",
+     "colour": "Multicoloured",
+     "denomination": "20c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2755",
+     "colour": "Multicoloured",
+     "denomination": "30c",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Players reaching for the ball in front of a large red figure",
+     "stampIds": [
+      "my17pk9rpiih3o"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2756",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "9th Pan American Games, Caracas 1983",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 296.7,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2751–2756 (14 August 1983).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Cuba, 9th Pan-American Games, Caracas 1983",
+      "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g2751//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba, 9th Pan-American Games, Caracas 1983",
+     "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g2751//"
+    }
+   ],
+   "story": "The 9th Pan American Games were held in Caracas, Venezuela, in August 1983, with athletes from across the Americas. Cuba was one of the strongest teams, second only to the United States in the medal table. This set shows the sports, with basketball on your stamp.",
+   "themes": [
+    "Sports",
+    "Basketball"
+   ],
+   "year": "1983"
+  },
+  {
+   "apart": [
+    "mxyhvr26tc3rvi"
+   ],
+   "at": 1798095625675,
+   "background": "North Korea issued this set of eight on 20 October 1980 honouring champions of the Moscow Olympics, each with their country's flag. Yours is the 40 chon, Marita Koch of East Germany.",
+   "code": "PRK-1980-01",
+   "country": "North Korea",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2094–2101, sheet 2102"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 October 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps and a 70ch miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Moscow 1980: Medal Winners"
+    }
+   },
+   "id": "my17pk9s1faryy",
+   "key": "north korea|1980|olympic games moscow 1980: medal winners",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2094",
+     "colour": "Multicoloured",
+     "denomination": "10ch",
+     "design": "Aleksandr Melentev",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2095",
+     "colour": "Multicoloured",
+     "denomination": "20ch",
+     "design": "Robert Dill-Bundi",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2096",
+     "colour": "Multicoloured",
+     "denomination": "25ch",
+     "design": "Stoyan Deltchev",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2097",
+     "colour": "Multicoloured",
+     "denomination": "30ch",
+     "design": "Chang Se Hong and Li Ho Pyong",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2098",
+     "colour": "Multicoloured",
+     "denomination": "35ch",
+     "design": "Ho Bong Chol",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2099",
+     "colour": "Multicoloured",
+     "denomination": "40ch",
+     "design": "Marita Koch",
+     "have": true,
+     "spot": "A sprinter over a gold medal, with the flags of North Korea and East Germany",
+     "stampIds": [
+      "my17pk9trcsiow"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2100",
+     "colour": "Multicoloured",
+     "denomination": "50ch",
+     "design": "Anatoly Starostin",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2101",
+     "colour": "Multicoloured",
+     "denomination": "70ch",
+     "design": "Teófilo Stevenson",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Moscow 1980: Medal Winners",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 1037,
+     "u": 345.7
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 494.4,
+      "u": 98.9
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2094–2101 (20 October 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "70ch miniature sheet (Stevenson)",
+     "m": 296.7,
+     "u": 147.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: North Korea, 1980 Olympic Games Moscow Medal Winners",
+      "url": "https://stampworld.com/stamps/North-Korea/Postage stamps/1946-2024?page=47"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea, 1980 Olympic Games Moscow Medal Winners",
+     "url": "https://stampworld.com/stamps/North-Korea/Postage stamps/1946-2024?page=47"
+    }
+   ],
+   "story": "Marita Koch of East Germany won the 400 m at the 1980 Moscow Olympics. In 1985 she ran 47.60 seconds, a 400 m world record that still stands. North Korea's set honours Moscow champions from several countries, including the Cuban boxer Teófilo Stevenson.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1980"
+  },
+  {
+   "apart": [
+    "mxzhbqy50zcvp4"
+   ],
+   "at": 1798095625675,
+   "background": "Laos issued this set of five on 5 April 1995 ahead of the Atlanta Olympics, inscribed Pré-Olympique Atlanta 96, with a 700K miniature sheet. Yours is the 350K, basketball. It's a different issue from the 1996 Atlanta set.",
+   "code": "LAO-1995-01",
+   "country": "Laos",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1460–1464, sheet 1465"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Laos"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "5 April 1995"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps and a 700K miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Atlanta 1996 (1995 issue)"
+    }
+   },
+   "id": "my17pk9u4wc2sw",
+   "key": "laos|1995|olympic games atlanta 1996 (1995 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1460",
+     "colour": "Multicoloured",
+     "denomination": "60K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1461",
+     "colour": "Multicoloured",
+     "denomination": "80K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1462",
+     "colour": "Multicoloured",
+     "denomination": "200K",
+     "design": "Hammer throw",
+     "have": true,
+     "spot": "A hammer thrower in front of ancient ruins",
+     "stampIds": [
+      "my17xivtoiphda"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1463",
+     "colour": "Multicoloured",
+     "denomination": "350K",
+     "design": "Basketball",
+     "have": true,
+     "spot": "A player jumping to shoot, PRÉ-OLYMPIQUE ATLANTA 96 at top",
+     "stampIds": [
+      "my17pk9va3mcwg"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1464",
+     "colour": "Multicoloured",
+     "denomination": "700K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Atlanta 1996 (1995 issue)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095625675,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 469.5,
+     "u": 197.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 246.8,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1460–1464 (5 April 1995).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "700K miniature sheet",
+     "m": 246.8,
+     "u": 73.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Laos, 1995 Olympic Games Atlanta",
+      "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g1460//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095625675,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Laos, 1995 Olympic Games Atlanta",
+     "url": "https://www.stampworld.com/stamps/Laos/Postage-stamps/g1460//"
+    }
+   ],
+   "story": "Laos issued this pre-Olympic set in 1995, a year before the Atlanta Games. Atlanta 1996 was the centenary Olympics, 100 years after the first modern Games in Athens. Your stamp shows basketball, a sport the United States 'Dream Team' of NBA stars won again in Atlanta.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Basketball"
+   ],
+   "year": "1995"
+  },
+  {
+   "apart": [
+    "mxzsjol6nfsy39"
+   ],
+   "at": 1798095997117,
+   "background": "North Korea issued this set of six on 2 August 1976 for champions of the Montreal Olympics, with a 50ch miniature sheet. Yours is the 15 chon, Guy Drut of France, 110 m hurdles.",
+   "code": "PRK-1976-02",
+   "country": "North Korea",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1580–1585"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "North Korea"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "2 August 1976"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps and a 50ch miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Montreal 1976: Winners"
+    }
+   },
+   "id": "my17xivap8m93m",
+   "key": "north korea|1976|olympic games montreal 1976: winners",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1580",
+     "colour": "Multicoloured",
+     "denomination": "2ch",
+     "design": "Ku Yong Jo",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1581",
+     "colour": "Multicoloured",
+     "denomination": "5ch",
+     "design": "Nadia Comăneci",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1582",
+     "colour": "Multicoloured",
+     "denomination": "10ch",
+     "design": "Tadeusz Ślusarski",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1583",
+     "colour": "Multicoloured",
+     "denomination": "15ch",
+     "design": "Guy Drut, 110 m hurdles",
+     "have": true,
+     "spot": "A hurdler with a gold medal and the Olympic flame",
+     "stampIds": [
+      "my17xivberzt23"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1584",
+     "colour": "Multicoloured",
+     "denomination": "25ch",
+     "design": "Bernt Johansson",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1585",
+     "colour": "Multicoloured",
+     "denomination": "40ch",
+     "design": "Football, East Germany",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Montreal 1976: Winners",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 717.2,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 395.6,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1580–1585 (2 August 1976).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "50ch miniature sheet",
+     "m": 988,
+     "u": null
+    },
+    "sources": [
+     {
+      "title": "StampWorld: North Korea, 1976 Olympic Games Montreal Winners",
+      "url": "https://www.stampworld.com/stamps/North-Korea/Postage-stamps/g1580//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: North Korea, 1976 Olympic Games Montreal Winners",
+     "url": "https://www.stampworld.com/stamps/North-Korea/Postage-stamps/g1580//"
+    }
+   ],
+   "story": "Guy Drut won the 110 m hurdles for France at the 1976 Montreal Olympics, four years after taking silver in Munich. He later served as France's minister for youth and sport. North Korea's set honours Montreal champions from several countries, including the gymnast Nadia Comăneci, who scored the first perfect 10.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1976"
+  },
+  {
+   "at": 1798095997117,
+   "background": "An unofficial label issued in the name of the Sahrawi Arab Democratic Republic (RASD), dated 1994 and marked Atlanta 96. Yours is the 29 pesetas, a distance runner. Go Lowe's Stamps lists a 1994 Atlanta set of five as illegal labels.",
+   "code": "ESH-1994-01",
+   "country": "Western Sahara",
+   "doubts": "No catalogue lists the values or designs; the set of five comes from a list of illegal labels.",
+   "fields": {
+    "country": {
+     "c": "confirmed",
+     "v": "Western Sahara"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1994 (printed on it)"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 labels"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Atlanta 1996 Olympic Games (unofficial issue)"
+    },
+    "status": {
+     "c": "likely",
+     "v": "Unofficial (illegal) issue, not valid for postage"
+    }
+   },
+   "id": "my17xivcfajzk0",
+   "key": "western sahara|1994|atlanta 1996 olympic games (unofficial issue, 1994)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "29 ptas",
+     "design": "Distance runner",
+     "have": true,
+     "spot": "A runner number 33 on a red track",
+     "stampIds": [
+      "my17xivd5ciklx"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Atlanta 1996 Olympic Games (unofficial issue, 1994)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "No catalogue value (unofficial label)",
+    "conf": "low",
+    "full": {
+     "m": 125,
+     "u": 51
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "No catalogue value: unofficial labels like this sell for a few rupees each. Priced as a token amount, not from a catalogue.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1995",
+      "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1995.htm"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1994",
+     "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1994.htm"
+    }
+   ],
+   "story": "Like your 1995 and 1996 labels, this one is issued in the name of the Sahrawi Arab Democratic Republic, which claims Western Sahara, a territory mostly held by Morocco. It isn't valid postage and was made for collectors. Dated 1994, it looks ahead to the Atlanta Olympics with a distance runner.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1994"
+  },
+  {
+   "apart": [
+    "mxyfn1cpkx3tmq"
+   ],
+   "at": 1798095997117,
+   "background": "Cuba issued this set of six on 20 February 1990 ahead of the Barcelona Olympics, with a 1 peso miniature sheet. You have the 4c (running) and the 5c (basketball).",
+   "code": "CUB-1990-01",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3373–3378, sheet 3379"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 February 1990"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps and a 1 peso miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992"
+    }
+   },
+   "id": "my17xiveg9cjge",
+   "key": "cuba|1990|olympic games barcelona 1992 (1990 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3373",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3374",
+     "colour": "Multicoloured",
+     "denomination": "4c",
+     "design": "Running",
+     "have": true,
+     "spot": "Runners, number 128 in front, with the Olympic rings",
+     "stampIds": [
+      "my17xivsyskukf"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3375",
+     "colour": "Multicoloured",
+     "denomination": "5c",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Players number 4 and others reaching for the ball under the basket",
+     "stampIds": [
+      "my17xivf19tmq0"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3376",
+     "colour": "Multicoloured",
+     "denomination": "10c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3377",
+     "colour": "Multicoloured",
+     "denomination": "30c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3378",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992 (1990 issue)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3373–3378 (20 February 1990).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "1 peso miniature sheet",
+     "m": 296.7,
+     "u": 296.7
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cuba, Olympic Games Barcelona '92 (1990)",
+      "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g3373//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba, Olympic Games Barcelona '92 (1990)",
+     "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g3373//"
+    }
+   ],
+   "story": "Cuba started issuing stamps for the 1992 Barcelona Olympics more than two years early, with this 1990 set and another in 1991. Cuba had stayed away from the 1984 and 1988 Games, so Barcelona was its first Olympics in twelve years, and it finished fifth in the medal table.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Basketball",
+    "Athletics"
+   ],
+   "year": "1990"
+  },
+  {
+   "apart": [
+    "mxyf6spy87dlme"
+   ],
+   "at": 1798095997117,
+   "background": "The USSR issued this set of five semi-postal stamps on 6 February 1980, one of a long series for the Moscow Olympics, drawn by N. Litvinov. You have a runner on the 10+5 kopek and a high jumper whose value is hidden under the postmark.",
+   "code": "USSR-1980-02",
+   "country": "USSR",
+   "doubts": "StampWorld doesn't describe the designs. I matched this set by date and style against your throwing set (USSR-1980-01, March 1980), so the set is likely, not certain.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 4718–4722"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "USSR"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "N. Litvinov"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "6 February 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¼ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Games of the XXII Olympiad, Moscow 1980"
+    }
+   },
+   "id": "my17xivgeosptd",
+   "key": "ussr|1980|games of the xxii olympiad, moscow 1980: athletics (february 1980)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4718",
+     "colour": "Multicoloured",
+     "denomination": "4+2K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4719",
+     "colour": "Multicoloured",
+     "denomination": "6+3K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4720",
+     "colour": "Multicoloured",
+     "denomination": "10+5K",
+     "design": "Running",
+     "have": true,
+     "spot": "A runner drawn like a bronze statue on a red frame",
+     "stampIds": [
+      "my17xivhbwkaus"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4721",
+     "colour": "Multicoloured",
+     "denomination": "16+6K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 4722",
+     "colour": "Multicoloured",
+     "denomination": "20+10K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Games of the XXII Olympiad, Moscow 1980: Athletics (February 1980)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 148.8,
+     "u": 148.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 4718–4722 (6 February 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: USSR, Olympic Games Moscow (6 February 1980)",
+      "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g4718//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: USSR, Olympic Games Moscow (6 February 1980)",
+     "url": "https://www.stampworld.com/stamps/USSR/Postage-stamps/g4718//"
+    }
+   ],
+   "story": "From 1976 to 1980 the USSR issued more than a dozen sets of charity stamps to help pay for the Moscow Olympics; the second number on each stamp is the extra amount that went to the Games. This 1980 set shows athletics events drawn like classical sculptures, the same style as your throwing stamps.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1980"
+  },
+  {
+   "apart": [
+    "mxyf6spudjsj5p",
+    "mxyicll0ce8vub",
+    "mxzuoss0qwt66c"
+   ],
+   "at": 1798095997117,
+   "background": "Hungary issued this airmail set of seven on 16 June 1980 for the Moscow Olympics, designed by József Vertel, with a 20Ft miniature sheet. Yours is the 1Ft, wrestling.",
+   "code": "HUN-1980-04",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3456–3462, sheet 3463"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "József Vertel"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "16 June 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 airmail stamps and a 20Ft miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Moscow 1980"
+    }
+   },
+   "id": "my17xivjgdr5qw",
+   "key": "hungary|1980|olympic games moscow 1980 (airmail)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3456",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3457",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3458",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Wrestling",
+     "have": true,
+     "spot": "Two wrestlers locked together over golden rings and the Moscow emblem",
+     "stampIds": [
+      "my17xivk4ix3jv"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3459",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3460",
+     "colour": "Multicoloured",
+     "denomination": "3Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3461",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3462",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Moscow 1980 (airmail)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 414,
+     "u": 284.7
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 51.8,
+      "u": 25.9
+     },
+     {
+      "m": 77.6,
+      "u": 25.9
+     },
+     {
+      "m": 103.5,
+      "u": 51.8
+     },
+     {
+      "m": 103.5,
+      "u": 103.5
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3456–3462 (16 June 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "20Ft miniature sheet",
+     "m": 622,
+     "u": 622
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, Olympic Games Moscow 1980",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3456//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, Olympic Games Moscow 1980",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g3456//"
+    }
+   ],
+   "story": "Wrestling is one of Hungary's strongest Olympic sports. At Moscow 1980 Hungary won a gold in Greco-Roman wrestling through Norbert Növényi. This airmail set shows the sports over a pattern of golden rings around the Moscow Games emblem.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Wrestling"
+   ],
+   "year": "1980"
+  },
+  {
+   "apart": [
+    "mxyhvr2h0mzell"
+   ],
+   "at": 1798095997117,
+   "background": "Cuba issued this set of five on 24 September 1992 for the 6th IAAF World Cup in Athletics, held in Havana that month. Yours is the 30c, hammer throw.",
+   "code": "CUB-1992-02",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 3624–3628"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "24 September 1992"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "6th World Cup in Athletics, Havana 1992"
+    }
+   },
+   "id": "my17xivmkxjcfh",
+   "key": "cuba|1992|6th world cup in athletics, havana 1992",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3624",
+     "colour": "Multicoloured",
+     "denomination": "5c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3625",
+     "colour": "Multicoloured",
+     "denomination": "20c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3626",
+     "colour": "Multicoloured",
+     "denomination": "30c",
+     "design": "Hammer throw",
+     "have": true,
+     "spot": "A hammer thrower in a red and white vest, Habana 92 emblem",
+     "stampIds": [
+      "my17xivnuewa78"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3627",
+     "colour": "Multicoloured",
+     "denomination": "40c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 3628",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "6th World Cup in Athletics, Havana 1992",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 345.7,
+     "u": 172.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 3624–3628 (24 September 1992).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Cuba, The 6th World Athletics Cup, Havana 1992",
+      "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g3624//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba, The 6th World Athletics Cup, Havana 1992",
+     "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g3624//"
+    }
+   ],
+   "story": "The IAAF World Cup in Athletics was a team contest between continents and leading nations. Its sixth edition was held in Havana in September 1992, just after Barcelona, and the stadium was built for the 1991 Pan American Games. Your stamp shows a hammer thrower beside the cup's emblem.",
+   "themes": [
+    "Sports",
+    "Athletics"
+   ],
+   "year": "1992"
+  },
+  {
+   "at": 1798095997117,
+   "background": "Vietnam issued this set of seven on 28 March 1992 for the Barcelona Olympics, with a 10,000đ miniature sheet. Yours is the 4000đ, a 100 m sprinter.",
+   "code": "VNM-1992-01",
+   "country": "Vietnam",
+   "doubts": "Your stamp shows no Olympic rings and StampWorld doesn't describe the designs. The 4000đ value and 1992 date match this set, so it's likely, not certain.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1563–1569, sheet 1570"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Vietnam"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "28 March 1992"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps and a 10,000đ miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992"
+    }
+   },
+   "id": "my17xivoopwbr2",
+   "key": "vietnam|1992|olympic games barcelona 1992",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1563",
+     "colour": "Multicoloured",
+     "denomination": "400đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1564",
+     "colour": "Multicoloured",
+     "denomination": "600đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1565",
+     "colour": "Multicoloured",
+     "denomination": "1000đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1566",
+     "colour": "Multicoloured",
+     "denomination": "3000đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1567",
+     "colour": "Multicoloured",
+     "denomination": "4000đ",
+     "design": "100 m sprint",
+     "have": true,
+     "spot": "A sprinter coming out of the blocks",
+     "stampIds": [
+      "my17xivpejjclx"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1568",
+     "colour": "Multicoloured",
+     "denomination": "5000đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1569",
+     "colour": "Multicoloured",
+     "denomination": "6000đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798095997117,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 469.5,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     },
+     {
+      "m": 147.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1563–1569 (28 March 1992).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "10,000đ miniature sheet",
+     "m": 296.7,
+     "u": 98.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Vietnam, Olympic Games Barcelona 1992",
+      "url": "https://www.stampworld.com/stamps/Vietnam/Postage-stamps/g1563//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798095997117,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Vietnam, Olympic Games Barcelona 1992",
+     "url": "https://www.stampworld.com/stamps/Vietnam/Postage-stamps/g1563//"
+    }
+   ],
+   "story": "The 1992 Barcelona Olympics were the first Summer Games in 20 years without a boycott, and the first after the end of the Cold War. Vietnam's set shows the sports, and the high values reflect the fast inflation of the đồng at the time. Your stamp shows the start of a 100 m sprint.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1992"
   }
  ],
  "stamps": [
@@ -23996,6 +27354,756 @@
    "unclear": false,
    "used": "used",
    "year": "1984"
+  },
+  {
+   "at": 1798095625675,
+   "box": [
+    0.0122,
+    0.0423,
+    0.1956,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Grenada",
+   "denomination": "½c",
+   "id": "my17pk9crc393t",
+   "notes": "Cancelled.",
+   "photoId": "my17pk987gps64",
+   "printed": "GRENADA · EASTER 1975 · Bellini · ½c",
+   "setId": "my17pk9ad7xxdu",
+   "spot": "Christ standing beside the cross on a checkered floor",
+   "title": "Bellini, the dead Christ with the cross",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1975"
+  },
+  {
+   "at": 1798095625676,
+   "box": [
+    0.2078,
+    0.0423,
+    0.3887,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Grenada",
+   "denomination": "2c",
+   "id": "my17pk9dh6lxmh",
+   "notes": "Cancelled.",
+   "photoId": "my17pk987gps64",
+   "printed": "GRENADA · 2c · MICHELANGELO 500th ANNIVERSARY OF BIRTH",
+   "setId": "my17pk9bdpwiup",
+   "spot": "The marble head of Moses with a long beard, in black and white",
+   "title": "Michelangelo, Moses",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1975"
+  },
+  {
+   "at": 1798095625677,
+   "box": [
+    0.4009,
+    0.0423,
+    0.5839,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "my17pk9fijr97l",
+   "notes": "Cancelled.",
+   "photoId": "my17pk987gps64",
+   "printed": "MAGYAR POSTA · 1Ft · KARÁCSONY '81 · KOVÁCS MARGIT SZOPTATÓ · ZOMBORY É.",
+   "setId": "my17pk9eypjktu",
+   "spot": "A glazed ceramic Madonna nursing the Child on a dark ground",
+   "title": "Margit Kovács, Nursing Madonna",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1981"
+  },
+  {
+   "at": 1798095625678,
+   "box": [
+    0.596,
+    0.0423,
+    0.7745,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "6 zł",
+   "id": "my17pk9hkz7dio",
+   "notes": "Cancelled.",
+   "photoId": "my17pk987gps64",
+   "printed": "POLSKA · PIĘKNA MADONNA · XV W · 6 zł",
+   "setId": "my17pk9gufn7g6",
+   "spot": "A crowned Gothic Madonna in green and gold robes holding the Child",
+   "title": "Beautiful Madonna, 15th century",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1798095625679,
+   "box": [
+    0.7866,
+    0.0423,
+    0.9878,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Romania",
+   "denomination": "50b",
+   "id": "my17pk9j84n8ea",
+   "notes": "Cancelled.",
+   "photoId": "my17pk987gps64",
+   "printed": "POSTA ROMÂNA · 50 B · STOLNIC. CONSTANTIN CANTACUZINO 1640–1716 · VLASTO",
+   "setId": "my17pk9i3ykbim",
+   "spot": "A brown portrait of a man in a fur-trimmed collar",
+   "title": "Stolnic Constantin Cantacuzino",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798095625680,
+   "box": [
+    0.0095,
+    0.0216,
+    0.2959,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Guinea",
+   "denomination": "8 syli",
+   "id": "my17pk9ljp0tud",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "République Populaire Révolutionnaire de Guinée · Jeux Olympiques à Moscou · 8 SYLI",
+   "setId": "my17pk9ktk6uxp",
+   "spot": "A long jumper in front of rainbow bands and a stadium, Misha the bear at right",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1982"
+  },
+  {
+   "at": 1798095625681,
+   "box": [
+    0.3053,
+    0.0216,
+    0.5609,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "4Ft",
+   "id": "my17pk9n5od4l3",
+   "notes": "Cancelled. Placed on the first 4Ft; StampWorld doesn't say which design is which.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "MAGYAR POSTA · XXIV. NYÁRI OLIMPIA · 4Ft",
+   "setId": "my17pk9mnxcwns",
+   "spot": "An athlete in brown tones with the Olympic rings, Budapest postmark",
+   "title": "Athlete in action, Seoul emblem",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798095625682,
+   "box": [
+    0.5704,
+    0.0216,
+    0.7176,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "20+10K",
+   "id": "my17pk9p3xcctf",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "ПОЧТА СССР · 1990 · 20+10 · Н.К. РЕРИХ · ПСКОВО-ПЕЧЕРСКИЙ МОНАСТЫРЬ",
+   "setId": "my17pk9oiz26gs",
+   "spot": "White monastery walls with domed towers, painted in 1907",
+   "title": "Roerich, Pskovo-Pechersky Monastery",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798095625683,
+   "box": [
+    0.0095,
+    0.5108,
+    0.1759,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "30c",
+   "id": "my17pk9rpiih3o",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "CUBA correos · 30 · IX JUEGOS DEPORTIVOS PANAMERICANOS 1983",
+   "setId": "my17pk9q7lyy5m",
+   "spot": "Players reaching for the ball in front of a large red figure",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095625684,
+   "box": [
+    0.1854,
+    0.5108,
+    0.314,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "40ch",
+   "id": "my17pk9trcsiow",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "DPR KOREA · OLYMPICS 1980 · Koch, Marita GDR · Athletics 400m · 40ch",
+   "setId": "my17pk9s1faryy",
+   "spot": "A sprinter over a gold medal, with the flags of North Korea and East Germany",
+   "title": "Marita Koch, 400 m",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798095625685,
+   "box": [
+    0.3235,
+    0.5108,
+    0.583,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "350K",
+   "id": "my17pk9va3mcwg",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "POSTES LAO 1995 · PRE-OLYMPIQUE ATLANTA 96 · 350K",
+   "setId": "my17pk9u4wc2sw",
+   "spot": "A player jumping to shoot, PRÉ-OLYMPIQUE ATLANTA 96 at top",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1995"
+  },
+  {
+   "at": 1798095625686,
+   "box": [
+    0.727,
+    0.0216,
+    0.9905,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.80R",
+   "id": "my17pk9wwaajz1",
+   "notes": "Cancelled.",
+   "photoId": "my17pk991wnkn3",
+   "printed": "R.P. Kampuchea · postes 1985 · 0.80 Riel",
+   "setId": "mxzuosryvqn2xa",
+   "spot": "A brown cubist still life with a guitar and white shapes",
+   "title": "Cubist guitar painting",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1985"
+  },
+  {
+   "at": 1798095997117,
+   "box": [
+    0.0114,
+    0.0423,
+    0.1995,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Nicaragua",
+   "denomination": "C$0.50",
+   "id": "my17xiv5zkna3u",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv2rxk1rf",
+   "printed": "NICARAGUA correos · C$0.50 · JUEGOS OLIMPICOS LOS ANGELES 84",
+   "setId": "mxyhvr289n2zab",
+   "spot": "A player number 8 going up with the ball, a ball beside him",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095997118,
+   "box": [
+    0.211,
+    0.0423,
+    0.3976,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "1R",
+   "id": "my17xiv6qzv67d",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv2rxk1rf",
+   "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · POSTES · 1983 · LOS ANGELES 1984 · 1 RIEL (Khmer numerals)",
+   "setId": "mxzsba2zptbt1i",
+   "spot": "A discus thrower in a red vest, Olympic rings at top left",
+   "title": "Discus throw",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095997119,
+   "box": [
+    0.409,
+    0.0423,
+    0.5919,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Vietnam",
+   "denomination": "5đ",
+   "id": "my17xiv771z91r",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv2rxk1rf",
+   "printed": "VIỆT NAM · BƯU CHÍNH · 1983 · LOS ANGELES 84 · 5 ĐỒNG",
+   "setId": "my0yn6aj2kcuwo",
+   "spot": "A shot putter number 20 on an orange checked ground",
+   "title": "Shot put",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095997120,
+   "box": [
+    0.6033,
+    0.0423,
+    0.79,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.20R",
+   "id": "my17xiv8bsaagd",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv2rxk1rf",
+   "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · 0,20 RIEL · POSTES · XXIII JEUX OLYMPIQUES LOS ANGELES 84 · 1984",
+   "setId": "mxyf258zm3csmy",
+   "spot": "A discus thrower number 13 on a green field",
+   "title": "Discus throw",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798095997121,
+   "box": [
+    0.8014,
+    0.0423,
+    0.9886,
+    0.9577
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "3c",
+   "id": "my17xiv9ihnhty",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv2rxk1rf",
+   "printed": "CUBA 1984 CORREOS · 3 · POR LA PUREZA Y PRESTIGIO DEL DEPORTE MUNDIAL",
+   "setId": "mxyf258yxgr1o8",
+   "spot": "A close view of an athlete holding the shot against the neck",
+   "title": "Shot put, the shot at the neck",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798095997122,
+   "box": [
+    0.0101,
+    0.0216,
+    0.1807,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "North Korea",
+   "denomination": "15ch",
+   "id": "my17xivberzt23",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "조선우표 · 15전 · DPR OF KOREA · FRANCE Guy Drut (110 m Hurdles)",
+   "setId": "my17xivap8m93m",
+   "spot": "A hurdler with a gold medal and the Olympic flame",
+   "title": "Guy Drut, 110 m hurdles",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1976"
+  },
+  {
+   "at": 1798095997123,
+   "box": [
+    0.3567,
+    0.0216,
+    0.5268,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Western Sahara",
+   "denomination": "29 ptas",
+   "id": "my17xivd5ciklx",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "SAHARA OCC. R.A.S.D. · ATLANTA 96 · 29 PTAS · CORREOS 1994",
+   "setId": "my17xivcfajzk0",
+   "spot": "A runner number 33 on a red track",
+   "title": "Distance runner",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1994"
+  },
+  {
+   "at": 1798095997124,
+   "box": [
+    0.1777,
+    0.5108,
+    0.3246,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "5c",
+   "id": "my17xivf19tmq0",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "CUBA CORREOS 1990 · 5 · JUEGOS OLIMPICOS BARCELONA 92",
+   "setId": "my17xiveg9cjge",
+   "spot": "Players number 4 and others reaching for the ball under the basket",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798095997125,
+   "box": [
+    0.5369,
+    0.0216,
+    0.8134,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "USSR",
+   "denomination": "10+5K",
+   "id": "my17xivhbwkaus",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "ПОЧТА СССР · 10+5 · 1980 · Игры XXII Олимпиады Москва-80",
+   "setId": "my17xivgeosptd",
+   "spot": "A runner drawn like a bronze statue on a red frame",
+   "title": "Running",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798095997126,
+   "box": [
+    0.1908,
+    0.0216,
+    0.3466,
+    0.4892
+   ],
+   "clarityIssue": "The value is under the postmark, so I can't tell which of the five stamps it is. A photo of the top left corner would settle it.",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "USSR",
+   "denomination": "?",
+   "id": "my17xivi1fttu2",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "Игры XXII Олимпиады Москва-80 · 1980",
+   "setId": "my17xivgeosptd",
+   "spot": "A high jumper in purple on a green frame",
+   "title": "High jump",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798095997127,
+   "box": [
+    0.0101,
+    0.5108,
+    0.1676,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "my17xivk4ix3jv",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "MAGYAR POSTA · 1Ft · MOSZKVA '80 · LÉGIPOSTA · 1980 · VERTEL JÓZSEF",
+   "setId": "my17xivjgdr5qw",
+   "spot": "Two wrestlers locked together over golden rings and the Moscow emblem",
+   "title": "Wrestling",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798095997128,
+   "box": [
+    0.8236,
+    0.0216,
+    0.9899,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Vietnam",
+   "denomination": "50 xu",
+   "id": "my17xivl2kdxlf",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv3arbmvx",
+   "printed": "VIỆT NAM · 50 xu · BƯU CHÍNH · 1983 · LOS ANGELES 84",
+   "setId": "my0yn6aj2kcuwo",
+   "spot": "Two runners, numbers 140 and 110",
+   "title": "Running",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095997129,
+   "box": [
+    0.0099,
+    0.0216,
+    0.3285,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "30c",
+   "id": "my17xivnuewa78",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "CUBA CORREOS 1992 · 30 · VI COPA MUNDIAL DE ATLETISMO · HABANA 92",
+   "setId": "my17xivmkxjcfh",
+   "spot": "A hammer thrower in a red and white vest, Habana 92 emblem",
+   "title": "Hammer throw",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1992"
+  },
+  {
+   "at": 1798095997130,
+   "box": [
+    0.6719,
+    0.0216,
+    0.8281,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Vietnam",
+   "denomination": "4000đ",
+   "id": "my17xivpejjclx",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "Việt Nam · 4000đ · BƯU CHÍNH · Chạy 100m · LIÊN · 1992",
+   "setId": "my17xivoopwbr2",
+   "spot": "A sprinter coming out of the blocks",
+   "title": "100 m sprint",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1992"
+  },
+  {
+   "at": 1798095997131,
+   "box": [
+    0.3384,
+    0.0216,
+    0.5004,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.50R",
+   "id": "my17xivqzrqimf",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · 0,50 RIEL · POSTES · XXIII JEUX OLYMPIQUES LOS ANGELES 84 · 1984",
+   "setId": "mxyf258zm3csmy",
+   "spot": "A woman landing in the long-jump sand pit",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798095997132,
+   "box": [
+    0.5103,
+    0.0216,
+    0.662,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Nicaragua",
+   "denomination": "C$1.50",
+   "id": "my17xivrbycvve",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "NICARAGUA correos 1983 · C$1.50 · XXIII Juegos Olimpicos Los Angeles 84",
+   "setId": "mxyhvr289n2zab",
+   "spot": "A sprinter leaning forward, Olympic rings below",
+   "title": "Sprint",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798095997133,
+   "box": [
+    0.838,
+    0.0216,
+    0.9901,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "4c",
+   "id": "my17xivsyskukf",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "CUBA CORREOS 1990 · 4 · JUEGOS OLIMPICOS BARCELONA 92",
+   "setId": "my17xiveg9cjge",
+   "spot": "Runners, number 128 in front, with the Olympic rings",
+   "title": "Running",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1990"
+  },
+  {
+   "at": 1798095997134,
+   "box": [
+    0.0099,
+    0.5108,
+    0.1818,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "200K",
+   "id": "my17xivtoiphda",
+   "notes": "Cancelled.",
+   "photoId": "my17xiv4va3ggp",
+   "printed": "POSTES LAO 1995 · PRE-OLYMPIQUE ATLANTA 96 · 200K",
+   "setId": "my17pk9u4wc2sw",
+   "spot": "A hammer thrower in front of ancient ruins",
+   "title": "Hammer throw",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1995"
   }
  ],
  "photos": [
@@ -24558,6 +28666,76 @@
    "status": "done",
    "w": 1600,
    "id": "my0yn6aaudkp7b"
+  },
+  {
+   "assetId": "87bfc0e8982b223416c3be024e965999",
+   "at": 1798095625675,
+   "err": "",
+   "h": 461,
+   "hash": "2b9d287f1e01dc9b3ffde849",
+   "label": "",
+   "name": "photo-23.jpg",
+   "phash": "dd4d6df76ea79b2792a5d525d6a59625d6a7d52597a7d6a7d6a7d7253c979577",
+   "size": 438577,
+   "status": "done",
+   "w": 1600,
+   "id": "my17pk987gps64"
+  },
+  {
+   "assetId": "8436e4be6dd319a9a70eb053881359f1",
+   "at": 1798095625675,
+   "err": "",
+   "h": 702,
+   "hash": "90f6e5ca9ba2903719fae19e",
+   "label": "",
+   "name": "photo-24.jpg",
+   "phash": "5074d276b273ad52aa55ae518a75a61889005d005900ba803b00bb006b002a00",
+   "size": 580778,
+   "status": "done",
+   "w": 1600,
+   "id": "my17pk991wnkn3"
+  },
+  {
+   "assetId": "0b95a6007358a130870f7e5d0f79c82c",
+   "at": 1798095997117,
+   "err": "",
+   "h": 433,
+   "hash": "f0fa4783ddc6db30a01025af",
+   "id": "my17xiv2rxk1rf",
+   "label": "",
+   "name": "photo-25.jpg",
+   "phash": "",
+   "size": 734829,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "7a163411f5f633aa72a21debbff9306a",
+   "at": 1798095997117,
+   "err": "",
+   "h": 751,
+   "hash": "8d5512cabcb74afb3c62cc9a",
+   "id": "my17xiv3arbmvx",
+   "label": "",
+   "name": "photo-26.jpg",
+   "phash": "",
+   "size": 733238,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "5fd4f2d01edf2a242673d497bace52c0",
+   "at": 1798095997117,
+   "err": "",
+   "h": 733,
+   "hash": "3ea9e1ed964bd2714d5399ff",
+   "id": "my17xiv4va3ggp",
+   "label": "",
+   "name": "photo-27.jpg",
+   "phash": "",
+   "size": 698871,
+   "status": "done",
+   "w": 1600
   }
  ]
 }
