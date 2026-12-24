@@ -329,6 +329,25 @@ mask:linear-gradient(#000 0 0) content-box,radial-gradient(circle var(--r),#0000
 .sheet .lines div{border-bottom:1px solid #bbb;height:26px}
 .sheet .foot{margin-top:22px;font-size:10.5px;color:#666;border-top:1px solid #ccc;padding-top:8px}
 .sheet a{color:#1b4f45;overflow-wrap:anywhere}
+.apage{width:210mm;min-height:297mm;background:#fff;color:#1b1b1b;margin:0 auto;padding:14mm 14mm 16mm;box-shadow:0 2px 18px rgba(0,0,0,.14);font-family:Georgia,"Times New Roman",serif;position:relative}
+.apage .aph{display:flex;justify-content:space-between;border-bottom:.4mm solid #333;padding-bottom:2mm;margin-bottom:6mm;font:9pt system-ui,sans-serif;color:#555}
+.apage .aset{margin-bottom:9mm;break-inside:avoid}
+.apage .ash{display:flex;gap:4mm;align-items:baseline;flex-wrap:wrap}
+.apage .acode{font:700 10pt system-ui,sans-serif;border:.3mm solid #333;padding:.3mm 1.6mm;border-radius:1mm}
+.apage h3{font-size:14pt;margin:0;font-weight:600}
+.apage .asub{font:8.5pt system-ui,sans-serif;color:#555;margin:1mm 0 2mm}
+.apage .astory{font-size:9pt;line-height:1.4;margin:0 0 4mm;color:#222}
+.apage .arow{display:flex;flex-wrap:wrap;gap:6mm 5mm;align-items:flex-end;justify-content:center}
+.apage .aslot{display:flex;flex-direction:column;align-items:center}
+.apage .afr{border:.35mm solid #222;position:relative}
+.apage .afr i{position:absolute;inset:auto 0 1mm 0;text-align:center;font:normal 6pt system-ui,sans-serif;color:#bbb}
+.apage .amiss .afr{border:.25mm dashed #aaa}
+.apage .acap{font:7.5pt/1.3 system-ui,sans-serif;text-align:center;margin-top:1.5mm;max-width:44mm}
+.apage .acap b{font-size:8.5pt;display:block}
+.apage .amiss .acap{color:#999}
+.apage .anote{font:7.5pt system-ui,sans-serif;color:#444;margin:4mm 0 0;border-top:.2mm solid #ccc;padding-top:1.5mm}
+.albsets{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.albsets span{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 10px;font-size:13px}
+.albsets button{min-height:28px;padding:0 8px}
 .dpv{overflow:hidden;border-radius:6px;box-shadow:0 2px 18px rgba(0,0,0,.14);max-width:794px;margin:auto}
 #dispScale{transform-origin:0 0;width:794px}
 .dl{width:794px;height:1123px;position:relative;overflow:hidden;background:#f8f6f1;color:#2b2a27;font-family:"Cormorant Garamond",Georgia,serif;padding:52px 58px 40px;display:flex;flex-direction:column}
@@ -642,7 +661,7 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
 
   <section class="view" id="v-sheet">
     <div class="noprint">
-      <div class="chips" style="margin-bottom:12px" role="tablist"><button class="chip" data-pm="ref" aria-pressed="true">1. Simple page</button><button class="chip" data-pm="display" aria-pressed="false">2. Styled page</button></div>
+      <div class="chips" style="margin-bottom:12px" role="tablist"><button class="chip" data-pm="ref" aria-pressed="true">1. Simple page</button><button class="chip" data-pm="display" aria-pressed="false">2. Styled page</button><button class="chip" data-pm="album" aria-pressed="false">3. Album page</button></div>
       <p class="muted small" id="pmLine" style="margin:0"></p>
       <div id="refBar">
       <div class="toolbar">
@@ -651,11 +670,13 @@ details.more summary{font-size:14px;font-weight:500;min-height:46px}
         <button class="sec" id="cpTxt">Copy as text</button>
       </div></div>
       <div id="dispBar"></div>
+      <div id="albumBar" hidden></div>
       <div id="printedBar"></div>
       <p class="note warn" id="dlNote" hidden></p>
     </div>
     <div class="sheetwrap" id="refWrap"><div class="sheet" id="sheet"></div></div>
     <div id="dispWrap" class="dpv"><div id="dispScale"><div id="disp"></div></div></div>
+    <div id="albumWrap" class="sheetwrap" hidden><div id="album"></div></div>
   </section>
 </main>
 
@@ -1179,6 +1200,7 @@ function renderSet(){
   ${rows?`<details class="more"><summary>Checklist: tick the stamps you have</summary>${rows}<button class="ghost" id="addItem" style="padding-inline:0">+ Add a stamp to the list</button></details>`:''}
   ${extra.length?`<details class="more" open><summary>Your stamps not matched to the list (${extra.length})</summary>${extra.map(x=>`<div class="srow"><div class="slot">${thumb(x)}</div><button class="tx" data-stamp="${x.id}"><b>${esc([x.denomination,x.title].filter(Boolean).join(' · ')||'Stamp')}</b><span>Tap to correct it or move it to another set</span></button><span></span></div>`).join('')}</details>`:''}
   ${set.researchedAt?`<p class="small muted" style="margin:14px 0 0">Research saved ${esc(fmtDay(set.researchedAt))}. New stamps from this set are matched against it without searching again.</p>`:''}
+  <details class="more" open><summary>The story</summary>${set.story?`<p style="white-space:pre-line">${esc(set.story)}</p>`:'<p class="small muted">No story yet.</p>'}<button class="ghost" id="editStory" style="padding-inline:0">${set.story?'Edit':'Write the story'}</button></details>
   ${set.background?`<details class="more" open><summary>About this issue</summary><p style="white-space:pre-line">${esc(set.background)}</p><button class="ghost" id="editBg" style="padding-inline:0">Edit</button></details>`:''}
   <details class="more" ${set.researchedAt?'open':''}><summary>Details and sources</summary><p class="small muted" style="margin:0 0 6px">Tap a line to correct it.</p><div class="rows">${det}</div>${legend()}${srcs.length?`<div class="gh">SOURCES</div><ol class="src">${srcs.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join('')}</ol>`:''}${set.researchedAt?`<p class="small muted">Looked up ${esc(fmtWhen(set.researchedAt))}${set.searched?' with a web search':' from Claude\'s own knowledge'}. <button class="ghost" id="research" style="padding-inline:4px;min-height:0" ${S.sample?'':'disabled'}>Look it up again</button></p>`:''}<br></details>
   <details class="more"><summary>Your notes</summary><label class="f" for="setNotes">Printed on the page. Saved as you type.</label><textarea id="setNotes" placeholder="Where you bought it, condition, which album it's in…">${esc(set.notes||'')}</textarea><br><br></details>
@@ -1255,6 +1277,7 @@ function sheetHTML(set,imgs){
   ${total&&!isSingle(set)?`<p style="margin:0 0 6px"><b>${have<total?`Missing (${total-have}):`:'Complete:'}</b> ${esc(have<total?missingText(set,99):'you have every stamp in this set.')}</p>`:''}
   ${isSingle(set)?'':total?`<table><thead><tr><th style="width:26px">Have</th><th>Value</th><th>Design</th><th>Colour</th><th>Catalogue</th><th style="width:18px"></th></tr></thead><tbody>${(set.list||[]).map(it=>`<tr><td><span class="bx ${it.have?'on':''}"></span></td><td>${esc(it.denomination||'')}</td><td>${esc(it.design||'')}${it.spot?`<div class="sp">${esc(it.spot)}</div>`:''}</td><td>${esc(it.colour||'')}</td><td>${esc(it.catalogue||'')}</td><td>${mark(it.c)}</td></tr>`).join('')}</tbody></table>`:'<p>The full list of stamps in this set has not been researched yet.</p>'}
   ${det.length?`<h4>Details</h4><dl>${det.map(([k,l])=>`<dt>${l}</dt><dd>${esc(f[k].v)} ${mark(f[k].c)}</dd>`).join('')}</dl>`:''}
+  ${set.story?`<h4>The story</h4><p style="white-space:pre-line;margin:0">${esc(set.story)}</p>`:''}
   ${set.background?`<h4>${set.virt?'About this stamp':'About this issue'}</h4><p style="white-space:pre-line;margin:0">${esc(set.background)}</p>`:''}
   ${set.doubts?`<h4>Points to check</h4><p style="margin:0">${esc(set.doubts)}</p>`:''}
   ${srcs.length?`<h4>Sources</h4><ol style="margin:0;padding-inline-start:18px">${srcs.map(s=>`<li>${esc(s.t)}<br><a href="${esc(s.u)}">${esc(s.u)}</a></li>`).join('')}</ol>`:''}
@@ -1263,10 +1286,12 @@ function sheetHTML(set,imgs){
 }
 function renderSheet(){
   const set=getPrint(S.setId);if(!set)return;
-  const disp=S.printMode==='display';
+  const alb=S.printMode==='album',disp=S.printMode==='display';
   $$('[data-pm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pm===S.printMode));
-  $('#refBar').hidden=disp;$('#refWrap').hidden=disp;$('#dispWrap').hidden=!disp;
-  $('#pmLine').textContent=disp?'Styled page: a designed A4 page, like a presentation slide, to frame or keep with the stamps. Your stamp photos sit in the middle with a short story for each.':'Simple page: plain A4 page with all the information: stamp cards, completeness checklist, details and sources. The PDF is the easiest to print from your phone.';
+  $('#refBar').hidden=disp||alb;$('#refWrap').hidden=disp||alb;$('#dispWrap').hidden=!disp;$('#dispBar').hidden=!disp;$('#albumBar').hidden=!alb;$('#albumWrap').hidden=!alb;
+  if(alb){$('#pmLine').textContent='Album page: an A4 page with an empty frame at real size for each stamp, to mount your stamps in, with the story of the set and each stamp\'s value and subject. Stamps without a size get a standard 30 × 40 mm frame. Print the PDF at 100%.';renderAlbum(set)}
+  else
+  {$('#pmLine').textContent=disp?'Styled page: a designed A4 page, like a presentation slide, to frame or keep with the stamps. Your stamp photos sit in the middle with a short story for each.':'Simple page: plain A4 page with all the information: stamp cards, completeness checklist, details and sources. The PDF is the easiest to print from your phone.';}
   if(disp){
     const dl=!!S.downloads,has=!!set.display,busy=S.writing===set.id;
     $('#dispBar').innerHTML=`<div class="toolbar">${has?`${dl?'<button class="pri" id="dDlPdf">Download PDF</button><button class="sec" id="dDlPng">Download image</button>':''}<button class="sec" id="dEdit">Edit the text</button><button class="ghost" id="dWrite" ${busy||!S.sample?'disabled':''}>Write the text again</button>`:`<button class="pri" id="dWrite" ${busy||!S.sample?'disabled':''}>${busy?'Writing the text…':'Write the text for this layout'}</button>`}</div>${!set.researchedAt&&!has?'<p class="small muted" style="margin-top:-6px">Tip: check the set first, so the text has facts to draw on.</p>':''}`;
@@ -1279,6 +1304,63 @@ function renderSheet(){
   const n=$('#dlNote');
   if(S.ready&&!dl){n.hidden=false;n.textContent='Downloads aren\'t available in this view. Open this page in your browser at claude.ai to save the PDF, or copy the text.'}else if(!n.dataset.keep)n.hidden=true;
 }
+/* ---------- album pages ---------- */
+function albumBlock(set){
+  const st=stampsOf(set.id),list=set.list||[],{have,total}=haveCount(set),f=set.fields||{};
+  const sized=st.map(realMM).find(Boolean)||null,def={w:30,h:40};
+  const frames=list.length?list.map(it=>{const mine=st.filter(x=>(it.stampIds||[]).includes(x.id));const rs=mine.map(realMM).find(Boolean);const sz=rs||sized||def;return {w:sz.w,h:sz.h,sized:!!(rs||sized),have:!!it.have,val:it.denomination||'',cap:it.have?(it.design||mine[0]?.title||''):'Not in collection yet'}})
+    :st.map(x=>{const rs=realMM(x)||sized||def;return {w:rs.w,h:rs.h,sized:!!(realMM(x)||sized),have:true,val:x.denomination||'',cap:x.title||''}});
+  const sub=[f.country?.v||set.country,f.issue_date?.v||set.year,isSingle(set)?'single stamp':total?`set of ${total}`:'',f.catalogue_refs?.v||''].filter(Boolean).join(' · ');
+  const miss=total&&have<total&&!isSingle(set)?`Missing: ${missingText(set,99)}`:'';
+  return {code:setCode(set),name:setTitle(set),sub,story:set.story||'',frames,miss};
+}
+function albumIds(set){if(!S.albumIds||S.albumIds[0]!==S.setId)S.albumIds=[S.setId];return S.albumIds.filter(id=>getPrint(id))}
+function renderAlbum(set){
+  const ids=albumIds(set),dl=!!S.downloads;
+  const opts=[...S.sets.values()].filter(x=>!ids.includes(x.id)).sort((a,b)=>(a.code||'~').localeCompare(b.code||'~')).map(x=>`<option value="${x.id}">${esc([x.code,setTitle(x)].filter(Boolean).join(' · '))}</option>`).join('');
+  $('#albumBar').innerHTML=`<div class="toolbar">${dl?'<button class="pri" id="aDlPdf">Download album PDF</button>':''}</div>
+  <div class="albsets">${ids.map((id,i)=>{const x=getPrint(id);return `<span>${esc(setCode(x)||setTitle(x))}${i?`<button class="ghost" data-albrm="${esc(id)}" aria-label="Remove from page">✕</button>`:''}</span>`}).join('')}</div>
+  <div class="two"><div><label class="f" for="albAdd">Add another set to these pages</label><select id="albAdd"><option value="">Choose a set…</option>${opts}</select></div></div>`;
+  const sel=$('#albAdd');if(sel)sel.onchange=e=>{const v=e.target.value;if(v){S.albumIds=[...ids,v];renderAlbum(set)}};
+  const B=ids.map(id=>albumBlock(getPrint(id)));
+  $('#album').innerHTML=`<div class="apage"><div class="aph"><span>STAMP COLLECTION</span><span>${esc(today())}</span></div>${B.map(b=>`<section class="aset"><div class="ash">${b.code?`<span class="acode">${esc(b.code)}</span>`:''}<h3>${esc(b.name)}</h3></div><p class="asub">${esc(b.sub)}</p>${b.story?`<p class="astory">${esc(b.story)}</p>`:''}
+  <div class="arow">${b.frames.map(fr=>`<div class="aslot ${fr.have?'':'amiss'}"><div class="afr" style="width:${fr.w}mm;height:${fr.h}mm"><i>${fr.sized?`${fr.w}×${fr.h} mm`:'size not set'}</i></div><div class="acap" style="max-width:${Math.max(30,fr.w)}mm"><b>${esc(fr.val)}</b>${esc(fr.cap)}</div></div>`).join('')}</div>${b.miss?`<p class="anote">${esc(b.miss)}</p>`:''}</section>`).join('')}</div>`;
+}
+async function buildAlbumPdf(ids){
+  const JsPDF=await needPdf();const doc=new JsPDF({unit:'mm',format:'a4'});const W=210,H=297,M=14,CW=W-2*M;let y=M,page=1;
+  const font=(sz,b,c,f)=>{doc.setFontSize(sz);doc.setFont(f||'helvetica',b?'bold':'normal');doc.setTextColor(...(c||[27,27,27]))};
+  const wrap=(t,w)=>doc.splitTextToSize(L1(t)||'',w);
+  const header=()=>{font(8.5,false,[85,85,85]);doc.text('STAMP COLLECTION',M,y+3);doc.text(L1(today()),W-M,y+3,{align:'right'});doc.setDrawColor(51);doc.setLineWidth(.4);doc.line(M,y+5,W-M,y+5);y+=11};
+  const newPage=()=>{doc.addPage();page++;y=M;header()};
+  header();
+  for(const id of ids){const set=getPrint(id);if(!set)continue;const b=albumBlock(set);
+    font(14,true,[17,17,17],'times');const nl=wrap(b.name,CW-(b.code?28:0));font(8.5,false);const sl=wrap(b.sub,CW);font(9,false,null,'times');const stl=b.story?wrap(b.story,CW):[];
+    const headH=nl.length*5.6+sl.length*3.8+stl.length*4+6;
+    if(y+headH+50>H-18)newPage();
+    if(b.code){font(10,true,[40,40,40]);const cw=doc.getTextWidth(b.code)+3.2;doc.setDrawColor(51);doc.setLineWidth(.3);doc.roundedRect(M,y-3.6,cw,5,.8,.8);doc.text(b.code,M+1.6,y);font(14,true,[17,17,17],'times');doc.text(nl,M+cw+4,y+.2)}else{font(14,true,[17,17,17],'times');doc.text(nl,M,y+.2)}
+    y+=nl.length*5.6;font(8.5,false,[85,85,85]);doc.text(sl,M,y);y+=sl.length*3.8+1;
+    if(stl.length){font(9,false,[34,34,34],'times');doc.text(stl,M,y+.5);y+=stl.length*4+2}
+    y+=2;
+    // rows of frames
+    const gap=5,rows=[];let cur=[],wsum=0;
+    for(const fr of b.frames){const cwid=Math.max(fr.w,Math.min(44,Math.max(30,fr.w)));if(cur.length&&wsum+gap+cwid>CW){rows.push(cur);cur=[];wsum=0}cur.push({...fr,cwid});wsum+=(cur.length>1?gap:0)+cwid}
+    if(cur.length)rows.push(cur);
+    for(const row of rows){font(7.5,false);const caps=row.map(fr=>({v:wrap(fr.val,fr.cwid),c:wrap(fr.cap,fr.cwid)}));const fh=Math.max(...row.map(f=>f.h));const ch=Math.max(...caps.map(c=>c.v.length*3.6+c.c.length*3.2));
+      if(y+fh+ch+4>H-18)newPage();
+      const tot=row.reduce((a,f)=>a+f.cwid,0)+gap*(row.length-1);let x=M+(CW-tot)/2;
+      row.forEach((fr,i)=>{const fx=x+(fr.cwid-fr.w)/2,fy=y+fh-fr.h;
+        if(fr.have){doc.setLineDashPattern([],0);doc.setDrawColor(34);doc.setLineWidth(.35)}else{doc.setLineDashPattern([1,1],0);doc.setDrawColor(170);doc.setLineWidth(.25)}
+        doc.rect(fx,fy,fr.w,fr.h);doc.setLineDashPattern([],0);
+        font(5.5,false,[190,190,190]);doc.text(fr.sized?`${fr.w} x ${fr.h} mm`:'size not set',fx+fr.w/2,fy+fr.h-1.5,{align:'center'});
+        let cy=y+fh+3.4;font(8.5,true,fr.have?[27,27,27]:[150,150,150]);doc.text(caps[i].v,x+fr.cwid/2,cy,{align:'center'});cy+=caps[i].v.length*3.6;
+        font(7.5,false,fr.have?[60,60,60]:[150,150,150]);doc.text(caps[i].c,x+fr.cwid/2,cy,{align:'center'});
+        x+=fr.cwid+gap});
+      y+=fh+ch+7}
+    if(b.miss){font(7.5,false,[70,70,70]);const ml=wrap(b.miss,CW);if(y+ml.length*3.4+3>H-18)newPage();doc.setDrawColor(200);doc.setLineWidth(.2);doc.line(M,y-2,W-M,y-2);doc.text(ml,M,y+1.5);y+=ml.length*3.4+3}
+    y+=6}
+  const n=doc.getNumberOfPages();for(let p=1;p<=n;p++){doc.setPage(p);font(7,false,[136,136,136]);doc.text('Frames at real size where a size is entered. Print at 100%, no scaling.',M,H-8);doc.text(`${p}/${n}`,W-M,H-8,{align:'right'})}
+  return doc;
+}
 function sheetText(set){
   const st=stampsOf(set.id),{have,total}=haveCount(set),f=set.fields||{};
   const L=[setTitle(set).toUpperCase(),[f.country?.v||set.country,f.issue_date?.v||set.year].filter(Boolean).join(' · '),''];
@@ -1287,6 +1369,7 @@ function sheetText(set){
   if(st.length){L.push('YOUR STAMPS');st.forEach(s=>{L.push('- '+cardName(set,s));cardLines(set,s).forEach(([k,v])=>L.push(`    ${k}: ${v}`))});L.push('')}
   const det=FIELDS.filter(([k])=>k!=='set_name'&&f[k]?.v);
   if(det.length){L.push('DETAILS');det.forEach(([k,l])=>L.push(`${l}: ${f[k].v} (${MARK[f[k].c]?.[1]||''})`));L.push('')}
+  if(set.story)L.push('THE STORY',set.story,'');
   if(set.background)L.push('ABOUT THIS ISSUE',set.background,'');
   if(set.doubts)L.push('POINTS TO CHECK',set.doubts,'');
   const srcs=(set.sources||[]).filter(s=>safeUrl(s.url));if(srcs.length){L.push('SOURCES');srcs.forEach((s,i)=>L.push(`${i+1}. ${s.title||''} ${safeUrl(s.url)}`));L.push('')}
@@ -1920,6 +2003,13 @@ function editItem(setId,i){
     d.querySelector('#i-del')?.addEventListener('click',()=>{const list=[...s.list];list.splice(i,1);put('sets',{...s,list});closeDlg();render()});
   });
 }
+function editStory(setId){
+  const s=S.sets.get(setId);if(!s)return;
+  openDlg(`<h3>The story</h3><label class="f" for="sty">Why the set was issued, the event, painting or history it shows. Printed on album pages.</label><textarea id="sty" style="min-height:160px">${esc(s.story||'')}</textarea><div class="btns"><button class="pri" id="s-save">Save</button><button class="sec" id="s-cancel">Cancel</button></div>`,d=>{
+    d.querySelector('#s-cancel').onclick=closeDlg;
+    d.querySelector('#s-save').onclick=()=>{put('sets',{...s,story:d.querySelector('#sty').value.trim().slice(0,3000),storyByYou:true});closeDlg();render()};
+  });
+}
 function editBg(setId){
   const s=S.sets.get(setId);
   openDlg(`<h3>About this issue</h3><label class="f" for="bg">Text printed on the sheet</label><textarea id="bg" style="min-height:180px">${esc(s.background||'')}</textarea><div class="btns"><button class="pri" id="b-save">Save</button><button class="sec" id="b-cancel">Cancel</button></div>`,d=>{
@@ -2113,6 +2203,9 @@ document.addEventListener('click',e=>{
   if(t.id==='dWrite')return writeDisplay(S.setId);
   if(t.id==='dEdit')return editDisplay(S.setId);
   if(t.id==='dDlPdf')return dispDownload('pdf',t);
+  if(t.dataset.albrm){S.albumIds=(S.albumIds||[]).filter(x=>x!==t.dataset.albrm);return renderAlbum(getPrint(S.setId))}
+  if(t.id==='aDlPdf'){const set=getPrint(S.setId);if(!set||!S.downloads)return;t.disabled=true;t.textContent='Making the PDF…';
+    (async()=>{try{const doc=await buildAlbumPdf(albumIds(set));await S.downloads.save({filename:slug(setTitle(set))+'-album-page.pdf',data:doc.output('blob')});toast('Album PDF saved')}catch(err){logErr('album-pdf',err);dlFail(err?.code?err:{})}finally{t.disabled=false;t.textContent='Download album PDF'}})();return}
   if(t.id==='dDlPng')return dispDownload('png',t);
   if(t.dataset.more){S.queue=S.queue.filter(q=>q.state==='run');return render()}
   if(t.dataset.delphoto){if(t.dataset.sure){[...S.stamps.values()].filter(x=>x.photoId===t.dataset.delphoto).forEach(x=>del('stamps',x.id));del('photos',t.dataset.delphoto);return render()}t.dataset.sure=1;t.textContent='Tap again to remove';return}
@@ -2130,6 +2223,7 @@ document.addEventListener('click',e=>{
   if(t.id==='editSet')return editSet(S.setId);
   if(t.id==='addItem')return editItem(S.setId,null);
   if(t.id==='editBg')return editBg(S.setId);
+  if(t.id==='editStory')return editStory(S.setId);
   if(t.id==='editThemes')return editThemes(S.setId);
 });
 let notesT;
@@ -2198,6 +2292,7 @@ async function buildPdf(set){
   const det=FIELDS.filter(([k])=>k!=='set_name'&&f[k]?.v);
   if(det.length){head('Details');for(const [k,l] of det){const v=wrap(f[k].v,CW-50);const rh=v.length*4.1+2;ensure(rh);font(9,false,[85,85,85]);doc.text(l,M,y);font(9.5,false);doc.text(v,M+42,y);markAt(f[k].c,W-M-3,y);y+=rh;doc.setDrawColor(235);doc.setLineWidth(.2);doc.line(M,y-2,W-M,y-2);y+=1.5}}
   const para=(t,title,sz=9.5)=>{head(title);font(sz,false);for(const ln of wrap(t,CW)){ensure(5);doc.text(ln,M,y);y+=4.4}};
+  if(set.story)para(set.story,'The story');
   if(set.background)para(set.background,'About this issue');
   if(set.doubts)para(set.doubts,'Points to check');
   const srcs=(set.sources||[]).filter(s=>safeUrl(s.url));
