@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798096414462,
+ "exportedAt": 1798096889580,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 131,
-  "stamps": 222,
-  "photos": 47
+  "sets": 141,
+  "stamps": 234,
+  "photos": 48
  },
  "sets": [
   {
@@ -6619,6 +6619,9 @@
    "year": "1976"
   },
   {
+   "apart": [
+    "my18fvif8yf75e"
+   ],
    "at": 1797927262882,
    "background": "Hungary issued this set of seven on 15 November 1972 showing stained glass windows, designed by Éva Zombory. The text at the top of your 40f credits the Miksa Róth workshop.",
    "code": "HUN-1972-01",
@@ -23926,6 +23929,1632 @@
     "Volleyball"
    ],
    "year": "1991"
+  },
+  {
+   "at": 1798096853298,
+   "background": "West Germany (Deutsche Bundespost) issued this single 80 Pf stamp on 14 July 1983 for road safety for children, designed by Lilo Fromm.",
+   "code": "DEU-1983-01",
+   "country": "Germany",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1055 (Michel 1181)"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Germany (West)"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Lilo Fromm"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "14 July 1983"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14 × 14¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Children and Road Traffic (Kind und Straßenverkehr)"
+    }
+   },
+   "id": "my18fvhwx1qv1c",
+   "key": "germany|1983|children and road traffic",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1055",
+     "colour": "Multicoloured",
+     "denomination": "80 Pf",
+     "design": "Children crossing at a zebra crossing with a traffic warden",
+     "have": true,
+     "spot": "Children crossing behind a traffic warden on a blue ground",
+     "stampIds": [
+      "my18fvhxvw4clv"
+     ]
+    }
+   ],
+   "name": "Children and Road Traffic",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 98.9,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 98.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 1055 (14 July 1983).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Germany, 1983 Children and Traffic",
+      "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1055//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Germany, 1983 Children and Traffic",
+     "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1055//"
+    }
+   ],
+   "story": "West Germany issued this stamp in 1983 to remind drivers to watch out for children on the way to school. It shows a line of children crossing safely at a zebra crossing behind a traffic warden, drawn by the children's book illustrator Lilo Fromm.",
+   "themes": [
+    "Children",
+    "Road safety"
+   ],
+   "year": "1983"
+  },
+  {
+   "at": 1798096853298,
+   "background": "West Germany issued this Europa pair on 5 May 1988 on the theme of transport and communications, designed by Jünger. Yours is the 80 Pf, which shows data lines and a computer terminal.",
+   "code": "DEU-1988-01",
+   "country": "Germany",
+   "doubts": "StampWorld doesn't describe the designs; the 80 Pf matches.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1241–1242"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Germany (West)"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Jünger"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "5 May 1988"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "2 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Europa 1988: Transport and Communications"
+    }
+   },
+   "id": "my18fvhypjssiu",
+   "key": "germany|1988|europa 1988: transport and communications",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1241",
+     "colour": "Multicoloured",
+     "denomination": "60 Pf",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1242",
+     "colour": "Multicoloured",
+     "denomination": "80 Pf",
+     "design": "Data lines and terminal",
+     "have": true,
+     "spot": "Coloured lines running into a computer terminal, Europa emblem",
+     "stampIds": [
+      "my18fvhz785pdv"
+     ]
+    }
+   ],
+   "name": "Europa 1988: Transport and Communications",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 172.8,
+     "u": 98
+    },
+    "items": [
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1241–1242 (5 May 1988).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Germany, 1988 EUROPA: Transportation and Communications",
+      "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1241//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Germany, 1988 EUROPA: Transportation and Communications",
+     "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1241//"
+    }
+   ],
+   "story": "Every year European postal services issue Europa stamps on a shared theme; in 1988 it was transport and communications. West Germany's 80 Pf shows lines of data running into a computer terminal and a telephone, a picture of the new digital networks of the time. Yours was cancelled in Hamburg in December 1988.",
+   "themes": [
+    "Europa",
+    "Communications"
+   ],
+   "year": "1988"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Germany issued this single 100 Pf stamp on 14 January 1993 for the 350th birthday of Isaac Newton, with his portrait, the light spectrum and a formula.",
+   "code": "DEU-1993-01",
+   "country": "Germany",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1522"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Germany"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "14 January 1993"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "350th Birth Anniversary of Isaac Newton"
+    }
+   },
+   "id": "my18fvi0dykxtv",
+   "key": "germany|1993|350th birth anniversary of isaac newton",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1522",
+     "colour": "Multicoloured",
+     "denomination": "100 Pf",
+     "design": "Isaac Newton, light spectrum and formula",
+     "have": true,
+     "spot": "Portrait of Newton with the light spectrum and a formula",
+     "stampIds": [
+      "my18fvi15ij46h",
+      "my18fvi2zdqtjj"
+     ]
+    }
+   ],
+   "name": "350th Birth Anniversary of Isaac Newton",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 147.9,
+     "u": 49
+    },
+    "items": [
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 1522 (14 January 1993).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Germany, 350th Anniversary of Isaac Newton",
+      "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1522//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Germany, 350th Anniversary of Isaac Newton",
+     "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1522//"
+    }
+   ],
+   "story": "Isaac Newton (1643–1727) set out the laws of motion and gravity and showed that white light is made of all the colours of the spectrum, which appears at the left of the stamp. The formula on it is his second law of motion. You have two copies of this stamp.",
+   "themes": [
+    "Science",
+    "People"
+   ],
+   "year": "1993"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Germany issued this single 110 Pf stamp on 16 April 1998 for 750 years of the Cistercian convent of St. Marienstern in Saxony. The text is in German and Sorbian.",
+   "code": "DEU-1998-01",
+   "country": "Germany",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1858 (Michel 1982)"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Germany"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "16 April 1998"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13 × 13½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "750th Anniversary of St. Marienstern Abbey"
+    }
+   },
+   "id": "my18fvi3m06ye1",
+   "key": "germany|1998|750th anniversary of st. marienstern abbey",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1858",
+     "colour": "Multicoloured",
+     "denomination": "110 Pf",
+     "design": "Bird's-eye view of St. Marienstern Abbey",
+     "have": true,
+     "spot": "A bird's-eye view of the abbey buildings with its coat of arms",
+     "stampIds": [
+      "my18fvi4uw8ikq"
+     ]
+    }
+   ],
+   "name": "750th Anniversary of St. Marienstern Abbey",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 98.9,
+     "u": 73.9
+    },
+    "items": [
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 1858 (16 April 1998).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Germany, 750th Anniversary of the Saint Marienstern Convent",
+      "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1858//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Germany, 750th Anniversary of the Saint Marienstern Convent",
+     "url": "https://www.stampworld.com/stamps/Germany/Postage-stamps/g1858//"
+    }
+   ],
+   "story": "St. Marienstern is a Cistercian convent in Panschwitz-Kuckau in Upper Lusatia, founded in 1248 and home to nuns ever since. It lies in the homeland of the Sorbs, a Slavic minority in Germany, which is why the stamp also reads 'Marijina Hwězda', the convent's Sorbian name.",
+   "themes": [
+    "Architecture",
+    "Religion"
+   ],
+   "year": "1998"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Poland issued this set of ten 60 gr stamps on 21 July 1964 for the 20th anniversary of the People's Republic, four with symbols and six with new industrial plants. Yours shows the sulphur works at Tarnobrzeg.",
+   "code": "POL-1964-01",
+   "country": "Poland",
+   "doubts": "StampWorld doesn't describe the designs; I placed yours by the order in the Polish KZP catalogue (Tarnobrzeg is 8th of 10).",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1496–1505"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "T. Michaluk, S. Małecki"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "21 July 1964"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "10 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "20th Anniversary of the People's Republic of Poland"
+    }
+   },
+   "id": "my18fvi5xi3gs1",
+   "key": "poland|1964|20th anniversary of people's poland (industry)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1496",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Factory on a gear wheel",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1497",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Tractor on an ear of grain",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1498",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Mask, brush and pen on a paper-cut",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1499",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Atom on a book",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1500",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Turów power station",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1501",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Lenin Steelworks, Nowa Huta",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1502",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Petrochemical works, Płock",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1503",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Sulphur works, Tarnobrzeg",
+     "have": true,
+     "spot": "A black and white view of the sulphur works with XX PRL at left",
+     "stampIds": [
+      "my18fvi6agbipn"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1504",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Gdańsk shipyard",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1505",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Cement works, Chełm",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "20th Anniversary of People's Poland (industry)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 258.8,
+     "u": 258.8
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1496–1505 (21 July 1964).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Poland, 20th Anniversary of the People's Republic 1964",
+      "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g1496//"
+     },
+     {
+      "title": "KZP catalogue: 1964.07.21 XX-lecie PRL",
+      "url": "https://www.kzp.pl/index.php?artykul=kat-zn-1964-zn1355"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, 20th Anniversary of the People's Republic 1964",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g1496//"
+    },
+    {
+     "title": "KZP catalogue: 1964.07.21 XX-lecie PRL",
+     "url": "https://www.kzp.pl/index.php?artykul=kat-zn-1964-zn1355"
+    }
+   ],
+   "story": "Large deposits of native sulphur were found near Tarnobrzeg in 1953, and Poland built a huge mining and processing works there that made it one of the world's biggest sulphur producers. For the 20th anniversary of People's Poland in 1964, the post office showed it among the country's new industries.",
+   "themes": [
+    "Industry"
+   ],
+   "year": "1964"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Hungary issued this set of eight on 11 May 1973 for the IBRA '73 exhibition in Munich and POLSKA '73 in Poznań, each showing an earlier Hungarian stamp. Yours is the 60f, with the 1961 Budapest stamp exhibition flower stamp.",
+   "code": "HUN-1973-01",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2884–2891"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Ádám Cziglényi"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "11 May 1973"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "International Stamp Exhibition POLSKA '73"
+    }
+   },
+   "id": "my18fvi7basyo1",
+   "key": "hungary|1973|international stamp exhibitions ibra '73 and polska '73",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2884",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2885",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "1961 orchid stamp on a stamp",
+     "have": true,
+     "spot": "A red Hungarian stamp with a wild orchid inside a blue frame",
+     "stampIds": [
+      "my18fvi80hjjeu"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2886",
+     "colour": "Multicoloured",
+     "denomination": "80f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2887",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2888",
+     "colour": "Multicoloured",
+     "denomination": "1.20Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2889",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2890",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2891",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "International Stamp Exhibitions IBRA '73 and POLSKA '73",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 247.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     },
+     {
+      "m": 73.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2884–2891 (11 May 1973).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, International Stamp Exhibition POLSKA 1973",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2884//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, International Stamp Exhibition POLSKA 1973",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2884//"
+    }
+   ],
+   "story": "A stamp on a stamp: this one reproduces Hungary's 1961 Budapest stamp exhibition issue, with a wild orchid, beside the posthorn emblem of IBRA '73 in Munich and the arms of Poznań. Collectors call these 'stamps on stamps', and exhibitions are a favourite reason to issue them.",
+   "themes": [
+    "Stamps on stamps",
+    "Flowers"
+   ],
+   "year": "1973"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Mozambique issued this set of six on 29 January 1980, each pairing a tick with the animal it lives on. Yours is the 3.00 escudo: Amblyomma pomposum and the eland antelope.",
+   "code": "MOZ-1980-01",
+   "country": "Mozambique",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 750–755"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Mozambique"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "29 January 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼ × 11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Ticks"
+    }
+   },
+   "id": "my18fvi9o04ms5",
+   "key": "mozambique|1980|ticks",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 750",
+     "colour": "Multicoloured",
+     "denomination": "50c",
+     "design": "Dermacentor circumguttatus and elephant",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 751",
+     "colour": "Multicoloured",
+     "denomination": "1.50E",
+     "design": "Dermacentor rhinocerinus and black rhinoceros",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 752",
+     "colour": "Multicoloured",
+     "denomination": "2.50E",
+     "design": "Amblyomma hebraeum and giraffe",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 753",
+     "colour": "Multicoloured",
+     "denomination": "3.00E",
+     "design": "Amblyomma pomposum and eland",
+     "have": true,
+     "spot": "A large tick beside a drawing of an eland's head",
+     "stampIds": [
+      "my18fviav6wkdy"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 754",
+     "colour": "Multicoloured",
+     "denomination": "5.00E",
+     "design": "Amblyomma theilerae and cattle",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 755",
+     "colour": "Multicoloured",
+     "denomination": "7.50E",
+     "design": "Amblyomma eburneum and African buffalo",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Ticks",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 395.6,
+     "u": 149.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 750–755 (29 January 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Mozambique, 1980 Ticks",
+      "url": "https://www.stampworld.com/stamps/Mozambique/Postage-stamps/g0750//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Mozambique, 1980 Ticks",
+     "url": "https://www.stampworld.com/stamps/Mozambique/Postage-stamps/g0750//"
+    }
+   ],
+   "story": "Ticks spread serious diseases to cattle and wild animals in southern Africa, so Mozambique devoted a whole set to them in 1980. Each stamp shows one tick enlarged beside its host; yours pairs Amblyomma pomposum with the eland, Africa's largest antelope.",
+   "themes": [
+    "Animals",
+    "Insects"
+   ],
+   "year": "1980"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Bermuda issued this set of six on 29 July 1959 for 350 years since its settlement in 1609. Yours is the 1½d, the arms of King James I and Queen Elizabeth II.",
+   "code": "BMU-1959-01",
+   "country": "Bermuda",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 159–164"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Bermuda"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "29 July 1959"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "6 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "350th Anniversary of Settlement"
+    }
+   },
+   "id": "my18fvibtjscsf",
+   "key": "bermuda|1959|350th anniversary of the settlement of bermuda",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 159",
+     "colour": "Multicoloured",
+     "denomination": "1½d",
+     "design": "Arms of King James I and Queen Elizabeth II",
+     "have": true,
+     "spot": "Two royal coats of arms with crowns, 1609 and 1959",
+     "stampIds": [
+      "my18fviccj2uxs"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 160",
+     "colour": "Multicoloured",
+     "denomination": "3d",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 161",
+     "colour": "Multicoloured",
+     "denomination": "4d",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 162",
+     "colour": "Multicoloured",
+     "denomination": "8d",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 163",
+     "colour": "Multicoloured",
+     "denomination": "9d",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 164",
+     "colour": "Multicoloured",
+     "denomination": "1s 3d",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "350th Anniversary of the Settlement of Bermuda",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 245.8,
+     "u": 345.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 49
+     },
+     {
+      "m": 49,
+      "u": 73.9
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 147.9
+     },
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 159–164 (29 July 1959).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Bermuda, 1959 The 350th Anniversary of Settlement",
+      "url": "https://www.stampworld.com/stamps/Bermuda/Postage-stamps/g0159//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Bermuda, 1959 The 350th Anniversary of Settlement",
+     "url": "https://www.stampworld.com/stamps/Bermuda/Postage-stamps/g0159//"
+    }
+   ],
+   "story": "Bermuda was settled by accident in 1609, when the English ship Sea Venture, bound for Virginia, was wrecked on its reefs; the story is thought to have inspired Shakespeare's The Tempest. The stamp pairs the arms of James I, king at the time, with those of Elizabeth II, queen in 1959.",
+   "themes": [
+    "Heraldry",
+    "History"
+   ],
+   "year": "1959"
+  },
+  {
+   "at": 1798096853298,
+   "background": "Hungary issued this single 1Ft stamp on 18 August 1963 to mark the completion of electricity supply to every village, designed by Sándor Légrády.",
+   "code": "HUN-1963-01",
+   "country": "Hungary",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1975"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "Sándor Légrády"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "18 August 1963"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Completion of the Electrification of Hungarian Villages"
+    }
+   },
+   "id": "my18fvidq8yal8",
+   "key": "hungary|1963|completion of village electrification",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1975",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "Map of Hungary with power lines and an insulator",
+     "have": true,
+     "spot": "A grey map of Hungary crossed by power lines with an insulator",
+     "stampIds": [
+      "my18fvier2clzu"
+     ]
+    }
+   ],
+   "name": "Completion of Village Electrification",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 49,
+     "u": 25
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld 1975 (18 August 1963).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, 1963 Completion of the Electrification of Hungarian Villages",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g1975//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, 1963 Completion of the Electrification of Hungarian Villages",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g1975//"
+    }
+   ],
+   "story": "In 1963 Hungary finished bringing electricity to all of its villages, the end of a campaign begun after 1945. The stamp shows a map of the country crossed by power lines and an insulator, with two handwritten place names and dates running across it.",
+   "themes": [
+    "Electricity",
+    "Maps"
+   ],
+   "year": "1963"
+  },
+  {
+   "apart": [
+    "mxyfgypdb14195"
+   ],
+   "at": 1798096853298,
+   "background": "Hungary issued this set of eight on 15 July 1972 for the Munich Olympics, designed by László Kékesi, with a 10Ft miniature sheet. Yours is the 60f, water polo.",
+   "code": "HUN-1972-02",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2796–2803, sheet 2804"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "László Kékesi"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "15 July 1972"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps and a 10Ft miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Munich 1972"
+    }
+   },
+   "id": "my18fvif8yf75e",
+   "key": "hungary|1972|olympic games munich 1972",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2796",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2797",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "Water polo",
+     "have": true,
+     "spot": "A water polo player raising the ball, München 1972 emblem",
+     "stampIds": [
+      "my18fvig1s6bgy"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2798",
+     "colour": "Multicoloured",
+     "denomination": "80f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2799",
+     "colour": "Multicoloured",
+     "denomination": "1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2800",
+     "colour": "Multicoloured",
+     "denomination": "1.20Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2801",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2802",
+     "colour": "Multicoloured",
+     "denomination": "3+1Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2803",
+     "colour": "Multicoloured",
+     "denomination": "5Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Munich 1972",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096853298,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 444.5,
+     "u": 248.6
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2796–2803 (15 July 1972).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "10Ft miniature sheet",
+     "m": 519.4,
+     "u": 519.4
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, 1972 Olympic Games Munich",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2796//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096853298,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, 1972 Olympic Games Munich",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2796//"
+    }
+   ],
+   "story": "Water polo is Hungary's most successful Olympic team sport: the men's team has won more Olympic titles than any other nation. At Munich 1972 they took silver behind the Soviet Union, before winning gold again in Montreal four years later.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Water polo"
+   ],
+   "year": "1972"
   }
  ],
  "stamps": [
@@ -29751,6 +31380,305 @@
    "unclear": false,
    "used": "used",
    "year": "1991"
+  },
+  {
+   "at": 1798096853298,
+   "box": [
+    0.0108,
+    0.207,
+    0.4062,
+    0.3965
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Germany",
+   "denomination": "80 Pf",
+   "id": "my18fvhxvw4clv",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "KIND UND STRASSENVERKEHR · DEUTSCHE BUNDESPOST · 80",
+   "setId": "my18fvhwx1qv1c",
+   "spot": "Children crossing behind a traffic warden on a blue ground",
+   "title": "Children at a zebra crossing",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798096853299,
+   "box": [
+    0.4107,
+    0.0087,
+    0.7926,
+    0.1983
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Germany",
+   "denomination": "80 Pf",
+   "id": "my18fvhz785pdv",
+   "notes": "Cancelled, Hamburg 5.12.88.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "EUROPA · DEUTSCHE BUNDESPOST · 80",
+   "setId": "my18fvhypjssiu",
+   "spot": "Coloured lines running into a computer terminal, Europa emblem",
+   "title": "Data lines and terminal",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1988"
+  },
+  {
+   "at": 1798096853300,
+   "box": [
+    0.417,
+    0.207,
+    0.8335,
+    0.3965
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Germany",
+   "denomination": "100 Pf",
+   "id": "my18fvi15ij46h",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "ISAAC NEWTON 1643–1727 · DEUTSCHE BUNDESPOST · 100",
+   "setId": "my18fvi0dykxtv",
+   "spot": "Portrait of Newton with the light spectrum and a formula",
+   "title": "Isaac Newton",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1993"
+  },
+  {
+   "at": 1798096853301,
+   "box": [
+    0.4493,
+    0.4052,
+    0.8321,
+    0.5948
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Germany",
+   "denomination": "100 Pf",
+   "id": "my18fvi2zdqtjj",
+   "notes": "Cancelled. Second copy.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "ISAAC NEWTON 1643–1727 · DEUTSCHE BUNDESPOST · 100",
+   "setId": "my18fvi0dykxtv",
+   "spot": "Portrait of Newton with the light spectrum and a formula",
+   "title": "Isaac Newton",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1993"
+  },
+  {
+   "at": 1798096853302,
+   "box": [
+    0.0108,
+    0.0087,
+    0.3999,
+    0.1983
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Germany",
+   "denomination": "110 Pf",
+   "id": "my18fvi4uw8ikq",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "DEUTSCHLAND · 110 · 750 Jahre Zisterzienserinnen-Abtei Sankt Marienstern · 750 lět cistercienskeho klóštra Marijina Hwězda",
+   "setId": "my18fvi3m06ye1",
+   "spot": "A bird's-eye view of the abbey buildings with its coat of arms",
+   "title": "St. Marienstern Abbey from above",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1998"
+  },
+  {
+   "at": 1798096853303,
+   "box": [
+    0.0108,
+    0.4052,
+    0.4385,
+    0.5948
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "60 gr",
+   "id": "my18fvi6agbipn",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "POLSKA · XX LECIE PRL · KOMBINAT SIARKOWY W TARNOBRZEGU · 60 GR",
+   "setId": "my18fvi5xi3gs1",
+   "spot": "A black and white view of the sulphur works with XX PRL at left",
+   "title": "Sulphur works, Tarnobrzeg",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1964"
+  },
+  {
+   "at": 1798096853304,
+   "box": [
+    0.0108,
+    0.6035,
+    0.3622,
+    0.793
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "60f",
+   "id": "my18fvi80hjjeu",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "MAGYAR POSTA · 60f · IBRA 73 · POZNAŃ",
+   "setId": "my18fvi7basyo1",
+   "spot": "A red Hungarian stamp with a wild orchid inside a blue frame",
+   "title": "1961 orchid stamp on a stamp",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1973"
+  },
+  {
+   "at": 1798096853305,
+   "box": [
+    0.373,
+    0.6035,
+    0.6688,
+    0.793
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Mozambique",
+   "denomination": "3.00E",
+   "id": "my18fviav6wkdy",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "MOÇAMBIQUE · CORREIOS 1980 · 3$00",
+   "setId": "my18fvi9o04ms5",
+   "spot": "A large tick beside a drawing of an eland's head",
+   "title": "Tick and eland antelope",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798096853306,
+   "box": [
+    0.6795,
+    0.6035,
+    0.9892,
+    0.793
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Bermuda",
+   "denomination": "1½d",
+   "id": "my18fviccj2uxs",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "POSTAGE · BERMUDA · 1½d · 1609 · 1959 · J R · E R",
+   "setId": "my18fvibtjscsf",
+   "spot": "Two royal coats of arms with crowns, 1609 and 1959",
+   "title": "Arms of James I and Elizabeth II",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1959"
+  },
+  {
+   "at": 1798096853307,
+   "box": [
+    0.1948,
+    0.8017,
+    0.4322,
+    0.9913
+   ],
+   "clarityIssue": "",
+   "colour": "Greenish grey",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "1Ft",
+   "id": "my18fvier2clzu",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "MAGYAR POSTA · 1Ft · A FALU VILLAMOSÍTÁSÁNAK BEFEJEZÉSÉRE · 1888 · 1963",
+   "setId": "my18fvidq8yal8",
+   "spot": "A grey map of Hungary crossed by power lines with an insulator",
+   "title": "Map with power lines",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1963"
+  },
+  {
+   "at": 1798096853308,
+   "box": [
+    0.443,
+    0.8017,
+    0.684,
+    0.9913
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "60f",
+   "id": "my18fvig1s6bgy",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "MAGYAR POSTA · 60f · MÜNCHEN 1972",
+   "setId": "my18fvif8yf75e",
+   "spot": "A water polo player raising the ball, München 1972 emblem",
+   "title": "Water polo",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1972"
+  },
+  {
+   "at": 1798096853309,
+   "box": [
+    0.0108,
+    0.8017,
+    0.184,
+    0.9913
+   ],
+   "clarityIssue": "I couldn't match this North Korean landscape stamp to a set: the title at the top is too small and faint to read and the year isn't printed. A sharp close-up of the top edge would help.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "North Korea",
+   "denomination": "10ch",
+   "id": "my18fvihy3cicv",
+   "notes": "Cancelled.",
+   "photoId": "my18fvhvv0dkib",
+   "printed": "조선우표 · 10전",
+   "spot": "Tall rock pinnacles with autumn trees",
+   "title": "Mountain landscape",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": ""
   }
  ],
  "photos": [
@@ -30411,6 +32339,20 @@
    "size": 591457,
    "status": "done",
    "w": 1600
+  },
+  {
+   "assetId": "fac1fb376531d62ff0710820809a82f3",
+   "at": 1798096853298,
+   "err": "",
+   "h": 1600,
+   "hash": "5046572d9d62d750db0596a3",
+   "id": "my18fvhvv0dkib",
+   "label": "",
+   "name": "photo-30.jpg",
+   "phash": "",
+   "size": 769193,
+   "status": "done",
+   "w": 1299
   }
  ]
 }
