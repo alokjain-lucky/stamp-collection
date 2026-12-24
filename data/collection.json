@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798096254224,
+ "exportedAt": 1798096414462,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 127,
-  "stamps": 216,
-  "photos": 46
+  "sets": 131,
+  "stamps": 222,
+  "photos": 47
  },
  "sets": [
   {
@@ -2954,10 +2954,12 @@
      "catalogue": "StampWorld 595",
      "colour": "Multicoloured",
      "denomination": "5đ",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Basketball",
+     "have": true,
+     "spot": "Players going for the ball in front of a crowd",
+     "stampIds": [
+      "my185up91aoqgj"
+     ]
     },
     {
      "c": "likely",
@@ -22343,10 +22345,12 @@
      "catalogue": "StampWorld 3627",
      "colour": "Multicoloured",
      "denomination": "40c",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Long jump",
+     "have": true,
+     "spot": "A long jumper number 163 in flight, Habana 92 emblem",
+     "stampIds": [
+      "my185upajmxnz6"
+     ]
     },
     {
      "c": "likely",
@@ -23290,6 +23294,638 @@
     "Basketball"
    ],
    "year": "1965"
+  },
+  {
+   "at": 1798096385707,
+   "background": "Hungary issued this single stamp on 6 September 1964 for the 9th Women's European Basketball Championship, held in Budapest. Designed by József Vertel and printed in blue.",
+   "code": "HUN-1964-01",
+   "country": "Hungary",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2085"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "József Vertel"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "6 September 1964"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "1 stamp"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11½ × 12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "9th Women's European Basketball Championship"
+    }
+   },
+   "id": "my185upbvq0tdm",
+   "key": "hungary|1964|9th women's european basketball championship",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2085",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "Women's basketball",
+     "have": true,
+     "spot": "Two players in blue going for the ball at the basket",
+     "stampIds": [
+      "my185upcshuoys"
+     ]
+    }
+   ],
+   "name": "9th Women's European Basketball Championship",
+   "notSingle": false,
+   "notes": "",
+   "price": {
+    "at": 1798096385707,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 98.9,
+     "u": 49
+    },
+    "items": [
+     {
+      "m": 98.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld number 2085 (6 September 1964).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, 1964 Women's European Basketball Championship",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2085//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096385707,
+   "searched": true,
+   "single": true,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, 1964 Women's European Basketball Championship",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2085//"
+    }
+   ],
+   "story": "Budapest hosted the 9th Women's European Basketball Championship in 1964. The Soviet Union won, as it did almost every edition in those years. The stamp's border reads Évfordulók-események, 'Anniversaries and events', the name Hungary's post used for its stamps marking one-off occasions.",
+   "themes": [
+    "Sports",
+    "Basketball"
+   ],
+   "year": "1964"
+  },
+  {
+   "at": 1798096385707,
+   "background": "Cuba issued this set of seven on 20 February 1971 for the 6th Pan American Games in Cali, Colombia. Yours is the 2c, a women's basketball player.",
+   "code": "CUB-1971-01",
+   "country": "Cuba",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1671–1677"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cuba"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "20 February 1971"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12½"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "6th Pan American Games, Cali 1971"
+    }
+   },
+   "id": "my185updncsrzy",
+   "key": "cuba|1971|6th pan american games, cali 1971",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1671",
+     "colour": "Multicoloured",
+     "denomination": "1c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1672",
+     "colour": "Multicoloured",
+     "denomination": "2c",
+     "design": "Women's basketball",
+     "have": true,
+     "spot": "A woman player in a white shirt reaching up, on yellow",
+     "stampIds": [
+      "my185upe64qlwu"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1673",
+     "colour": "Multicoloured",
+     "denomination": "3c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1674",
+     "colour": "Multicoloured",
+     "denomination": "4c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1675",
+     "colour": "Multicoloured",
+     "denomination": "5c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1676",
+     "colour": "Multicoloured",
+     "denomination": "13c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1677",
+     "colour": "Multicoloured",
+     "denomination": "30c",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "6th Pan American Games, Cali 1971",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096385707,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 470.4,
+     "u": 198.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     },
+     {
+      "m": 197.8,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1671–1677 (20 February 1971).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Cuba, The 6th Pan-American Games, Cali 1971",
+      "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g1671//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096385707,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cuba, The 6th Pan-American Games, Cali 1971",
+     "url": "https://www.stampworld.com/stamps/Cuba/Postage-stamps/g1671//"
+    }
+   ],
+   "story": "The 6th Pan American Games were held in Cali, Colombia, from July to August 1971. Cuba finished second in the medal table, behind the United States, its best result until then. This set came out months before the Games, with a woman basketball player on your stamp.",
+   "themes": [
+    "Sports",
+    "Basketball"
+   ],
+   "year": "1971"
+  },
+  {
+   "at": 1798096385707,
+   "background": "Czechoslovakia issued this set of four on 16 December 1971 for 75 years of its Olympic Committee and the 1972 Games in Sapporo and Munich, designed by V. Kovařík. Yours is the 30 haléř, ancient Greek runners.",
+   "code": "CSK-1971-01",
+   "country": "Czechoslovakia",
+   "doubts": "",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2042–2045"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Czechoslovakia"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "V. Kovařík"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "16 December 1971"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "11¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "75th Anniversary of the Czechoslovak Olympic Committee"
+    }
+   },
+   "id": "my185upfn820tz",
+   "key": "czechoslovakia|1971|75th anniversary of the czechoslovak olympic committee and 1972 games",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2042",
+     "colour": "Multicoloured",
+     "denomination": "30h",
+     "design": "Ancient Greek runners",
+     "have": true,
+     "spot": "Runners in black, red and blue beside a Greek temple and the ČSOV emblem",
+     "stampIds": [
+      "my185upgn5tu12"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2043",
+     "colour": "Multicoloured",
+     "denomination": "40h",
+     "design": "High jumper",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2044",
+     "colour": "Multicoloured",
+     "denomination": "1.60 Kčs",
+     "design": "Skiers",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2045",
+     "colour": "Multicoloured",
+     "denomination": "2.60 Kčs",
+     "design": "Discus throwers, ancient and modern",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "75th Anniversary of the Czechoslovak Olympic Committee and 1972 Games",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096385707,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 232.9,
+     "u": 155.3
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 155.3,
+      "u": 77.6
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2042–2045 (16 December 1971).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Czechoslovakia, 75th Anniversary of the Czechoslovak Olympic Committee 1971",
+      "url": "https://www.stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2042//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096385707,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Czechoslovakia, 75th Anniversary of the Czechoslovak Olympic Committee 1971",
+     "url": "https://www.stampworld.com/stamps/Czechoslovakia/Postage-stamps/g2042//"
+    }
+   ],
+   "story": "The Czech Olympic Committee was founded in 1896, the year of the first modern Olympics, making it one of the oldest in the world; Jiří Guth-Jarkovský, one of its founders, sat on the first International Olympic Committee. Your stamp shows ancient Greek runners beside the committee's emblem and a Greek temple.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1971"
+  },
+  {
+   "at": 1798096385707,
+   "background": "An unofficial label issued in the name of the Sahrawi Arab Democratic Republic (RASD), dated 1991 and marked Barcelona 92. Yours is the 60 pesetas, volleyball. Go Lowe's Stamps lists a 1991 Barcelona set of five and a miniature sheet as illegal labels.",
+   "code": "ESH-1991-01",
+   "country": "Western Sahara",
+   "doubts": "No catalogue lists the values or designs; the set of five comes from a list of illegal labels.",
+   "fields": {
+    "country": {
+     "c": "confirmed",
+     "v": "Western Sahara"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1991 (printed on it)"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 labels and a miniature sheet"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Barcelona 1992 Olympic Games (unofficial issue)"
+    },
+    "status": {
+     "c": "likely",
+     "v": "Unofficial (illegal) issue, not valid for postage"
+    }
+   },
+   "id": "my185uphmqr3xy",
+   "key": "western sahara|1991|barcelona 1992 olympic games (unofficial issue, 1991)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "60 ptas",
+     "design": "Volleyball",
+     "have": true,
+     "spot": "A player setting the ball on a checked orange background",
+     "stampIds": [
+      "my185upinw8p7l"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "Not listed",
+     "colour": "Multicoloured",
+     "denomination": "?",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Barcelona 1992 Olympic Games (unofficial issue, 1991)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096385707,
+    "by": "claude",
+    "cat": "No catalogue value (unofficial label)",
+    "conf": "low",
+    "full": {
+     "m": 125,
+     "u": 51
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     },
+     {
+      "m": 25,
+      "u": 10.2
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "No catalogue value: unofficial labels like this sell for a few rupees each. Priced as a token amount, not from a catalogue.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1991",
+      "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1991.htm"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096385707,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "Go Lowe's Stamps: Sahara Republic illegal stamps of 1991",
+     "url": "https://golowesstamps.com/reference/Illegal%20Stamps/Morocco%20Sahara%20Republic%20Illegal%20Stamps/morocco_sahara_republic_illegal_stamps_1991.htm"
+    }
+   ],
+   "story": "This is the earliest of your Sahrawi Republic labels, dated 1991 and made for the Barcelona Olympics. Like the others, it carries the name of the Sahrawi Arab Democratic Republic, which claims Western Sahara, but it isn't valid postage and was printed for collectors.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Volleyball"
+   ],
+   "year": "1991"
   }
  ],
  "stamps": [
@@ -28965,6 +29601,156 @@
    "unclear": true,
    "used": "used",
    "year": "1965"
+  },
+  {
+   "at": 1798096385707,
+   "box": [
+    0.2093,
+    0.0216,
+    0.4082,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Vietnam",
+   "denomination": "5đ",
+   "id": "my185up91aoqgj",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "Việt Nam · 5đ · Bưu chính 1984 · Thế Vận Los Angeles '84",
+   "setId": "mxz4xi8mjapxj6",
+   "spot": "Players going for the ball in front of a crowd",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1984"
+  },
+  {
+   "at": 1798096385708,
+   "box": [
+    0.5856,
+    0.0216,
+    0.7617,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "40c",
+   "id": "my185upajmxnz6",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "CUBA correos 1992 · 40 · VI COPA MUNDIAL DE ATLETISMO · HABANA 92",
+   "setId": "my17xivmkxjcfh",
+   "spot": "A long jumper number 163 in flight, Habana 92 emblem",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1992"
+  },
+  {
+   "at": 1798096385709,
+   "box": [
+    0.0114,
+    0.0216,
+    0.1979,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Blue",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "2Ft",
+   "id": "my185upcshuoys",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "MAGYAR POSTA · 2Ft · IX. NŐI KOSÁRLABDA EURÓPABAJNOKSÁG 1964 · ÉVFORDULÓK-ESEMÉNYEK",
+   "setId": "my185upbvq0tdm",
+   "spot": "Two players in blue going for the ball at the basket",
+   "title": "Women's basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1964"
+  },
+  {
+   "at": 1798096385710,
+   "box": [
+    0.4196,
+    0.0216,
+    0.5742,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cuba",
+   "denomination": "2c",
+   "id": "my185upe64qlwu",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "CUBA CORREOS · 2 · VI JUEGOS PANAMERICANOS CALI COLOMBIA 1971",
+   "setId": "my185updncsrzy",
+   "spot": "A woman player in a white shirt reaching up, on yellow",
+   "title": "Women's basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1971"
+  },
+  {
+   "at": 1798096385711,
+   "box": [
+    0.7731,
+    0.0216,
+    0.9886,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Czechoslovakia",
+   "denomination": "30h",
+   "id": "my185upgn5tu12",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "ČESKOSLOVENSKO · 30h · 75 LET ČS. OLYMPIJSKÉHO VÝBORU · ČSOV",
+   "setId": "my185upfn820tz",
+   "spot": "Runners in black, red and blue beside a Greek temple and the ČSOV emblem",
+   "title": "Ancient Greek runners",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1971"
+  },
+  {
+   "at": 1798096385712,
+   "box": [
+    0.0114,
+    0.5108,
+    0.3007,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Western Sahara",
+   "denomination": "60 ptas",
+   "id": "my185upinw8p7l",
+   "notes": "Cancelled.",
+   "photoId": "my185up8lxbn2f",
+   "printed": "R.A.S.D. SAHARA OCC. · CORREOS 1991 · 60 PTAS · BARCELONA 92",
+   "setId": "my185uphmqr3xy",
+   "spot": "A player setting the ball on a checked orange background",
+   "title": "Volleyball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1991"
   }
  ],
  "photos": [
@@ -29609,6 +30395,20 @@
    "name": "photo-28.jpg",
    "phash": "",
    "size": 518612,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "266e938069b4bd393593e4a023c8286f",
+   "at": 1798096385707,
+   "err": "",
+   "h": 846,
+   "hash": "888ce8a2601ea807fe4466a9",
+   "id": "my185up8lxbn2f",
+   "label": "",
+   "name": "photo-29.jpg",
+   "phash": "",
+   "size": 591457,
    "status": "done",
    "w": 1600
   }
