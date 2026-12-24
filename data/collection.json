@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798096041620,
+ "exportedAt": 1798096254224,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 123,
-  "stamps": 208,
-  "photos": 45
+  "sets": 127,
+  "stamps": 216,
+  "photos": 46
  },
  "sets": [
   {
@@ -9378,10 +9378,12 @@
      "catalogue": "StampWorld 2417",
      "colour": "Multicoloured",
      "denomination": "C$5 airmail",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Basketball",
+     "have": true,
+     "spot": "A player number 6 shooting, Olympic rings below",
+     "stampIds": [
+      "my182h71x53k5g"
+     ]
     },
     {
      "c": "likely",
@@ -13855,10 +13857,12 @@
      "catalogue": "StampWorld 467",
      "colour": "Multicoloured",
      "denomination": "0.20R",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Torch bearer",
+     "have": true,
+     "spot": "A runner carrying the Olympic torch",
+     "stampIds": [
+      "my182h70c1y8e2"
+     ]
     },
     {
      "c": "likely",
@@ -18548,10 +18552,12 @@
      "catalogue": "StampWorld 482",
      "colour": "Multicoloured",
      "denomination": "30 xu",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Long jump",
+     "have": true,
+     "spot": "A woman athlete in yellow leaping, Olympic rings",
+     "stampIds": [
+      "my182h72aul1sb"
+     ]
     },
     {
      "c": "likely",
@@ -20234,10 +20240,12 @@
      "catalogue": "StampWorld 904",
      "colour": "Multicoloured",
      "denomination": "2S",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Basketball",
+     "have": true,
+     "spot": "Two players at the basket in front of rainbow bands and a stadium",
+     "stampIds": [
+      "my182h6z3r6veu"
+     ]
     },
     {
      "c": "likely",
@@ -22629,6 +22637,659 @@
     "Athletics"
    ],
    "year": "1992"
+  },
+  {
+   "at": 1798096228233,
+   "background": "Laos issued this set of five on 21 February 1992 for the Barcelona Olympics, with a 700K miniature sheet. Yours is the 285K, basketball.",
+   "code": "LAO-1992-01",
+   "country": "Laos",
+   "doubts": "The first digits of the value are under the postmark; 285K is the only value in the set that fits.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1301–1305, sheet 1306"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Laos"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "21 February 1992"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps and a 700K miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Barcelona 1992"
+    }
+   },
+   "id": "my182h73g0dmfa",
+   "key": "laos|1992|olympic games barcelona 1992",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1301",
+     "colour": "Multicoloured",
+     "denomination": "32K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1302",
+     "colour": "Multicoloured",
+     "denomination": "245K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1303",
+     "colour": "Multicoloured",
+     "denomination": "275K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1304",
+     "colour": "Multicoloured",
+     "denomination": "285K",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Players number 30 and others under the basket",
+     "stampIds": [
+      "my182h74ygnc57"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1305",
+     "colour": "Multicoloured",
+     "denomination": "900K",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Barcelona 1992",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096228233,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 593.3,
+     "u": 173.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 296.7,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1301–1305 (21 February 1992).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "700K miniature sheet",
+     "m": 296.7,
+     "u": 98.9
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Laos, Olympic Games Barcelona 1992",
+      "url": "https://www.stampworld.com/en_US/stamps/Laos/Postage%20stamps/1990-1999?year=1992"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096228233,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Laos, Olympic Games Barcelona 1992",
+     "url": "https://www.stampworld.com/en_US/stamps/Laos/Postage%20stamps/1990-1999?year=1992"
+    }
+   ],
+   "story": "Basketball at Barcelona 1992 is remembered for the United States 'Dream Team', the first Olympic team of NBA professionals, with Michael Jordan, Magic Johnson and Larry Bird. They won every game by an average of almost 44 points. Laos marked the Games with this set of sports.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Basketball"
+   ],
+   "year": "1992"
+  },
+  {
+   "at": 1798096228233,
+   "background": "Vietnam issued this set of eight for the 1980 Moscow Olympics, starting with two 12 xu values. Yours is a 12 xu, a woman long jumper.",
+   "code": "VNM-1980-01",
+   "country": "Vietnam",
+   "doubts": "Your stamp shows no Olympic text or year, and StampWorld doesn't describe the designs. The 12 xu value and the athletics design fit this set, so it's likely, not certain, and I can't tell which of the two 12 xu stamps it is.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 230–237"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Vietnam"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1 May 1980"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12 × 12¼"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Moscow 1980"
+    }
+   },
+   "id": "my182h75gq4na3",
+   "key": "vietnam|1980|olympic games moscow 1980",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 230",
+     "colour": "Multicoloured",
+     "denomination": "12 xu",
+     "design": "Long jump",
+     "have": true,
+     "spot": "A woman long jumper in a red top in front of the stands",
+     "stampIds": [
+      "my182h76g1cue8"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 231",
+     "colour": "Multicoloured",
+     "denomination": "12 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 232",
+     "colour": "Multicoloured",
+     "denomination": "20 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 233",
+     "colour": "Multicoloured",
+     "denomination": "30 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 234",
+     "colour": "Multicoloured",
+     "denomination": "40 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 235",
+     "colour": "Multicoloured",
+     "denomination": "50 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 236",
+     "colour": "Multicoloured",
+     "denomination": "60 xu",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 237",
+     "colour": "Multicoloured",
+     "denomination": "1đ",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Moscow 1980",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096228233,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "medium",
+    "full": {
+     "m": 540.7,
+     "u": 223.7
+    },
+    "items": [
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 49
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 230–237 (1 May 1980).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Vietnam, Olympic Games Moscow 1980",
+      "url": "https://www.stampworld.com/stamps/Vietnam/Postage-stamps/g0230//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096228233,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Vietnam, Olympic Games Moscow 1980",
+     "url": "https://www.stampworld.com/stamps/Vietnam/Postage-stamps/g0230//"
+    }
+   ],
+   "story": "Vietnam sent its first team to the Olympics as a reunified country to Moscow in 1980, a Games boycotted by the United States and many of its allies. This stamp set marks the Moscow Games. Yours shows a woman in the long jump, mid-flight over the pit.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Athletics"
+   ],
+   "year": "1980"
+  },
+  {
+   "at": 1798096228233,
+   "background": "The Kingdom of Cambodia issued this set of five on 9 March 1995 ahead of the Atlanta Olympics, inscribed Pré-Olympique Atlanta 96, with a 1500R miniature sheet. Yours is the 400 riel, basketball.",
+   "code": "KHM-1995-01",
+   "country": "Cambodia",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 1519–1523, sheet 1524"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Cambodia"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "9 March 1995"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "5 stamps and a 1500R miniature sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12¾"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Olympic Games Atlanta 1996 (1995 issue)"
+    }
+   },
+   "id": "my182h77gfjk9r",
+   "key": "cambodia|1995|olympic games atlanta 1996 (1995 issue)",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1519",
+     "colour": "Multicoloured",
+     "denomination": "100R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1520",
+     "colour": "Multicoloured",
+     "denomination": "200R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1521",
+     "colour": "Multicoloured",
+     "denomination": "400R",
+     "design": "Basketball",
+     "have": true,
+     "spot": "A player in green laying up, the American flag at top",
+     "stampIds": [
+      "my182h78q883hz"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1522",
+     "colour": "Multicoloured",
+     "denomination": "800R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 1523",
+     "colour": "Multicoloured",
+     "denomination": "1000R",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Olympic Games Atlanta 1996 (1995 issue)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096228233,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 752.3,
+     "u": 129.4
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 51.8,
+      "u": 25.9
+     },
+     {
+      "m": 103.5,
+      "u": 25.9
+     },
+     {
+      "m": 259.7,
+      "u": 25.9
+     },
+     {
+      "m": 311.5,
+      "u": 25.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 1519–1523 (9 March 1995).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "1500R miniature sheet",
+     "m": 415.9,
+     "u": 77.6
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Cambodia, 1995 Olympic Games Atlanta 1996",
+      "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g1519//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096228233,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Cambodia, 1995 Olympic Games Atlanta 1996",
+     "url": "https://www.stampworld.com/stamps/Cambodia/Postage-stamps/g1519//"
+    }
+   ],
+   "story": "Cambodia became a kingdom again in 1993, so its stamps changed from 'Kampuchea' to 'Royaume du Cambodge', as on yours. This pre-Olympic set came out more than a year before Atlanta 1996, with the American flag in the corner for the host country. Your stamp shows a basketball player laying up.",
+   "themes": [
+    "Sports",
+    "Olympic Games",
+    "Basketball"
+   ],
+   "year": "1995"
+  },
+  {
+   "at": 1798096228233,
+   "background": "A stamp of the Democratic Republic of the Congo (Kinshasa) for the qualifying pool held in Léopoldville before the 1st African Games of July 1965 in Brazzaville. Yours is the 5 francs, basketball.",
+   "code": "COD-1965-01",
+   "country": "Congo (Kinshasa)",
+   "doubts": "I couldn't open a catalogue listing: StampWorld's Congo pages didn't load and Colnect blocks me. The year is from the event, not printed on the stamp, and the rest of the set isn't known.",
+   "fields": {
+    "country": {
+     "c": "confirmed",
+     "v": "Congo (Kinshasa), Democratic Republic of the Congo"
+    },
+    "issue_date": {
+     "c": "unsure",
+     "v": "About 1965"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "1st African Games, qualifying pool V, Léopoldville"
+    }
+   },
+   "id": "my182h7951muq5",
+   "key": "congo (kinshasa)|1965|1st african games: qualifying round, léopoldville",
+   "list": [
+    {
+     "c": "unsure",
+     "catalogue": "Not found",
+     "colour": "Multicoloured",
+     "denomination": "5F",
+     "design": "Basketball",
+     "have": true,
+     "spot": "Players leaping for the ball at the basket, in black and white on blue",
+     "stampIds": [
+      "my182h7aui0ntb"
+     ]
+    }
+   ],
+   "name": "1st African Games: qualifying round, Léopoldville",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798096228233,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "low",
+    "full": {
+     "m": null,
+     "u": null
+    },
+    "items": [
+     {
+      "m": null,
+      "u": null
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "No catalogue price found for this stamp.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "Wikipedia: 1965 All-Africa Games",
+      "url": "https://en.wikipedia.org/wiki/1965_All-Africa_Games"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798096228233,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "Wikipedia: 1965 All-Africa Games",
+     "url": "https://en.wikipedia.org/wiki/1965_All-Africa_Games"
+    }
+   ],
+   "story": "The 1st African Games were held in Brazzaville in July 1965, just across the Congo River from Léopoldville (now Kinshasa). Before the Games, qualifying pools were played around the continent, and this stamp marks pool V in Léopoldville. Basketball was one of only two sports open to women at those Games.",
+   "themes": [
+    "Sports",
+    "Basketball"
+   ],
+   "year": "1965"
   }
  ],
  "stamps": [
@@ -28104,6 +28765,206 @@
    "unclear": false,
    "used": "used",
    "year": "1995"
+  },
+  {
+   "at": 1798096228233,
+   "box": [
+    0.0099,
+    0.0216,
+    0.3201,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Guinea",
+   "denomination": "2 syli",
+   "id": "my182h6z3r6veu",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "République Populaire Révolutionnaire de Guinée · Jeux Olympiques à Moscou · 2 SYLI",
+   "setId": "my17pk9ktk6uxp",
+   "spot": "Two players at the basket in front of rainbow bands and a stadium",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1982"
+  },
+  {
+   "at": 1798096228234,
+   "box": [
+    0.33,
+    0.0216,
+    0.4903,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "0.20R",
+   "id": "my182h70c1y8e2",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "REPUBLIQUE POPULAIRE DU KAMPUCHEA · POSTES · 1983 · LOS ANGELES 1984 · 0,20",
+   "setId": "mxzsba2zptbt1i",
+   "spot": "A runner carrying the Olympic torch",
+   "title": "Torch bearer",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798096228235,
+   "box": [
+    0.8364,
+    0.0216,
+    0.9901,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Nicaragua",
+   "denomination": "C$5",
+   "id": "my182h71x53k5g",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "NICARAGUA aéreo 1983 · C$5.00 · XXIII Juegos Olimpicos Los Angeles 84",
+   "setId": "mxyhvr289n2zab",
+   "spot": "A player number 6 shooting, Olympic rings below",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798096228236,
+   "box": [
+    0.3573,
+    0.5108,
+    0.5271,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Vietnam",
+   "denomination": "30 xu",
+   "id": "my182h72aul1sb",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "VIỆT NAM · BƯU CHÍNH · 1983 · LOS ANGELES 84 · 30 xu",
+   "setId": "my0yn6aj2kcuwo",
+   "spot": "A woman athlete in yellow leaping, Olympic rings",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1983"
+  },
+  {
+   "at": 1798096228237,
+   "box": [
+    0.5002,
+    0.0216,
+    0.6584,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Laos",
+   "denomination": "285K",
+   "id": "my182h74ygnc57",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "POSTES LAO · 1992 · BARCELONA '92 · 2?5K (middle digit under the postmark)",
+   "setId": "my182h73g0dmfa",
+   "spot": "Players number 30 and others under the basket",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1992"
+  },
+  {
+   "at": 1798096228238,
+   "box": [
+    0.6683,
+    0.0216,
+    0.8265,
+    0.4892
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Vietnam",
+   "denomination": "12 xu",
+   "id": "my182h76g1cue8",
+   "notes": "Cancelled. One of the two 12 xu stamps; which one isn't clear.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "VIỆT NAM · BƯU CHÍNH · 12 xu",
+   "setId": "my182h75gq4na3",
+   "spot": "A woman long jumper in a red top in front of the stands",
+   "title": "Long jump",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798096228239,
+   "box": [
+    0.0099,
+    0.5108,
+    0.1755,
+    0.9784
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Cambodia",
+   "denomination": "400R",
+   "id": "my182h78q883hz",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "ROYAUME DU CAMBODGE · POSTES 1995 · PRE-OLYMPIQUE ATLANTA 96 · 400R",
+   "setId": "my182h77gfjk9r",
+   "spot": "A player in green laying up, the American flag at top",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1995"
+  },
+  {
+   "at": 1798096228240,
+   "box": [
+    0.1855,
+    0.5108,
+    0.3474,
+    0.9784
+   ],
+   "clarityIssue": "I couldn't find this set in a catalogue, so its year and the rest of the set aren't confirmed.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Congo (Kinshasa)",
+   "denomination": "5F",
+   "id": "my182h7aui0ntb",
+   "notes": "Cancelled.",
+   "photoId": "my182h6y6ik5vc",
+   "printed": "REPUBLIQUE DEMOCRATIQUE DU CONGO · 5F · ELIMINATOIRES POULE V LEOPOLDVILLE · 1ers JEUX AFRICAINS",
+   "setId": "my182h7951muq5",
+   "spot": "Players leaping for the ball at the basket, in black and white on blue",
+   "title": "Basketball",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": "1965"
   }
  ],
  "photos": [
@@ -28734,6 +29595,20 @@
    "name": "photo-27.jpg",
    "phash": "",
    "size": 698871,
+   "status": "done",
+   "w": 1600
+  },
+  {
+   "assetId": "6ce191029dbbce34e50129923d3842a9",
+   "at": 1798096228233,
+   "err": "",
+   "h": 735,
+   "hash": "235af48ccc9b3ab0b0618025",
+   "id": "my182h6y6ik5vc",
+   "label": "",
+   "name": "photo-28.jpg",
+   "phash": "",
+   "size": 518612,
    "status": "done",
    "w": 1600
   }
