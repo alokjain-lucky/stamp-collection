@@ -1,5 +1,5 @@
 {
- "exportedAt": 1798013318906,
+ "exportedAt": 1798078915403,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
   "sets": 92,
@@ -21158,7 +21158,7 @@
    "country": "USSR",
    "denomination": "10+5K",
    "id": "mxzuoss88kt7j2",
-   "notes": "Cancelled.",
+   "notes": "No postmark visible in either photo (unused or a very clean copy).",
    "photoId": "mxzuosrxzaxlz3",
    "printed": "ПОЧТА СССР · 1988 · 10+5 КОП · СОВЕТСКИЙ ФОНД КУЛЬТУРЫ · З.Е. СЕРЕБРЯКОВА · ПОРТРЕТ О.К. ЛАНСЕРЕ. 1910 г.",
    "setId": "mxzuosrzj923n1",
@@ -21166,7 +21166,7 @@
    "title": "Serebryakova, portrait of O. K. Lanceray",
    "type": "stamp",
    "unclear": false,
-   "used": "used",
+   "used": "mint",
    "year": "1988"
   },
   {
@@ -21630,13 +21630,13 @@
    "err": "",
    "h": 450,
    "hash": "aa15ea788ee51eb9e77599b4",
-   "id": "mxzrtluergnvm1",
    "label": "",
    "name": "photo-10.jpg",
-   "phash": "",
+   "phash": "45399db3dcac9d369526953499369d349524d5b495a495a4d524d52c992b592b",
    "size": 526185,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzrtluergnvm1"
   },
   {
    "assetId": "6e02d97766cb48d57a14f012366828fc",
@@ -21644,13 +21644,13 @@
    "err": "",
    "h": 1248,
    "hash": "d74ff3a02bb4e61e1dc05ef1",
-   "id": "mxzs4taxug31hk",
    "label": "",
    "name": "photo-11.jpg",
-   "phash": "",
+   "phash": "bc1e959e44d6e49ea51e11d4a2aad532c6b258720c142200d240ca0094208500",
    "size": 645345,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzs4taxug31hk"
   },
   {
    "assetId": "b69dc530975304eec712074dc075baae",
@@ -21658,13 +21658,13 @@
    "err": "",
    "h": 705,
    "hash": "2a4bd686fb882e5cdbcfb10c",
-   "id": "mxzsba2vg1m3m0",
    "label": "",
    "name": "photo-12.jpg",
-   "phash": "",
+   "phash": "548d56d2d6cb86c656d696b5b695e69cb3a0a30096809680968097204da04c00",
    "size": 676272,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzsba2vg1m3m0"
   },
   {
    "assetId": "8555f054ef949ff6eba2c2ff18d772e7",
@@ -21672,13 +21672,13 @@
    "err": "",
    "h": 1243,
    "hash": "33e4250a5784ea20332c1f1b",
-   "id": "mxzsjol2j0nj7i",
    "label": "",
    "name": "photo-13.jpg",
-   "phash": "",
+   "phash": "f193d12b952ab524d4522ab88ad29a949b92aa5081f2100004006400a000a000",
    "size": 721323,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzsjol2j0nj7i"
   },
   {
    "assetId": "717b010dfb74358a8a991b4db9b3c92b",
@@ -21686,13 +21686,13 @@
    "err": "",
    "h": 759,
    "hash": "cf60106b6bbbdb4164c93ded",
-   "id": "mxzst1nhe3makj",
    "label": "",
    "name": "photo-14.jpg",
-   "phash": "",
+   "phash": "d4a1b395ad04a995ad15a395a894288ad2005200520050005000520050005200",
    "size": 498769,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzst1nhe3makj"
   },
   {
    "assetId": "193e03fdab1f8b9f4625af1a690c20a2",
@@ -21700,13 +21700,13 @@
    "err": "",
    "h": 816,
    "hash": "505caeed486defb681b1cc03",
-   "id": "mxzst1ni2yf1gw",
    "label": "",
    "name": "photo-15.jpg",
-   "phash": "",
+   "phash": "92a49b2493359a35db359b349b331b36c000c000c000400040004000c0008000",
    "size": 639408,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzst1ni2yf1gw"
   },
   {
    "assetId": "a561a86f4e608b6a1d5b06857ba27d2c",
@@ -21714,13 +21714,13 @@
    "err": "",
    "h": 882,
    "hash": "91699d66fa77396c340dba20",
-   "id": "mxzuitsmm48lj4",
    "label": "",
    "name": "photo-16.jpg",
-   "phash": "",
+   "phash": "182e6994e6dea65c771cb65ca71cd71ce8804b40a0d0a4d0c600c590a4c08780",
    "size": 551825,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzuitsmm48lj4"
   },
   {
    "assetId": "e072a807f83095015c94582897f4b83b",
@@ -21728,13 +21728,13 @@
    "err": "",
    "h": 809,
    "hash": "75bdf14035e7b6acceae56e8",
-   "id": "mxzuosrxzaxlz3",
    "label": "",
    "name": "photo-17.jpg",
-   "phash": "",
+   "phash": "50d65515d90556975a77dae64b65675752e05b6093605a605a609a60da40d3c0",
    "size": 608778,
    "status": "done",
-   "w": 1600
+   "w": 1600,
+   "id": "mxzuosrxzaxlz3"
   }
  ]
 }
