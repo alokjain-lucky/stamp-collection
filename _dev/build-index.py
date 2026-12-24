@@ -39,7 +39,7 @@ s = first(s, "toast('Couldn\\'t load your saved stamps. Reload the page to try a
           "toast('Couldn\\'t load the collection. Reload the page to try again.')")
 # No printing on this site: drop the print filter and the printed count.
 s = first(s, "['notprinted','Not printed'],", '')
-s = first(s, "${comp} complete · ${pr} printed${dd?", "${comp} complete${dd?")
+s = first(s, "${comp} complete · ${sng} single${sng===1?'':'s'} · ${pr} printed${dd?", "${comp} complete · ${sng} single${sng===1?'':'s'}${dd?")
 # Show the research in full and drop editing hints.
 s = first(s, '<p class="small muted" style="margin:0 0 6px">Tap a line to correct it.</p>', '')
 s = first(s, '<details class="more"><summary>Checklist: tick the stamps you have</summary>', '<details class="more" open><summary>Checklist</summary>')

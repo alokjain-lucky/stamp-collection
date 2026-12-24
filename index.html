@@ -1043,9 +1043,9 @@ const renderHome=()=>{};
 
 /* ---------- catalogue ---------- */
 S.fc='all';S.q='';S.fCountry='';S.fTheme='';
-const FCH=[['all','All'],['missing','Missing stamps'],['complete','Complete'],['sets','Part of a set'],['singles','Single stamps'],['photo','Needs a better photo'],['dups','Has duplicates']];
+const FCH=[['all','All'],['complete','Complete sets'],['singles','Single stamps'],['missing','Missing stamps'],['sets','Part of a set'],['photo','Needs a better photo'],['dups','Has duplicates']];
 function fcTest(k,set){const st=setState(set);
-  if(k==='missing')return st==='incomplete';if(k==='complete')return st==='complete'||st==='single';
+  if(k==='missing')return st==='incomplete';if(k==='complete')return st==='complete';
   if(k==='notprinted')return printState(set)!=='yes';if(k==='photo')return stampsOf(set.id).some(needsYou);if(k==='dups')return dupCount(set)>0;if(k==='sets')return kindOf(set)==='set';if(k==='singles')return kindOf(set)==='single';return true}
 function qTest(set,qq){const q=norm(qq??S.q);if(!q)return true;const f=set.fields||{};
   const hay=norm([setCode(set),String(setCode(set)).replace(/[^a-z0-9]/gi,''),setTitle(set),...themesOf(set),countryOf(set),yearOf(set),set.year,f.occasion?.v,f.theme?.v,f.designer?.v,...stampsOf(set.id).map(x=>[x.title,x.denomination,x.country].join(' ')),...(set.list||[]).map(i=>[i.denomination,i.design].join(' '))].join(' '));
@@ -1102,10 +1102,10 @@ function renderActivity(){
 }
 function renderCat(){
   const all=[...S.sets.values()],pt=S.tab==='photos';
-  const n=all.length,comp=all.filter(x=>fcTest('complete',x)).length,pr=all.filter(x=>printState(x)==='yes').length;
+  const n=all.length,comp=all.filter(x=>fcTest('complete',x)).length,sng=all.filter(x=>fcTest('singles',x)).length,pr=all.filter(x=>printState(x)==='yes').length;
   const dd=all.reduce((a,x)=>a+dupCount(x),0);
   if(pt){$('#catLead').textContent=S.photos.size?'Every photo you\'ve added, grouped by where the stamps came from. Tap a stamp to open it.':'';}
-  else $('#catLead').textContent=S.fc==='notprinted'&&n?'Sets you haven\'t printed yet, or that changed after you printed them.':n?`${n} set${n>1?'s':''} · ${comp} complete${dd?` · ${dd} duplicate${dd>1?'s':''}`:''}`:'Photograph your stamps. Claude identifies each one, files it into its set, and shows which stamps are missing.';
+  else $('#catLead').textContent=S.fc==='notprinted'&&n?'Sets you haven\'t printed yet, or that changed after you printed them.':n?`${n} set${n>1?'s':''} · ${comp} complete · ${sng} single${sng===1?'':'s'}${dd?` · ${dd} duplicate${dd>1?'s':''}`:''}`:'Photograph your stamps. Claude identifies each one, files it into its set, and shows which stamps are missing.';
   renderActivity();
   $('#h-cat').textContent=pt?'Photos':S.fCountry?S.fCountry:S.fTheme?S.fTheme:S.fc==='notprinted'?'To print':'My stamp catalogue';$('#segSets').setAttribute('aria-selected',!pt);$('#segPhotos').setAttribute('aria-selected',pt);
   $('#segSets').innerHTML=`Sets<em>${n}</em>`;$('#segPhotos').innerHTML=`Photos<em>${S.photos.size+S.queue.filter(q=>!q.photoId&&q.state!=='done').length}</em>`;
