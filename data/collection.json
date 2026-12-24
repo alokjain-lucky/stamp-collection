@@ -1,10 +1,10 @@
 {
- "exportedAt": 1798096889580,
+ "exportedAt": 1798097139776,
  "source": "Stamp sorting tool (Claude artifact)",
  "counts": {
-  "sets": 141,
-  "stamps": 234,
-  "photos": 48
+  "sets": 145,
+  "stamps": 242,
+  "photos": 49
  },
  "sets": [
   {
@@ -2769,10 +2769,12 @@
      "catalogue": "StampWorld 2547",
      "colour": "Multicoloured",
      "denomination": "3.60 Kčs",
-     "design": "",
-     "have": false,
-     "spot": "",
-     "stampIds": []
+     "design": "Fencing",
+     "have": true,
+     "spot": "Fencers in red, white and blue, Moscow '80 emblem",
+     "stampIds": [
+      "my18lgcevzpd09"
+     ]
     }
    ],
    "name": "Olympic Games Moscow 1980",
@@ -10095,6 +10097,9 @@
    "year": "1984"
   },
   {
+   "apart": [
+    "my18lgcjfoqdg5"
+   ],
    "at": 1797931312059,
    "background": "Hungary issued this set of eight paintings of nudes by Hungarian artists on 27 August 1974, designed by F. Bokros, with a 10 Ft miniature sheet. Your 40f is Károly Lotz's Bathing Woman (Fürdő nő).",
    "code": "HUN-1974-01",
@@ -25555,6 +25560,733 @@
     "Water polo"
    ],
    "year": "1972"
+  },
+  {
+   "at": 1798097113596,
+   "background": "Chad issued this set on 1 July 1970 for the World Cup in Mexico, each value honouring a past champion, with an airmail stamp and a 15F souvenir sheet. Yours is the 1 franc, Italy: champion in 1934 and 1938 and a finalist in Mexico 1970.",
+   "code": "TCD-1970-01",
+   "country": "Chad",
+   "doubts": "StampWorld doesn't name the team on each value or list used prices, so the price uses mint values.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 309–312, sheet 313"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Chad"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "1 July 1970"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps (1 airmail) and a 15F souvenir sheet"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "Not listed"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Winners of the Football World Cup"
+    }
+   },
+   "id": "my18lgcfn15eou",
+   "key": "chad|1970|football world cup winners",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 309",
+     "colour": "Multicoloured",
+     "denomination": "1F",
+     "design": "Italy",
+     "have": true,
+     "spot": "Italian players in blue in front of the Italian flag",
+     "stampIds": [
+      "my18lgcg3xhpk7"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 310",
+     "colour": "Multicoloured",
+     "denomination": "4F",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 311",
+     "colour": "Multicoloured",
+     "denomination": "5F",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 312",
+     "colour": "Multicoloured",
+     "denomination": "5F airmail",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Football World Cup Winners",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798097113596,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "low",
+    "full": {
+     "m": 295.7,
+     "u": 295.7
+    },
+    "items": [
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     },
+     {
+      "m": 73.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 309–312 (1 July 1970). No used prices listed, so mint prices are used.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": {
+     "d": "15F souvenir sheet",
+     "m": 593.3,
+     "u": null
+    },
+    "sources": [
+     {
+      "title": "StampWorld: Chad, Winners of Football World Cup 1970",
+      "url": "https://www.stampworld.com/stamps/Chad/Postage-stamps/g0309//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798097113596,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Chad, Winners of Football World Cup 1970",
+     "url": "https://www.stampworld.com/stamps/Chad/Postage-stamps/g0309//"
+    }
+   ],
+   "story": "Italy won the World Cup in 1934 and 1938 and reached the final again at Mexico 1970, losing 4–1 to Pelé's Brazil. Chad honoured the past champions just as the 1970 tournament was being played; the stamp's text records Italy's titles and its European Championship of 1968.",
+   "themes": [
+    "Sports",
+    "Football"
+   ],
+   "year": "1970"
+  },
+  {
+   "at": 1798097113596,
+   "background": "Romania issued airmail stamps in 1962 honouring the first people in orbit. Yours is the 35 bani, the American astronaut Scott Carpenter, who flew Aurora 7 on 24 May 1962 for 3 orbits.",
+   "code": "ROU-1962-01",
+   "country": "Romania",
+   "doubts": "StampWorld lists a 1962 airmail 'Space Exploring' set of four with a 35b value, but doesn't name the people, and it lists the 35b as brown. I couldn't confirm that this is the right set, so the match and price are low confidence.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2091–2094 (match not confirmed)"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Romania"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "H. Meschendorfer"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "27 July 1962"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "4 stamps (imperforate versions and a miniature sheet too)"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "14½ × 13"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "Airmail: Space Exploring"
+    }
+   },
+   "id": "my18lgchn1zf0e",
+   "key": "romania|1962|airmail: space exploration (cosmonauts and astronauts)",
+   "list": [
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 2091",
+     "colour": "Multicoloured",
+     "denomination": "35b",
+     "design": "Scott Carpenter, Aurora 7",
+     "have": true,
+     "spot": "Carpenter in a space helmet in front of the American flag",
+     "stampIds": [
+      "my18lgciclsibe"
+     ]
+    },
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 2092",
+     "colour": "Multicoloured",
+     "denomination": "55b",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 2093",
+     "colour": "Multicoloured",
+     "denomination": "1.35L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "unsure",
+     "catalogue": "StampWorld 2094",
+     "colour": "Multicoloured",
+     "denomination": "1.75L",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Airmail: Space Exploration (cosmonauts and astronauts)",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798097113596,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "low",
+    "full": {
+     "m": 320.7,
+     "u": 99.8
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 25
+     },
+     {
+      "m": 147.9,
+      "u": 25
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2091–2094 (27 July 1962); match not confirmed.",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Romania, 1962 Airmail Space Exploring",
+      "url": "https://www.stampworld.com/stamps/Romania/Postage-stamps/g2091//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798097113596,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Romania, 1962 Airmail Space Exploring",
+     "url": "https://www.stampworld.com/stamps/Romania/Postage-stamps/g2091//"
+    }
+   ],
+   "story": "Scott Carpenter became the second American to orbit the Earth on 24 May 1962, circling it three times in the capsule Aurora 7, as the stamp records. In the early 1960s even countries of the Eastern Bloc, like Romania, put American astronauts on stamps beside Soviet cosmonauts.",
+   "themes": [
+    "Space",
+    "People"
+   ],
+   "year": "1962"
+  },
+  {
+   "apart": [
+    "mxyhvr2cdoe2ki"
+   ],
+   "at": 1798097113596,
+   "background": "Hungary issued this set of seven on 22 May 1974 for 100 years of the Universal Postal Union, showing mail transport through the years, with a separate miniature sheet. Yours is the 80f, an early motor mail van.",
+   "code": "HUN-1974-02",
+   "country": "Hungary",
+   "doubts": "StampWorld doesn't describe the designs.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2968–2974"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Hungary"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "22 May 1974"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "7 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "12"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "100th Anniversary of the Universal Postal Union"
+    }
+   },
+   "id": "my18lgcjfoqdg5",
+   "key": "hungary|1974|centenary of the universal postal union",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2968",
+     "colour": "Multicoloured",
+     "denomination": "40f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2969",
+     "colour": "Multicoloured",
+     "denomination": "60f",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2970",
+     "colour": "Multicoloured",
+     "denomination": "80f",
+     "design": "Early motor mail van",
+     "have": true,
+     "spot": "A postman driving an early motor van, UPU monument behind",
+     "stampIds": [
+      "my18lgckhgoquo"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2971",
+     "colour": "Multicoloured",
+     "denomination": "1.20Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2972",
+     "colour": "Multicoloured",
+     "denomination": "2Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2973",
+     "colour": "Multicoloured",
+     "denomination": "4Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2974",
+     "colour": "Multicoloured",
+     "denomination": "6Ft",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Centenary of the Universal Postal Union",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798097113596,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 321.6,
+     "u": 223.7
+    },
+    "items": [
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 25,
+      "u": 25
+     },
+     {
+      "m": 49,
+      "u": 25
+     },
+     {
+      "m": 73.9,
+      "u": 25
+     },
+     {
+      "m": 98.9,
+      "u": 73.9
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2968–2974 (22 May 1974).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Hungary, 1974 100th Anniversary of the UPU",
+      "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2968//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798097113596,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Hungary, 1974 100th Anniversary of the UPU",
+     "url": "https://www.stampworld.com/stamps/Hungary/Postage-stamps/g2968//"
+    }
+   ],
+   "story": "The Universal Postal Union was founded in Bern in 1874 so that letters could cross borders under one set of rules. For its centenary Hungary showed a century of mail transport, from coaches to aircraft; yours is an early motor mail van in front of the UPU monument in Bern.",
+   "themes": [
+    "UPU",
+    "Transport",
+    "Postal history"
+   ],
+   "year": "1974"
+  },
+  {
+   "at": 1798097113596,
+   "background": "Poland issued this set of eight on 28 September 1972 for Stamp Day, each showing a Polish painting. Yours is the 60 gr, a painting by Wojciech Gerson.",
+   "code": "POL-1972-01",
+   "country": "Poland",
+   "doubts": "StampWorld names only two of the paintings; the painter's name is printed on your stamp.",
+   "fields": {
+    "catalogue_refs": {
+     "c": "likely",
+     "v": "StampWorld 2184–2191"
+    },
+    "country": {
+     "c": "confirmed",
+     "v": "Poland"
+    },
+    "designer": {
+     "c": "likely",
+     "v": "T. Michaluk"
+    },
+    "issue_date": {
+     "c": "likely",
+     "v": "28 September 1972"
+    },
+    "number_of_stamps": {
+     "c": "likely",
+     "v": "8 stamps"
+    },
+    "perforation": {
+     "c": "likely",
+     "v": "10¾ × 11"
+    },
+    "set_name": {
+     "c": "likely",
+     "v": "The Day of the Stamp: Polish Paintings"
+    }
+   },
+   "id": "my18lgcl0cpf76",
+   "key": "poland|1972|stamp day 1972: polish paintings",
+   "list": [
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2184",
+     "colour": "Multicoloured",
+     "denomination": "30 gr",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2185",
+     "colour": "Multicoloured",
+     "denomination": "40 gr",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2186",
+     "colour": "Multicoloured",
+     "denomination": "60 gr",
+     "design": "Wojciech Gerson painting",
+     "have": true,
+     "spot": "A woman in a flowing yellow robe holding a tambourine",
+     "stampIds": [
+      "my18lgcmn665ld"
+     ]
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2187",
+     "colour": "Multicoloured",
+     "denomination": "2 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2188",
+     "colour": "Multicoloured",
+     "denomination": "2.50 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2189",
+     "colour": "Multicoloured",
+     "denomination": "3.40 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2190",
+     "colour": "Multicoloured",
+     "denomination": "4 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    },
+    {
+     "c": "likely",
+     "catalogue": "StampWorld 2191",
+     "colour": "Multicoloured",
+     "denomination": "8.50+4 zł",
+     "design": "",
+     "have": false,
+     "spot": "",
+     "stampIds": []
+    }
+   ],
+   "name": "Stamp Day 1972: Polish Paintings",
+   "notSingle": true,
+   "notes": "",
+   "price": {
+    "at": 1798097113596,
+    "by": "claude",
+    "cat": "StampWorld catalogue",
+    "conf": "high",
+    "full": {
+     "m": 467.6,
+     "u": 232.9
+    },
+    "items": [
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 25.9,
+      "u": 25.9
+     },
+     {
+      "m": 156.2,
+      "u": 25.9
+     },
+     {
+      "m": 156.2,
+      "u": 51.8
+     }
+    ],
+    "lo": 0.4,
+    "market": "Real sales are well below catalogue for common used stamps: a lot of 50 used 1984 Laos stamps was offered on eBay for 8.50 euros (about Rs 17 a stamp), and a complete mint Romania 1991 athletics set sold on eBay for 5 US dollars.",
+    "note": "StampWorld numbers 2184–2191 (28 September 1972).",
+    "rate": {
+     "date": "21 Dec 2026",
+     "usd": 92.42
+    },
+    "searched": true,
+    "sheet": null,
+    "sources": [
+     {
+      "title": "StampWorld: Poland, 1972 The Day of the Stamp: Polish Paintings",
+      "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2184//"
+     },
+     {
+      "title": "ETV Bharat: rupee closes at 92.42 per US dollar (21 Dec 2026)",
+      "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-21-2026-enn26122100897"
+     },
+     {
+      "title": "eBay: lot of 50 used Laos 1984 stamps, 8.50 euros",
+      "url": "https://www.ebay.com/itm/115937807798"
+     },
+     {
+      "title": "eBay: Romania 1991 athletics set, mint, sold for 5 US dollars",
+      "url": "https://www.ebay.com/itm/147103289679"
+     }
+    ],
+    "v": 1
+   },
+   "researchedAt": 1798097113596,
+   "searched": true,
+   "single": false,
+   "sources": [
+    {
+     "title": "StampWorld: Poland, 1972 The Day of the Stamp: Polish Paintings",
+     "url": "https://www.stampworld.com/stamps/Poland/Postage-stamps/g2184//"
+    }
+   ],
+   "story": "Wojciech Gerson (1831–1901) was a leading Polish painter of the 19th century, known for history scenes and landscapes of the Tatra mountains, and he taught a generation of Polish artists in Warsaw. Poland's 1972 Stamp Day set celebrated its painters, with his work on the 60 gr.",
+   "themes": [
+    "Art",
+    "Paintings",
+    "Stamp Day"
+   ],
+   "year": "1972"
   }
  ],
  "stamps": [
@@ -31679,6 +32411,203 @@
    "unclear": true,
    "used": "used",
    "year": ""
+  },
+  {
+   "at": 1798097113596,
+   "box": [
+    0.2005,
+    0.343,
+    0.6496,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Czechoslovakia",
+   "denomination": "3.60 Kčs",
+   "id": "my18lgcevzpd09",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "ČESKOSLOVENSKO · Kčs 3.60 · HRY XXII. OLYMPIÁDY MOSKVA 1980",
+   "setId": "mxzr2ltsbmm0zv",
+   "spot": "Fencers in red, white and blue, Moscow '80 emblem",
+   "title": "Fencing",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1980"
+  },
+  {
+   "at": 1798097113597,
+   "box": [
+    0.011,
+    0.0145,
+    0.3495,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Chad",
+   "denomination": "1F",
+   "id": "my18lgcg3xhpk7",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "REPUBLIQUE DU TCHAD · CHAMPION DU MONDE 1934 1938 · ITALIE · 1968 CHAMPION D'EUROPE · FINALISTE MEXICO 70 · 1",
+   "setId": "my18lgcfn15eou",
+   "spot": "Italian players in blue in front of the Italian flag",
+   "title": "Italy footballers",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1970"
+  },
+  {
+   "at": 1798097113598,
+   "box": [
+    0.3604,
+    0.0145,
+    0.6131,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "medium",
+   "country": "Romania",
+   "denomination": "35b",
+   "id": "my18lgciclsibe",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "POSTA ROMINA · 35 BANI · POSTA AERIANA · S. CARPENTER 24-V-1962 AURORA 7 3 ROTATII",
+   "setId": "my18lgchn1zf0e",
+   "spot": "Carpenter in a space helmet in front of the American flag",
+   "title": "Scott Carpenter",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1962"
+  },
+  {
+   "at": 1798097113599,
+   "box": [
+    0.624,
+    0.0145,
+    0.989,
+    0.3285
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Hungary",
+   "denomination": "80f",
+   "id": "my18lgckhgoquo",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "MAGYAR POSTA · 80 · 1874 UPU 1974",
+   "setId": "my18lgcjfoqdg5",
+   "spot": "A postman driving an early motor van, UPU monument behind",
+   "title": "Early motor mail van",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1974"
+  },
+  {
+   "at": 1798097113600,
+   "box": [
+    0.011,
+    0.343,
+    0.1896,
+    0.657
+   ],
+   "clarityIssue": "",
+   "colour": "Multicoloured",
+   "conf": "high",
+   "country": "Poland",
+   "denomination": "60 gr",
+   "id": "my18lgcmn665ld",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "POLSKA · GR 60 · WOJCIECH GERSON · DZIEŃ ZNACZKA 1972",
+   "setId": "my18lgcl0cpf76",
+   "spot": "A woman in a flowing yellow robe holding a tambourine",
+   "title": "Wojciech Gerson painting",
+   "type": "stamp",
+   "unclear": false,
+   "used": "used",
+   "year": "1972"
+  },
+  {
+   "at": 1798097113601,
+   "box": [
+    0.6606,
+    0.343,
+    0.9525,
+    0.657
+   ],
+   "clarityIssue": "I couldn't match this Paraguay space stamp to a set: Paraguay issued many space sets and the small text naming this one is too faint to read. A sharp close-up of the pink band would help.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Paraguay",
+   "denomination": "0.50 guaraní",
+   "id": "my18lgcn4j7ady",
+   "notes": "Cancelled.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "CORREO DEL PARAGUAY · ₲0.50",
+   "spot": "A drum-shaped satellite with antennas beside the Earth, pink band at the bottom",
+   "title": "Satellite near the Earth",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": ""
+  },
+  {
+   "at": 1798097113602,
+   "box": [
+    0.011,
+    0.6715,
+    0.2476,
+    0.9855
+   ],
+   "clarityIssue": "I couldn't find which Hungarian issue these triangular flower stamps belong to; the flower names along the edges are too small to read. A close-up of the edges would help.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Hungary",
+   "denomination": "30f",
+   "id": "my18lgcofs3oin",
+   "notes": "Cancelled. Upper stamp of a se-tenant pair; both share one picture.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "MAGYAR POSTA · 30f",
+   "spot": "White flowers on dark blue, se-tenant pair",
+   "title": "Triangular flower stamp (pair, upper)",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": ""
+  },
+  {
+   "at": 1798097113603,
+   "box": [
+    0.011,
+    0.6715,
+    0.2476,
+    0.9855
+   ],
+   "clarityIssue": "I couldn't find which Hungarian issue these triangular flower stamps belong to; the flower names along the edges are too small to read. A close-up of the edges would help.",
+   "colour": "Multicoloured",
+   "conf": "low",
+   "country": "Hungary",
+   "denomination": "30f",
+   "id": "my18lgcpjnbpm4",
+   "notes": "Cancelled. Lower stamp of a se-tenant pair; both share one picture.",
+   "photoId": "my18lgcd5jll0l",
+   "printed": "MAGYAR POSTA · 30f",
+   "spot": "White flowers on dark blue, se-tenant pair",
+   "title": "Triangular flower stamp (pair, lower)",
+   "type": "stamp",
+   "unclear": true,
+   "used": "used",
+   "year": ""
   }
  ],
  "photos": [
@@ -32353,6 +33282,20 @@
    "size": 769193,
    "status": "done",
    "w": 1299
+  },
+  {
+   "assetId": "938331d9129edf964d919ad8e5f68d92",
+   "at": 1798097113596,
+   "err": "",
+   "h": 1210,
+   "hash": "049e4171644eec63cf5f6278",
+   "id": "my18lgcd5jll0l",
+   "label": "",
+   "name": "photo-31.jpg",
+   "phash": "",
+   "size": 787580,
+   "status": "done",
+   "w": 1600
   }
  ]
 }
